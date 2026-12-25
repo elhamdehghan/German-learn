@@ -1,0 +1,247 @@
+"use client"
+
+import { useEffect, useRef, useState } from "react"
+
+import { CheckCircleIcon, CircleXIcon, InfoIcon, XIcon } from "@/components/icons"
+import { AudioButton } from "@/components/learn/audio-button"
+import { Auto, Rich } from "@/components/learn/text"
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog"
+import { Button } from "@/components/ui/button"
+import { ControlSizeProvider } from "@/components/ui/control-size"
+import { Progress } from "@/components/ui/progress"
+import { chime, play, preload, stop, unlockAudio } from "@/lib/learn/audio"
+import { clipsOf, isTeaching } from "@/lib/learn/session"
+import type { Exercise, Item } from "@/lib/learn/types"
+
+import { Footer } from "./frame"
+import {
+  ArticleQuestion,
+  ChoiceQuestion,
+  MatchQuestion,
+  OrderQuestion,
+  type Reply,
+  SpeakQuestion,
+  TypeQuestion,
+} from "./questions"
+import { DialogScreen, ExplainScreen, PhraseScreen, SoundScreen, WordScreen } from "./teaching"
+
+export type Outcome = {
+  /** Share of questions answered right the first time, 0..1. */
+  accuracy: number
+  right: number
+  total: number
+  words: Record<string, boolean>
+  /** Grammar topics with at least one wrong answer. */
+  weakTopics: string[]
+  missedWords: string[]
+}
+
+type PlayerProps = {
+  items: Item[]
+  /** Tests ask every question once; lessons bring missed ones back at the end. */
+  test?: boolean
+  onDone: (outcome: Outcome) => void
+  onExit: () => void
+}
+
+/** A missed question comes back twice at most; after that the word waits for the next review. */
+const RETURNS = 2
+
+const PRAISE = ["آفرین!", "عالی بود!", "درسته!", "همینه!", "دقیقاً!"]
+
+export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
+  const [queue, setQueue] = useState(() => items.map((_, i) => i))
+  const [position, setPosition] = useState(0)
+  const [reply, setReply] = useState<Reply | null>(null)
+  const [leaving, setLeaving] = useState(false)
+  // First answer per question; repeats don't change the score.
+  const first = useRef(new Map<number, boolean | null>())
+  const index = queue[position]
+  const item = items[index]
+  const repeat = position >= items.length
+
+  useEffect(() => {
+    void preload(queue.slice(position, position + 6).flatMap((i) => clipsOf(items[i])))
+  }, [items, queue, position])
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [position])
+
+  useEffect(() => {
+    window.addEventListener("pointerdown", unlockAudio, { once: true })
+    return () => {
+      window.removeEventListener("pointerdown", unlockAudio)
+      stop()
+    }
+  }, [])
+
+  // Enter presses the main button, so a laptop never needs the mouse.
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key !== "Enter" || event.repeat || event.defaultPrevented) return
+      if (event.target instanceof HTMLElement && event.target.closest("button, a, input, [role=alertdialog]")) return
+      document.querySelector<HTMLButtonElement>("[data-primary]:not(:disabled)")?.click()
+    }
+    window.addEventListener("keydown", onKey)
+    return () => window.removeEventListener("keydown", onKey)
+  }, [])
+
+  function onReply(next: Reply) {
+    if (reply) return
+    if (!first.current.has(index)) first.current.set(index, next.ok)
+    setReply(next)
+    if (next.ok === false) {
+      if (!test) setQueue((q) => (q.filter((i) => i === index).length > RETURNS ? q : [...q, index]))
+      chime("bad")
+    } else if (next.ok) chime("good")
+    if (!isTeaching(item) && "reveal" in item && item.reveal) {
+      const clip = item.reveal
+      setTimeout(() => void play(clip), 350)
+    }
+  }
+
+  function next() {
+    stop()
+    if (position + 1 < queue.length) {
+      setReply(null)
+      setPosition(position + 1)
+      return
+    }
+    onDone(score(items, first.current))
+  }
+
+  const shared = { reply, onReply }
+  // The same question can come back later, so the key holds the position too.
+  const key = `${position}`
+
+  return (
+    <ControlSizeProvider size="xl" asChild>
+      <div className="flex min-h-dvh flex-col bg-background">
+        <header className="sticky top-0 z-10 bg-background pt-[env(safe-area-inset-top)]">
+          <div className="mx-auto flex h-14 w-full max-w-xl items-center gap-3 px-2 pe-4">
+            <Button size="icon-lg" variant="ghost" aria-label="بستن تمرین" onClick={() => (position > 0 ? setLeaving(true) : onExit())}>
+              <XIcon className="size-6" />
+            </Button>
+            <Progress
+              aria-label="پیشرفت تمرین"
+              className="flex-1"
+              color="primary"
+              size="lg"
+              value={position + (reply ? 1 : 0)}
+              max={queue.length}
+            />
+          </div>
+        </header>
+        <div key={key} className="flex flex-1 animate-screen flex-col">
+          {repeat && !reply && (
+            <p className="mx-auto w-full max-w-xl px-4 text-sm font-medium text-warning-subtle-foreground">یک بار دیگه، این‌بار درستش کن</p>
+          )}
+          {item.t === "word" && <WordScreen word={item.word} onNext={next} />}
+          {item.t === "phrase" && <PhraseScreen phrase={item.phrase} onNext={next} />}
+          {item.t === "explain" && <ExplainScreen grammar={item.grammar} onNext={next} />}
+          {item.t === "dialog" && <DialogScreen dialog={item.dialog} onNext={next} />}
+          {item.t === "sound" && <SoundScreen sound={item.sound} onNext={next} />}
+          {item.t === "choice" && <ChoiceQuestion item={item} {...shared} />}
+          {item.t === "article" && <ArticleQuestion item={item} {...shared} />}
+          {item.t === "type" && <TypeQuestion item={item} {...shared} />}
+          {item.t === "order" && <OrderQuestion item={item} {...shared} />}
+          {item.t === "match" && <MatchQuestion item={item} {...shared} />}
+          {item.t === "speak" && <SpeakQuestion item={item} {...shared} />}
+        </div>
+        {reply && !isTeaching(item) && <Feedback item={item as Exercise} reply={reply} praise={PRAISE[position % PRAISE.length]} onNext={next} />}
+        <AlertDialog open={leaving} onOpenChange={setLeaving}>
+          <AlertDialogContent>
+            <AlertDialogHeader>
+              <AlertDialogTitle>وسط راه پیاده می‌شی؟</AlertDialogTitle>
+              <AlertDialogDescription>جواب‌های این تمرین ذخیره نمی‌شوند و باید از اولش شروع کنی.</AlertDialogDescription>
+            </AlertDialogHeader>
+            <ControlSizeProvider size="xl" asChild>
+              <AlertDialogFooter>
+              <AlertDialogCancel>ادامه می‌دم</AlertDialogCancel>
+              <AlertDialogAction onClick={onExit}>خروج از تمرین</AlertDialogAction>
+            </AlertDialogFooter>
+              </ControlSizeProvider>
+          </AlertDialogContent>
+        </AlertDialog>
+      </div>
+    </ControlSizeProvider>
+  )
+}
+
+function Feedback({ item, reply, praise, onNext }: { item: Exercise; reply: Reply; praise: string; onNext: () => void }) {
+  const tone = reply.ok === null ? "neutral" : reply.ok ? "success" : "destructive"
+  const Icon = reply.ok === null ? InfoIcon : reply.ok ? CheckCircleIcon : CircleXIcon
+  const solution = solutionOf(item)
+  const clip = "reveal" in item ? item.reveal : "audio" in item ? item.audio : undefined
+  const why = "why" in item ? item.why : undefined
+  return (
+    <Footer tone={tone}>
+      <div role="status" className="flex items-start gap-3">
+        <Icon className="mt-0.5 size-6 shrink-0" />
+        <div className="flex min-w-0 flex-1 flex-col gap-1 [&_bdi]:text-current [&_strong]:text-current">
+          <p className="text-lg leading-snug font-bold">{reply.ok === null ? "باشه، بریم بعدی" : reply.ok ? praise : "این دفعه نشد"}</p>
+          {reply.note && <p className="leading-relaxed"><Rich>{reply.note}</Rich></p>}
+          {solution && (reply.ok === false || item.t === "choice") && !(reply.note && item.t === "type") && (
+            <p className="leading-relaxed">
+              {reply.ok === false && "جواب درست: "}
+              <Auto>{solution}</Auto>
+            </p>
+          )}
+          {why && <p className="leading-relaxed"><Rich>{why}</Rich></p>}
+        </div>
+        {clip && <AudioButton clip={clip} label="پخش دوبارهٔ صدا" className="text-current" />}
+      </div>
+      <Button color={reply.ok === false ? "destructive" : reply.ok ? "success" : "primary"} fullWidth autoFocus data-primary onClick={onNext}>
+        ادامه
+      </Button>
+    </Footer>
+  )
+}
+
+function solutionOf(item: Exercise): string | undefined {
+  switch (item.t) {
+    case "choice":
+      return item.solution ?? item.answer
+    case "type":
+      return item.solution ?? item.answer
+    case "article":
+      return `${item.answer} ${item.noun}`
+    case "order":
+      return item.answer
+    default:
+      return undefined
+  }
+}
+
+function score(items: Item[], first: Map<number, boolean | null>): Outcome {
+  const words: Record<string, boolean> = {}
+  const weakTopics = new Set<string>()
+  let right = 0
+  let total = 0
+  for (const [i, ok] of first) {
+    const item = items[i]
+    if (ok === null || isTeaching(item)) continue
+    total++
+    if (ok) right++
+    if ("wordId" in item && item.wordId) words[item.wordId] = (words[item.wordId] ?? true) && ok
+    if ("topic" in item && item.topic && !ok) weakTopics.add(item.topic)
+  }
+  return {
+    accuracy: total ? right / total : 1,
+    right,
+    total,
+    words,
+    weakTopics: [...weakTopics],
+    missedWords: Object.keys(words).filter((id) => !words[id]),
+  }
+}

@@ -1,0 +1,207 @@
+import { course, outline, stepsOf } from "./course"
+
+/** Everything that is saved about the learner. Kept in localStorage and, with an account, in Supabase. */
+export type WordState = {
+  /** Leitner box, 0 (just missed) to 7 (known for good). */
+  b: number
+  /** Next review, epoch ms. */
+  due: number
+  /** Last answer, epoch ms. The newer one wins when two devices are merged. */
+  at: number
+  miss: number
+}
+/** XP per device, so two devices used on the same day add up when they are merged. */
+export type DayState = Record<string, number>
+export type Settings = { goal: number; sound: boolean; speak: boolean; at: number }
+export type Progress = {
+  v: 1
+  done: Record<string, { at: number; acc: number }>
+  /** Lessons passed over with a skip test. */
+  skipped: Record<string, number>
+  words: Record<string, WordState>
+  days: Record<string, DayState>
+  settings: Settings
+}
+
+export const GOALS = [20, 40, 60] as const
+
+export const emptyProgress = (): Progress => ({
+  v: 1,
+  done: {},
+  skipped: {},
+  words: {},
+  days: {},
+  settings: { goal: 20, sound: true, speak: true, at: 0 },
+})
+
+const DAY = 86_400_000
+const INTERVAL_DAYS = [0, 1, 2, 4, 8, 16, 35, 90]
+
+/** Local calendar day, so a late evening session counts for today. */
+export function dayKey(time: number): string {
+  const d = new Date(time)
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`
+}
+
+function shiftDay(key: string, by: number): string {
+  const [y, m, d] = key.split("-").map(Number)
+  return dayKey(new Date(y, m - 1, d + by, 12).getTime())
+}
+
+export function gradeWord(state: WordState | undefined, ok: boolean, now: number): WordState {
+  if (!ok) return { b: 0, due: now + 10 * 60_000, at: now, miss: (state?.miss ?? 0) + 1 }
+  // Repeating a word that isn't due yet is practice, not proof: the box stays.
+  if (state && state.b > 0 && state.due > now) return { ...state, at: now }
+  const b = Math.min((state?.b ?? 0) + 1, INTERVAL_DAYS.length - 1)
+  // Reviews fall due in the early morning, not at the exact minute.
+  const due = new Date(now + INTERVAL_DAYS[b] * DAY)
+  due.setHours(4, 0, 0, 0)
+  return { b, due: due.getTime(), at: now, miss: state?.miss ?? 0 }
+}
+
+export type SessionResult = {
+  /** Step that was finished, if any. */
+  stepId?: string
+  accuracy: number
+  xp: number
+  /** First answer per word in this session. */
+  words: Record<string, boolean>
+  now: number
+  device: string
+}
+
+export function applySession(progress: Progress, result: SessionResult): Progress {
+  const words = { ...progress.words }
+  for (const [id, ok] of Object.entries(result.words)) words[id] = gradeWord(words[id], ok, result.now)
+  const key = dayKey(result.now)
+  const day = progress.days[key] ?? {}
+  const before = result.stepId ? progress.done[result.stepId] : undefined
+  return {
+    ...progress,
+    words,
+    days: { ...progress.days, [key]: { ...day, [result.device]: (day[result.device] ?? 0) + result.xp } },
+    done: result.stepId
+      ? {
+          ...progress.done,
+          [result.stepId]: { at: before?.at ?? result.now, acc: Math.max(before?.acc ?? 0, result.accuracy) },
+        }
+      : progress.done,
+  }
+}
+
+/** Passing the skip test for lesson n opens it and everything before it. */
+export function applySkip(progress: Progress, n: number, now: number): Progress {
+  const skipped = { ...progress.skipped }
+  for (const lesson of outline) if (lesson.n < n) skipped[lesson.n] ??= now
+  return { ...progress, skipped }
+}
+
+export const isStepDone = (p: Progress, id: string) => Boolean(p.done[id] || p.skipped[id.split(".")[0]])
+export const isLessonDone = (p: Progress, n: number) => Boolean(p.skipped[n] || p.done[`${n}.x`])
+
+/** The stop the train waits at: the first one that isn't done. */
+export const currentStep = (p: Progress) => course.find((step) => !isStepDone(p, step.id))
+
+export function isStepOpen(p: Progress, id: string): boolean {
+  if (isStepDone(p, id)) return true
+  const index = course.findIndex((step) => step.id === id)
+  return index === 0 || (index > 0 && isStepDone(p, course[index - 1].id))
+}
+
+export function lessonProgress(p: Progress, n: number): { done: number; total: number } {
+  const lesson = outline.find((l) => l.n === n)
+  const steps = lesson ? stepsOf(lesson) : []
+  return { done: steps.filter((s) => isStepDone(p, s.id)).length, total: steps.length }
+}
+
+const xpOf = (day: DayState | undefined) => Object.values(day ?? {}).reduce((sum, xp) => sum + xp, 0)
+
+export const xpOn = (p: Progress, time: number) => xpOf(p.days[dayKey(time)])
+export const totalXp = (p: Progress) => Object.values(p.days).reduce((sum, day) => sum + xpOf(day), 0)
+
+/** Days in a row with practice. Today still counts as open until midnight. */
+export function streak(p: Progress, now: number): number {
+  let key = dayKey(now)
+  if (!p.days[key]) key = shiftDay(key, -1)
+  let count = 0
+  while (p.days[key]) {
+    count++
+    key = shiftDay(key, -1)
+  }
+  return count
+}
+
+export function week(p: Progress, now: number): { key: string; xp: number }[] {
+  const today = dayKey(now)
+  return Array.from({ length: 7 }, (_, i) => {
+    const key = shiftDay(today, i - 6)
+    return { key, xp: xpOf(p.days[key]) }
+  })
+}
+
+export const dueWords = (p: Progress, now: number) =>
+  Object.entries(p.words)
+    .filter(([, w]) => w.due <= now)
+    .sort((a, b) => a[1].due - b[1].due)
+    .map(([id]) => id)
+
+export const weakWords = (p: Progress) =>
+  Object.entries(p.words)
+    .filter(([, w]) => w.miss > 0 && w.b < 4)
+    .sort((a, b) => b[1].miss - a[1].miss || a[1].b - b[1].b)
+    .map(([id]) => id)
+
+/** Joins two copies without losing work from either. Order doesn't matter. */
+export function mergeProgress(a: Progress, b: Progress): Progress {
+  const out = emptyProgress()
+  for (const source of [a, b]) {
+    for (const [id, d] of Object.entries(source.done)) {
+      const have = out.done[id]
+      out.done[id] = have ? { at: Math.min(have.at, d.at), acc: Math.max(have.acc, d.acc) } : d
+    }
+    for (const [n, at] of Object.entries(source.skipped)) out.skipped[n] = Math.min(out.skipped[n] ?? at, at)
+    for (const [id, w] of Object.entries(source.words)) {
+      const have = out.words[id]
+      if (!have || w.at > have.at || (w.at === have.at && w.b > have.b)) out.words[id] = w
+    }
+    for (const [key, day] of Object.entries(source.days)) {
+      const sum = { ...out.days[key] }
+      for (const [device, xp] of Object.entries(day)) sum[device] = Math.max(sum[device] ?? 0, xp)
+      out.days[key] = sum
+    }
+  }
+  out.settings = b.settings.at > a.settings.at ? b.settings : a.settings
+  return out
+}
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value)
+
+/** Accepts only what this version understands; anything else falls back to an empty part. */
+export function parseProgress(value: unknown): Progress {
+  const empty = emptyProgress()
+  if (!isRecord(value) || value.v !== 1) return empty
+  const part = <T>(key: string, valid: (entry: unknown) => boolean): Record<string, T> => {
+    const source = value[key]
+    if (!isRecord(source)) return {}
+    return Object.fromEntries(Object.entries(source).filter(([, entry]) => valid(entry))) as Record<string, T>
+  }
+  const numbers =
+    (...keys: string[]) =>
+    (entry: unknown) =>
+      isRecord(entry) && keys.every((key) => Number.isFinite(entry[key]))
+  const settings = isRecord(value.settings) ? value.settings : {}
+  return {
+    v: 1,
+    done: part("done", numbers("at", "acc")),
+    skipped: part("skipped", (entry) => Number.isFinite(entry)),
+    words: part("words", numbers("b", "due", "at", "miss")),
+    days: part("days", (entry) => isRecord(entry) && Object.values(entry).every(Number.isFinite)),
+    settings: {
+      goal: GOALS.find((goal) => goal === settings.goal) ?? empty.settings.goal,
+      sound: settings.sound !== false,
+      speak: settings.speak !== false,
+      at: Number.isFinite(settings.at) ? Number(settings.at) : 0,
+    },
+  }
+}

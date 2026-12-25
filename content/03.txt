@@ -1,0 +1,143 @@
+@lesson 3|A1|Studentenleben|زندگی دانشجویی|قرار بذار، ساعت رو بگو و توی سوپرمارکت خرید کن|Leipzig
+@w خوراکی‌ها
+der Apfel|die Äpfel|سیب|Ein Kilo Äpfel, bitte.|یک کیلو سیب لطفاً.
+die Banane|die Bananen|موز|Die Bananen sind noch grün.|موزها هنوز سبزند.
+die Erdbeere|die Erdbeeren|توت‌فرنگی|Erdbeeren kommen im Juni.|توت‌فرنگی در ژوئن می‌آید.
+die Gurke|die Gurken|خیار|Die Gurke kostet 80 Cent.|خیار ۸۰ سنت است.
+die Karotte|die Karotten|هویج|Karotten sind gesund.|هویج سالم است.
+das Fleisch|(nur Singular)|گوشت|Ich esse kein Fleisch.|من گوشت نمی‌خورم.
+der Käse|die Käse|پنیر|Der Käse ist lecker.|این پنیر خوشمزه است.
+die Milch|(nur Singular)|شیر|Wir haben keine Milch mehr.|دیگر شیر نداریم.
+die Butter|(nur Singular)|کره|Die Butter ist im Kühlschrank.|کره در یخچال است.
+das Ei|die Eier|تخم‌مرغ|Zum Frühstück esse ich ein Ei.|صبحانه یک تخم‌مرغ می‌خورم.
+das Brot|die Brote|نان|Das Brot ist frisch.|نان تازه است.
+das Brötchen|die Brötchen|نان کوچک گرد|Fünf Brötchen, bitte!|پنج تا بروتشن لطفاً!
+der Reis|(nur Singular)|برنج|Reis kochen ist einfach.|پختن برنج آسان است.
+die Schokolade|die Schokoladen|شکلات|Ich liebe Schokolade.|من عاشق شکلاتم.
+@w خرید و مقدار
+der Supermarkt|die Supermärkte|سوپرمارکت|Der Supermarkt ist bis 22 Uhr offen.|سوپرمارکت تا ساعت ۲۲ باز است.
+die Bäckerei|die Bäckereien|نانوایی|Die Bäckerei öffnet um sechs Uhr.|نانوایی ساعت شش باز می‌شود.
+das Angebot|die Angebote|پیشنهاد ویژه، حراج|Heute ist Käse im Angebot.|امروز پنیر تخفیف دارد.
+der Kunde|die Kunden|مشتری مرد|Der Kunde fragt nach dem Preis.|مشتری قیمت را می‌پرسد.
+der Verkäufer|die Verkäufer|فروشنده مرد|Der Verkäufer ist freundlich.|فروشنده خوش‌برخورد است.
+die Flasche|die Flaschen|بطری|Eine Flasche Wasser, bitte.|یک بطری آب لطفاً.
+die Packung|die Packungen|بسته|Ich brauche eine Packung Reis.|یک بسته برنج لازم دارم.
+das Glas|die Gläser|لیوان، شیشه|Möchtest du ein Glas Milch?|یک لیوان شیر می‌خواهی؟
+das Stück|die Stücke|تکه، عدد|Ein Stück Kuchen, bitte.|یک تکه کیک لطفاً.
+kosten|es kostet, hat gekostet|قیمت داشتن|Was kostet das?|این چند است؟
+billig||ارزان|Im Angebot ist es billig.|در حراج ارزان است.
+teuer||گران|Das ist mir zu teuer.|برایم زیادی گران است.
+lecker||خوشمزه|Das Essen ist sehr lecker.|غذا خیلی خوشمزه است.
+@w دانشگاه و روزمره
+die Vorlesung|die Vorlesungen|کلاس درس دانشگاه، سخنرانی|Die Vorlesung beginnt um zehn.|کلاس ساعت ده شروع می‌شود.
+die Klausur|die Klausuren|امتحان کتبی|Morgen schreibe ich eine Klausur.|فردا امتحان کتبی دارم.
+die Mensa|die Mensen|سلف دانشگاه|Wir essen in der Mensa.|ما در سلف غذا می‌خوریم.
+die Übung|die Übungen|تمرین|Die Übung ist schwer.|این تمرین سخت است.
+das Semester|die Semester|ترم|Das Semester beginnt im Oktober.|ترم در اکتبر شروع می‌شود.
+der Termin|die Termine|قرار، وقت (رسمی)|Ich habe einen Termin um drei.|ساعت سه قرار دارم.
+das Stipendium|die Stipendien|بورسیه|Sie bekommt ein Stipendium.|او بورسیه می‌گیرد.
+die Zeit|die Zeiten|وقت، زمان|Hast du morgen Zeit?|فردا وقت داری؟
+treffen|er trifft, hat getroffen|ملاقات کردن|Ich treffe heute Freunde.|امروز دوستانم را می‌بینم.
+frühstücken|er frühstückt, hat gefrühstückt|صبحانه خوردن|Wir frühstücken um acht.|ما ساعت هشت صبحانه می‌خوریم.
+schlafen|er schläft, hat geschlafen|خوابیدن|Am Sonntag schlafe ich lange.|یکشنبه زیاد می‌خوابم.
+besuchen|er besucht, hat besucht|دیدن کردن، شرکت کردن|Ich besuche meine Oma.|به دیدن مادربزرگم می‌روم.
+krank||بیمار|Tom ist heute krank.|تام امروز مریض است.
+langweilig||خسته‌کننده|Der Film ist langweilig.|فیلم خسته‌کننده است.
+@w هوا، سفر و قیدها
+die Sonne|die Sonnen|خورشید|Die Sonne scheint.|آفتاب می‌تابد.
+es regnet|hat geregnet|باران می‌آید|Es regnet schon wieder.|باز هم دارد باران می‌آید.
+es schneit|hat geschneit|برف می‌آید|Im Januar schneit es oft.|ژانویه زیاد برف می‌آید.
+kalt||سرد|Heute ist es sehr kalt.|امروز خیلی سرد است.
+warm||گرم|Im Mai ist es schon warm.|در ماه مه هوا دیگر گرم است.
+der Strand|die Strände|ساحل|Wir gehen an den Strand.|می‌رویم ساحل.
+die Insel|die Inseln|جزیره|Rügen ist eine schöne Insel.|روگن جزیره زیبایی است.
+der Berg|die Berge|کوه|Die Berge sind weit weg.|کوه‌ها دورند.
+immer||همیشه|Er kommt immer zu spät.|او همیشه دیر می‌آید.
+oft||اغلب|Ich gehe oft ins Museum.|من زیاد به موزه می‌روم.
+manchmal||گاهی|Manchmal koche ich.|گاهی آشپزی می‌کنم.
+nie||هرگز|Sie trinkt nie Kaffee.|او هیچ‌وقت قهوه نمی‌خورد.
+leider||متأسفانه|Leider habe ich keine Zeit.|متأسفانه وقت ندارم.
+morgen||فردا|Bis morgen!|تا فردا!
+@g „haben“ und „sein“ im Präteritum|داشتم و بودم: گذشته‌ی haben و sein
+p برای گفتن «بودم» و «داشتم» آلمانی‌ها تقریباً همیشه از {war} و {hatte} استفاده می‌کنند، حتی در حرف زدن. اول شخص و سوم شخص همیشه مثل هم‌اند.
+t |haben|hatte|sein|war
+r ich|habe|hatte|bin|war
+r du|hast|hattest|bist|warst
+r er/sie/es|hat|hatte|ist|war
+r wir|haben|hatten|sind|waren
+r ihr|habt|hattet|seid|wart
+r sie/Sie|haben|hatten|sind|waren
+e Gestern war ich krank.|دیروز مریض بودم.
+e Wir hatten viel Spaß.|خیلی خوش گذشت.
+x gap|Gestern ___ ich in der Mensa.|war|bin,hatte,waren|دیروز در سلف بودم.|گذشته‌ی sein برای ich: war
+x gap|Wir ___ gestern keine Zeit.|hatten|haben,waren,hattet|دیروز وقت نداشتیم.|وقت داشتن با haben می‌آید: hatten
+x gap|___ du am Wochenende in Berlin?|Warst|War,Hattest,Wart|آخر هفته برلین بودی؟|du warst
+x type|Das Wetter ___ leider schlecht. (sein, گذشته)|war|هوا متأسفانه بد بود.|es war
+x type|Ich ___ gestern eine Klausur. (haben, گذشته)|hatte|دیروز امتحان داشتم.|ich hatte
+x order|Am Sonntag waren wir am Strand.|یکشنبه در ساحل بودیم.
+@g Zeitangaben: am, um, von ... bis|کِی؟ حرف اضافه‌های زمان
+p برای روز و بخش‌های روز {am}، برای ساعت دقیق {um} و برای بازه {von ... bis} می‌آید. تنها استثنا شب است: {in der Nacht}.
+t حرف اضافه|برای|مثال
+r am|روز، بخش روز|am Montag, am Abend
+r um|ساعت|um halb drei
+r von ... bis|بازه|von neun bis elf
+r in der|شب|in der Nacht
+n دام معروف: {halb drei} یعنی **دو و نیم**، نه سه و نیم! آلمانی‌ها می‌گویند «نیمی از ساعتِ سه». {Viertel nach zwei} می‌شود دو و ربع و {Viertel vor drei} یک ربع به سه.
+e Der Kurs ist am Montag um neun Uhr.|کلاس دوشنبه ساعت نه است.
+e Hast du am Freitag um halb acht Zeit?|جمعه ساعت هفت و نیم وقت داری؟
+x gap|Ich habe ___ Montag einen Termin.|am|um,im,von|دوشنبه قرار دارم.|برای روزها am می‌آید.
+x gap|Der Film beginnt ___ acht Uhr.|um|am,im,bis|فیلم ساعت هشت شروع می‌شود.|برای ساعت um می‌آید.
+x gap|Die Mensa ist ___ elf bis vierzehn Uhr offen.|von|um,am,in|سلف از یازده تا چهارده باز است.|بازه‌ی زمانی: von ... bis
+x pick|halb sieben یعنی ساعت چند؟|۶:۳۰|۷:۳۰;۶:۱۵|نیمی از ساعت هفتم گذشته، یعنی شش و نیم.
+x pick|Viertel vor neun یعنی ساعت چند؟|۸:۴۵|۹:۱۵;۹:۴۵|vor یعنی قبل از؛ یک ربع قبل از نه.
+x order|Wir treffen uns am Samstag um drei.|شنبه ساعت سه همدیگر را می‌بینیم.
+@g Personalpronomen im Akkusativ|ضمیر مفعولی: مرا، تو را، او را
+p وقتی اسم را با ضمیر جایگزین می‌کنی و آن اسم مفعول است، ضمیر آکوزاتیو می‌آید. یادت باشد برای اشیا هم از {ihn}، {sie} و {es} استفاده می‌شود، بسته به جنس اسم.
+t Nominativ|Akkusativ|Nominativ|Akkusativ
+r ich|mich|wir|uns
+r du|dich|ihr|euch
+r er|ihn|sie|sie
+r es|es|Sie|Sie
+e Der Käse ist gut. Ich nehme ihn.|پنیر خوب است. برش می‌دارم.
+e Ich rufe dich morgen an.|فردا بهت زنگ می‌زنم.
+x gap|Wo ist der Schlüssel? Ich finde ___ nicht.|ihn|er,es,sie|کلید کجاست؟ پیدایش نمی‌کنم.|Schlüssel مذکر است: ihn
+x gap|Die Schokolade ist lecker. Ich kaufe ___.|sie|ihr,ihn,es|شکلات خوشمزه است. می‌خرمش.|Schokolade مؤنث است: sie
+x gap|Ich liebe ___!|dich|du,dir,dein|دوستت دارم!|du در آکوزاتیو می‌شود dich
+x type|Besucht ihr ___ am Sonntag? (wir)|uns|یکشنبه به دیدن ما می‌آیید؟|wir در آکوزاتیو می‌شود uns
+x order|Das Brot ist frisch, ich nehme es.|نان تازه است، برش می‌دارم.
+@g Verb auf Position 2|جابه‌جایی فاعل
+p وقتی جمله را با زمان یا قید شروع می‌کنی، فاعل می‌رود **بعد از فعل**. فعل از جایگاه دوم تکان نمی‌خورد. این رایج‌ترین اشتباه فارسی‌زبان‌هاست!
+t 1|2|3|...
+r Ich|gehe|heute|ins Museum.
+r Heute|gehe|ich|ins Museum.
+r Leider|war|das Wetter|nicht gut.
+e Morgen habe ich keine Zeit.|فردا وقت ندارم.
+x order|Heute gehe ich ins Museum.|امروز به موزه می‌روم.
+x order|Leider habe ich morgen keine Zeit.|متأسفانه فردا وقت ندارم.
+x pick|کدام جمله درست است؟|Am Montag habe ich Zeit.|Am Montag ich habe Zeit.;Am Montag Zeit ich habe.|فعل باید در جایگاه دوم باشد.
+@d پشت پیشخوان پنیر|یوناس در سوپرمارکت خرید می‌کند.
+f Verkäuferin|Guten Tag, was darf es sein?|روز بخیر، چی میل دارید؟
+m Jonas|Ich hätte gern 200 Gramm Gouda.|۲۰۰ گرم پنیر گودا می‌خواستم.
+f Verkäuferin|Geschnitten oder am Stück?|برش‌خورده یا یک‌تکه؟
+m Jonas|Geschnitten, bitte. Und was kostet der Bergkäse?|برش‌خورده لطفاً. پنیر کوهستانی چنده؟
+f Verkäuferin|Der ist heute im Angebot: 1,99 Euro für 100 Gramm.|امروز تخفیف داره: هر ۱۰۰ گرم ۱٫۹۹ یورو.
+m Jonas|Super, dann nehme ich ihn auch. 150 Gramm, bitte.|عالیه، پس اونم برمی‌دارم. ۱۵۰ گرم لطفاً.
+f Verkäuferin|Gern. Darf es sonst noch etwas sein?|حتماً. چیز دیگه‌ای هم میل دارید؟
+m Jonas|Nein danke, das ist alles.|نه ممنون، همین.
+q|یوناس چقدر گودا می‌خواهد؟|200 Gramm|150 Gramm;100 Gramm
+q|گودا را چطور می‌خواهد؟|geschnitten (برش‌خورده)|am Stück (یک‌تکه);gerieben (رنده‌شده)
+q|کدام پنیر تخفیف دارد؟|Bergkäse|Gouda;Schafskäse
+@a
+Sonst noch was?|چیز دیگه‌ای؟|شکل کوتاه و روزمره‌ی Darf es sonst noch etwas sein که در هر مغازه‌ای می‌شنوی.
+Tüte?|پاکت می‌خواین؟|صندوقدار فقط همین یک کلمه را می‌گوید. جواب: Nein danke, geht so.
+Brauchen Sie den Bon?|رسید می‌خواین؟|Bon یعنی فیش خرید. اگر نمی‌خواهی: Nein, danke.
+Passt dir Freitag?|جمعه برات خوبه؟|خودمانی‌ترین راه پیشنهاد قرار. جواب: Ja, passt!
+Kein Stress!|عجله نکن، خیالت راحت!|برای آرام کردن طرف مقابل؛ خیلی بین جوان‌ها رایج است.
+Gute Besserung!|ایشالا زودتر خوب شی!|به کسی که مریض است همیشه همین را بگو.
+@s Lange und kurze Vokale|در آلمانی کوتاه و بلند بودن مصوت معنی را عوض می‌کند. مصوت قبل از h یا یک صامت تکی کشیده است (Brot) و قبل از دو صامت کوتاه (kommt). دو حرف یکسان یعنی: کوتاه بخوان!
+das Brot|bʁoːt|نان
+der Käse|ˈkɛːzə|پنیر
+die Butter|ˈbʊtɐ|کره
+die Zeit|tsaɪ̯t|زمان
+billig|ˈbɪlɪç|ارزان
+die Uhr|uːɐ̯|ساعت

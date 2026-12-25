@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Einstieg
 
-## Getting Started
+آموزش آلمانی از صفر تا A2 برای فارسی‌زبان‌ها. A Persian web app for learning German, drawn as a metro map: 18
+lessons on two lines (U1 = A1, U2 = A2), each with vocabulary, grammar, a dialogue, everyday phrases,
+pronunciation and a test.
 
-First, run the development server:
+- **Next.js 16** (App Router, everything prerendered), React 19, Tailwind 4, the Dig design system.
+- **Local first**: progress lives in the browser and works without an account. With one, it is merged with a copy in Supabase.
+- **Installable** and usable offline for lessons that were opened before (`public/sw.js`).
+
+## Run it
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Accounts need two variables in `.env.local`; without them the app hides the account card:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`npm test`, `npm run typecheck` and `npm run lint` check the code; `npm run content` rebuilds the lessons
+(see [content/README.md](content/README.md)).
 
-## Learn More
+## Where things are
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Path | What |
+| --- | --- |
+| `content/` | the lessons as text |
+| `src/lib/learn/course.ts` | order of the stops |
+| `src/lib/learn/session.ts` | turns a lesson into questions |
+| `src/lib/learn/answers.ts` | what counts as right |
+| `src/lib/learn/progress.ts` | locking, spaced repetition, streak, merging devices |
+| `src/components/learn/session/` | the lesson player |
+| `supabase/` | table, access rules and the `account` function |

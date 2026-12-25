@@ -1,0 +1,707 @@
+{
+  "components": {
+    "theme": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:01.700Z",
+      "files": {
+        "src/app/dig-theme.css": "sha256:6d421b8388a88851ab8bafe12bc308a2f0a561110d789d1d83b84da70e273eaa"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/theme/1.1.0",
+        "installedAt": "2026-12-25T19:50:01.700Z"
+      }
+    },
+    "button": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/button.tsx": "sha256:3e7a493fc6414f20fa662a9a2eedaf8c6616bc31ef9ac2fb1c394beeb172f2db",
+        "src/components/ui/button-disabled-guard.tsx": "sha256:69509daae9bba0269017b0af9cb0f669cbc7bd32ded0b28859c336fd9f1e77ba"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/button/1.1.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "app-bar": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/app-bar.tsx": "sha256:bccf11037ac8ed41d47b10a234b993bc50a6681a4c7c674d54d605dbad83197f"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/app-bar/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "bottom-navigation": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/bottom-navigation.tsx": "sha256:f5e4eaa08a51cf24ea6b0320a2d36a7d778393fd3abb3001a19d1899986610d3"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/bottom-navigation/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "progress": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/progress.tsx": "sha256:4e64bb36aa90c9daf1d32463b2f8ae23252eb9b4c729bf2d3d29b1e9f7bad6bc"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/progress/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "card": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/card.tsx": "sha256:961ed5c30a52f68ac878905547d3be1d5122fc71dd96bac66cf4238e99859519"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/card/1.1.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "badge": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/badge.tsx": "sha256:3f7d9aabc4641ee4ab58e9b4597bda1d914c68f51b69e92509c568d5c17fa779"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/badge/1.1.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "chip": {
+      "version": "1.1.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/chip.tsx": "sha256:8113c2e1908e5adcfe5f8e123590da9857d8a44c42bf20f807a5281e50e4073c"
+      },
+      "snapshot": {
+        "version": "1.1.1",
+        "path": ".dig/snapshots/chip/1.1.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "drawer": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/drawer.tsx": "sha256:289736ebf7339817675d5668ce5b4c7ad1e4c9170a5e8ddba3a06d7bb3d0cd24"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/drawer/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "alert-dialog": {
+      "version": "1.1.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/alert-dialog.tsx": "sha256:04d77851089171f72500ed494bdb368f0d13ae38cf6fa49083962a44fc638860"
+      },
+      "snapshot": {
+        "version": "1.1.1",
+        "path": ".dig/snapshots/alert-dialog/1.1.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "text-field": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/text-field.tsx": "sha256:c6295e552b8ef1b1305c61b31486c2d8428cc5fa584dadf2d42966e96ae07227"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/text-field/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "password-field": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/password-field.tsx": "sha256:0e3fb29552cd2c02e7573e9ce5d20ed6b6bb0e4122b5be1372e969e1fe29da5e"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/password-field/1.1.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "tabs": {
+      "version": "1.2.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/tabs.tsx": "sha256:f1f183dee174e88428a42099cc264d2c9e5dbdf5d842b9cdbfcd92d751965da3"
+      },
+      "snapshot": {
+        "version": "1.2.1",
+        "path": ".dig/snapshots/tabs/1.2.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "toggle-group": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/toggle-group.tsx": "sha256:75ef7dae89540aa0fd92aebb348235e6d35ca487382685a0059d4a26475a2b7b"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/toggle-group/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "list-row": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/list-row.tsx": "sha256:9cf6b914ea529204e0d6d2dc566f97b623817571ce9ee9ac7bce151fb9998cbf"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/list-row/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "empty-state": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/empty-state.tsx": "sha256:50b4d46dfabc348c3c02fb0d324b5d969e7d9091bacb87874e7626c37bda2f9f"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/empty-state/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "accordion": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/accordion.tsx": "sha256:bbe1d26452ed690b005b8dc7d99b66ee19c0cb7854e5ba95455a4f410702e350"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/accordion/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "table": {
+      "version": "1.2.2",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/table.tsx": "sha256:1c5e3a2ff094e03c9f8ce880f21eb733a4def8db0890386cbb5e1d6a4a025db2"
+      },
+      "snapshot": {
+        "version": "1.2.2",
+        "path": ".dig/snapshots/table/1.2.2",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "toast": {
+      "version": "1.2.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/toast.tsx": "sha256:40b237d8f90e1ff554900c0cbd3547edf5155b583c9075925bd733b946279028"
+      },
+      "snapshot": {
+        "version": "1.2.0",
+        "path": ".dig/snapshots/toast/1.2.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "bottom-action-bar": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/bottom-action-bar.tsx": "sha256:3b5ba19b665b967ec945a0ec37a0d5e7e31254c101318247f1b48a4c2eae9b8a"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/bottom-action-bar/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "switch": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/switch.tsx": "sha256:327b3f47217eb6e327f0237a93da40f6326f4ad850332e5621810016029dfa34"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/switch/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "ticket-card": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/ticket-card.tsx": "sha256:9492737ec49870bafc29c4fb8b6372825bec97ae31301fe95f764fbb12e4f837"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/ticket-card/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "search-field": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/search-field.tsx": "sha256:2fea2597dd006382c3e28087a8207076296ed24a775a31b56f240a559d8e63cd"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/search-field/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "control-size": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/control-size.tsx": "sha256:772618fd566482c4500da874bbb579890abf52890e61aae240b73e58b9c4de75"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/control-size/1.1.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "surface": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/surface.tsx": "sha256:389c7e8aacfbc151d0e7757d34064071b69900ebcb7173deb388f2a38f2331fc"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/surface/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "stat-strip": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/stat-strip.tsx": "sha256:611bdd2272fb5bb994cc2449f9441638b6d35b9f8afa75b28423e82007e7de8e"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/stat-strip/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "alert": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/alert.tsx": "sha256:48e9feb0560cead2b7fc4348e6b5ed479fc0125a6b378bb121a8b438ddcb4841"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/alert/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "spinner": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/spinner.tsx": "sha256:b7dffd43068c2dc07e1242e57b9c4fc7d8f55057f1ce1d30cc504aea58e349c3"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/spinner/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "stepper": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/stepper.tsx": "sha256:8ffad0f1bc95d92c225ed0b35d42a18b9880f6e52d162cc43b75d7427dfdfbbe"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/stepper/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "rating": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/rating.tsx": "sha256:09d4799a9efe3de979b3de0fc85a979ba6929aed10d44a0d1400b15412507cd3"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/rating/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "tooltip": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/tooltip.tsx": "sha256:2dc89d5cfd80597deb4f0eee0d81db7620e1e38b5a2cba41ac54a719017e8adf"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/tooltip/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "avatar": {
+      "version": "1.0.4",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/avatar.tsx": "sha256:f459b3ca4aaf7a30ee14a3e0fdbc53c2bfde5c87314648fd261311f09f2071cf"
+      },
+      "snapshot": {
+        "version": "1.0.4",
+        "path": ".dig/snapshots/avatar/1.0.4",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "count-up": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/count-up.tsx": "sha256:cea1bf4111fea9566e68939059a1f9b0c71d81421c1f91ae75e63bfe0577bd6a"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/count-up/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "utils": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/utils.ts": "sha256:7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/utils/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "slot": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/slot.tsx": "sha256:7306518953cccfad7374123adf6b1d06179e28c90233e9c99a6ac44062e745dd"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/slot/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "use-controllable-state": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/use-controllable-state.ts": "sha256:48d0a59bf45c0c343a498e6702001beda93060c13a827a570430bb3775b8b699"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/use-controllable-state/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "persian": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/persian.ts": "sha256:0c5183e8cf0d4fdbb15dc311c06653211bf0646d16f70488cd782acb3c3ebb90"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/persian/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "icons": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/icons.tsx": "sha256:50d2ff9b7710b6453980cc36724fe3ebff47072e06783030862a8f7ef4f3b2b6"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/icons/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "dialog": {
+      "version": "1.0.2",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/dialog.tsx": "sha256:25180beddca6befebef142c137a9779338353e3e26541ebb51641c04b2279fef"
+      },
+      "snapshot": {
+        "version": "1.0.2",
+        "path": ".dig/snapshots/dialog/1.0.2",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "use-dismissable-layer": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/use-dismissable-layer.ts": "sha256:111cc239adb5dcd42856f092615d45b4ffc060451c8189fe9c9a34ce9d5fa6b1"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/use-dismissable-layer/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "use-focus-trap": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/use-focus-trap.ts": "sha256:ae07004243ff6c16317ff88ff413dd1af93de2930653f28d862af374a45c3bb3"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/use-focus-trap/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "use-presence": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/use-presence.ts": "sha256:6ee777a35beac17063d012e3f2c722571cf4049965fc1489e76d6486c188ca9c"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/use-presence/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "use-scroll-lock": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/use-scroll-lock.ts": "sha256:0fef2624158c48fce349e68f6f6bd078a422ec7442665891c21133669872ad8b"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/use-scroll-lock/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "input": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/input.tsx": "sha256:63408606e3aff5bf0c40cd0881aa7fc3729744f33deb411ef533ffc53032e381"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/input/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "label": {
+      "version": "1.0.1",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/label.tsx": "sha256:3558d80b2e8f47f2296c17205b6456e302f2921d85e744b46fb92af1e9878eb2"
+      },
+      "snapshot": {
+        "version": "1.0.1",
+        "path": ".dig/snapshots/label/1.0.1",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "textarea": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/textarea.tsx": "sha256:9edf81c8b0a37c3ad5cad646723546134332344ea4162bc653cc14dc096a34fd"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/textarea/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "interaction": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/interaction.ts": "sha256:9ab018442b7d369264da850027b08d898ab8e15e5e56983737d5539aa469ff96"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/interaction/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "toggle": {
+      "version": "1.0.2",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/toggle.tsx": "sha256:7b05da18b7acba82e2f7fb5d9410d244412ebe9c92898e04980f1a312f463b11"
+      },
+      "snapshot": {
+        "version": "1.0.2",
+        "path": ".dig/snapshots/toggle/1.0.2",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "checkbox": {
+      "version": "1.0.2",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/checkbox.tsx": "sha256:2def57e4661136ac34a98c3b6d6f7b594d29df856fa1ba8a42ad57145e709b2e"
+      },
+      "snapshot": {
+        "version": "1.0.2",
+        "path": ".dig/snapshots/checkbox/1.0.2",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "skeleton": {
+      "version": "1.1.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/components/ui/skeleton.tsx": "sha256:16b70fd7a1d7219203f8be1d2de55e0f0a26fd94e0b92a4a7dd77b93621c8bb1"
+      },
+      "snapshot": {
+        "version": "1.1.0",
+        "path": ".dig/snapshots/skeleton/1.1.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "portal": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/portal.tsx": "sha256:04e1f88a8abc6f50f9b6b9bcb52bff0180f342c3af3a1cec4232fe67a340576f"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/portal/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "positioning": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/positioning.ts": "sha256:e0f7087034136c685fa55168b9bf48f5a25bf157bd73174083e8f153fb2bf388"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/positioning/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "use-floating-position": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/primitives/use-floating-position.ts": "sha256:7f5dafe23ff7b51587c9c3d49b46d2d7604aecb58a8810f6c143f5f657f5b819"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/use-floating-position/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    },
+    "digit-input": {
+      "version": "1.0.0",
+      "registryUrl": "https://docs.digdesign.ir",
+      "installedAt": "2026-12-25T19:50:23.834Z",
+      "files": {
+        "src/lib/digit-input.ts": "sha256:df7d1fd99ad453db4fe626a3ba0733e20cedb8dfbe422bc030880a7ec9df28db"
+      },
+      "snapshot": {
+        "version": "1.0.0",
+        "path": ".dig/snapshots/digit-input/1.0.0",
+        "installedAt": "2026-12-25T19:50:23.834Z"
+      }
+    }
+  }
+}

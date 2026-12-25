@@ -1,0 +1,136 @@
+@lesson 5|A1|Spiel und Spaß|بازی و سرگرمی|از ورزش و سرگرمی‌هات بگو و تعریف کن دیروز چی کار کردی|Münster
+@w ورزش
+der Sport|(nur Singular)|ورزش|Ich mache dreimal pro Woche Sport.|هفته‌ای سه بار ورزش می‌کنم.
+die Mannschaft|die Mannschaften|تیم|Unsere Mannschaft hat gewonnen.|تیم ما برد.
+das Spiel|die Spiele|بازی|Das Spiel war spannend.|بازی هیجان‌انگیز بود.
+das Training|die Trainings|تمرین ورزشی|Das Training ist immer dienstags.|تمرین همیشه سه‌شنبه‌هاست.
+trainieren|er trainiert, hat trainiert|تمرین کردن|Sie trainiert für den Marathon.|او برای ماراتن تمرین می‌کند.
+laufen|er läuft, ist gelaufen|دویدن، راه رفتن|Er läuft jeden Morgen.|او هر روز صبح می‌دود.
+schwimmen|er schwimmt, ist geschwommen|شنا کردن|Im Sommer schwimme ich im See.|تابستان در دریاچه شنا می‌کنم.
+Rad fahren|er fährt Rad, ist Rad gefahren|دوچرخه‌سواری کردن|In Münster fahren alle Rad.|در مونستر همه دوچرخه‌سواری می‌کنند.
+der Fußball|die Fußbälle|فوتبال، توپ فوتبال|Spielst du gern Fußball?|فوتبال دوست داری؟
+reiten|er reitet, ist geritten|سوارکاری کردن|Meine Schwester reitet gern.|خواهرم سوارکاری دوست دارد.
+das Ziel|die Ziele|هدف، خط پایان|Mein Ziel ist B1.|هدف من سطح B1 است.
+der Muskelkater|(nur Singular)|گرفتگی عضله بعد از ورزش|Ich habe Muskelkater in den Beinen.|پاهایم بعد از ورزش گرفته.
+gewinnen|er gewinnt, hat gewonnen|بردن، برنده شدن|Wer gewinnt heute?|امروز کی می‌برد؟
+@w سرگرمی و وقت آزاد
+die Freizeit|(nur Singular)|وقت آزاد|Was machst du in deiner Freizeit?|در وقت آزادت چه کار می‌کنی؟
+tanzen|er tanzt, hat getanzt|رقصیدن|Wir haben die ganze Nacht getanzt.|تمام شب رقصیدیم.
+Musik hören|er hört Musik, hat Musik gehört|موسیقی گوش دادن|Ich höre im Bus Musik.|در اتوبوس موسیقی گوش می‌دهم.
+die Gitarre|die Gitarren|گیتار|Er spielt Gitarre.|او گیتار می‌زند.
+das Klavier|die Klaviere|پیانو|Das Klavier ist sehr alt.|این پیانو خیلی قدیمی است.
+fernsehen|er sieht fern, hat ferngesehen|تلویزیون تماشا کردن|Abends sehe ich selten fern.|شب‌ها کم تلویزیون می‌بینم.
+lesen|er liest, hat gelesen|خواندن|Sie liest gerade ein Buch.|او الان دارد کتاب می‌خواند.
+das Buch|die Bücher|کتاب|Das Buch ist spannend.|کتاب هیجان‌انگیزی است.
+die Zeitung|die Zeitungen|روزنامه|Opa liest jeden Tag die Zeitung.|پدربزرگ هر روز روزنامه می‌خواند.
+Schach spielen|er spielt Schach, hat Schach gespielt|شطرنج بازی کردن|Wir spielen oft Schach.|ما زیاد شطرنج بازی می‌کنیم.
+feiern|er feiert, hat gefeiert|جشن گرفتن|Heute feiern wir Geburtstag.|امروز جشن تولد داریم.
+gern||با میل، دوست داشتن|Ich tanze gern.|رقصیدن را دوست دارم.
+lieber||ترجیحاً|Ich bleibe lieber zu Hause.|ترجیح می‌دهم خانه بمانم.
+@w فعل‌های روزمره
+aufstehen|er steht auf, ist aufgestanden|بلند شدن از خواب|Ich stehe um sieben auf.|ساعت هفت بیدار می‌شوم.
+anfangen|er fängt an, hat angefangen|شروع شدن|Wann fängt der Film an?|فیلم کی شروع می‌شود؟
+anrufen|er ruft an, hat angerufen|زنگ زدن|Ruf mich bitte an!|لطفاً بهم زنگ بزن!
+mitkommen|er kommt mit, ist mitgekommen|همراه آمدن|Kommst du mit?|همراهم می‌آیی؟
+stattfinden|es findet statt, hat stattgefunden|برگزار شدن|Das Konzert findet heute statt.|کنسرت امروز برگزار می‌شود.
+ausprobieren|er probiert aus, hat ausprobiert|امتحان کردن|Ich probiere das Rezept aus.|این دستور پخت را امتحان می‌کنم.
+suchen|er sucht, hat gesucht|دنبال چیزی گشتن|Ich suche meinen Schlüssel.|دنبال کلیدم می‌گردم.
+sehen|er sieht, hat gesehen|دیدن|Siehst du das Haus dort?|آن خانه را می‌بینی؟
+wissen|er weiß, hat gewusst|دانستن|Ich weiß es nicht.|نمی‌دانم.
+fahren|er fährt, ist gefahren|رفتن با وسیله، رانندگی کردن|Er fährt mit dem Bus.|او با اتوبوس می‌رود.
+passieren|es passiert, ist passiert|اتفاق افتادن|Was ist passiert?|چه اتفاقی افتاده؟
+schaffen|er schafft, hat geschafft|از پس کاری برآمدن|Du schaffst das!|از پسش برمی‌آیی!
+@w حس‌ها و کلمه‌های دیگر
+glücklich||خوشحال، خوشبخت|Wir sind sehr glücklich.|ما خیلی خوشحالیم.
+zufrieden||راضی|Der Trainer ist zufrieden.|مربی راضی است.
+anstrengend||خسته‌کننده و پرزحمت|Der Tag war anstrengend.|روز پرزحمتی بود.
+begeistert||هیجان‌زده، مشتاق|Das Publikum ist begeistert.|تماشاچی‌ها به وجد آمده‌اند.
+wunderbar||فوق‌العاده|Das Wetter ist wunderbar.|هوا فوق‌العاده است.
+blöd||مسخره، ضدحال|Das ist wirklich blöd.|واقعاً ضدحال است.
+allein||تنها|Ich wohne allein.|تنها زندگی می‌کنم.
+wieder||دوباره|Ich komme bald wieder.|زود دوباره می‌آیم.
+jetzt||الان|Ich muss jetzt gehen.|الان باید بروم.
+das Gefühl|die Gefühle|احساس|Das ist ein gutes Gefühl.|حس خوبی است.
+der Vorteil|die Vorteile|مزیت|Ein Vorteil ist der Preis.|یک مزیتش قیمت است.
+der Nachteil|die Nachteile|عیب، ضعف|Der Nachteil: Es ist weit weg.|عیبش این است که دور است.
+die Anmeldung|die Anmeldungen|ثبت‌نام|Die Anmeldung ist online.|ثبت‌نام آنلاین است.
+@g Verben mit Vokalwechsel|فعل‌هایی که مصوتشان عوض می‌شود
+p بعضی فعل‌های پرکاربرد فقط در {du} و {er/sie/es} مصوتشان عوض می‌شود. سه الگو داریم: {a → ä}، {e → i} و {e → ie}. بقیه‌ی شخص‌ها عادی‌اند.
+t |fahren|laufen|sprechen|lesen|wissen
+r ich|fahre|laufe|spreche|lese|weiß
+r du|fährst|läufst|sprichst|liest|weißt
+r er/sie/es|fährt|läuft|spricht|liest|weiß
+r wir|fahren|laufen|sprechen|lesen|wissen
+n {wissen} مثل فعل‌های مودال است: {ich weiß} و {er weiß} پسوند ندارند.
+e Er schläft noch.|هنوز خواب است.
+e Liest du gern Krimis?|داستان پلیسی دوست داری؟
+x gap|Tim ___ jeden Tag fünf Kilometer.|läuft|lauft,laufe,laufen|تیم هر روز پنج کیلومتر می‌دود.|laufen: er läuft
+x gap|___ du mit dem Fahrrad?|Fährst|Fahrst,Fährt,Fahren|با دوچرخه می‌روی؟|fahren: du fährst
+x gap|Anna ___ gern Zeitung.|liest|lest,lese,lesen|آنا روزنامه خواندن را دوست دارد.|lesen: sie liest
+x type|Er ___ sehr gut Deutsch. (sprechen)|spricht|او خیلی خوب آلمانی حرف می‌زند.|e به i تبدیل می‌شود.
+x type|Das ___ ich leider nicht. (wissen)|weiß|متأسفانه این را نمی‌دانم.|ich weiß بدون پسوند
+@g Trennbare Verben|فعل‌های جداشدنی
+p فعل‌هایی مثل {aufstehen} یا {anrufen} دو تکه‌اند. در جمله‌ی ساده پیشوند جدا می‌شود و می‌رود **آخر جمله**. با فعل مودال، دو تکه دوباره به هم می‌چسبند.
+t 1|2|...|آخر
+r Ich|stehe|um sieben|auf.
+r Wann|fängt|der Kurs|an?
+r Ich|muss|um sieben|aufstehen.
+n تکیه‌ی صدا روی پیشوند است: {ÁUFstehen}. پیشوندهای {be-}، {ver-}، {er-}، {ent-}، {ge-} و {zer-} هیچ‌وقت جدا نمی‌شوند.
+e Ich rufe dich später an.|بعداً بهت زنگ می‌زنم.
+x order|Ich stehe jeden Tag früh auf.|هر روز زود بیدار می‌شوم.
+x order|Kommst du heute Abend mit?|امشب همراهم می‌آیی؟
+x order|Ich muss morgen früh aufstehen.|فردا باید زود بیدار شوم.
+x gap|Der Film fängt um acht ___.|an|auf,mit,statt|فیلم ساعت هشت شروع می‌شود.|anfangen: پیشوند an
+x gap|Das Training ___ heute nicht statt.|findet|finden,fängt,kommt|تمرین امروز برگزار نمی‌شود.|stattfinden: es findet ... statt
+@g Perfekt: regelmäßige Verben|گذشته (پرفکت) با فعل‌های باقاعده
+p برای تعریف کردن گذشته در حرف زدن از پرفکت استفاده می‌کنیم: {haben} در جایگاه دوم و {Partizip II} در آخر جمله. فعل باقاعده این‌طور ساخته می‌شود: {ge-} + ریشه + {-t}.
+t مصدر|Partizip II|الگو
+r spielen|gespielt|ge-...-t
+r arbeiten|gearbeitet|ge-...-et
+r trainieren|trainiert|-ieren بدون ge
+r anmelden|angemeldet|پیشوند + ge
+r besuchen|besucht|be- بدون ge
+n فعل‌های حرکت و تغییر حالت به جای {haben} با {sein} می‌آیند: {Ich bin gewandert.} و {Was ist passiert?}
+e Wir haben gestern Fußball gespielt.|دیروز فوتبال بازی کردیم.
+x gap|Gestern habe ich Tennis ___.|gespielt|spielt,gespielen,spielen|دیروز تنیس بازی کردم.|ge + spiel + t
+x gap|Er hat drei Stunden ___.|trainiert|getrainiert,trainieren,getrainieren|او سه ساعت تمرین کرد.|فعل‌های -ieren پیشوند ge نمی‌گیرند.
+x gap|Wir ___ am Sonntag gewandert.|sind|haben,hat,ist|یکشنبه پیاده‌روی کردیم.|wandern فعل حرکت است: sein
+x type|Ich habe den ganzen Tag ___. (arbeiten)|gearbeitet|تمام روز کار کردم.|ریشه به t ختم می‌شود، پس -et
+x type|Was hast du am Wochenende ___? (machen)|gemacht|آخر هفته چه کار کردی؟|ge + mach + t
+x order|Gestern haben wir lange getanzt.|دیروز خیلی رقصیدیم.
+@g gern, lieber, nicht gern|دوست داشتن با gern
+p برای «از کاری خوشم می‌آید» لازم نیست فعل جدا بیاوری. فقط {gern} را بعد از فعل بگذار. برای ترجیح دادن {lieber} و برای دوست نداشتن {nicht gern} می‌آید.
+t درجه|مثال
+r + دوست دارم|Ich schwimme gern.
+r ++ ترجیح می‌دهم|Ich tanze lieber.
+r - دوست ندارم|Ich laufe nicht gern.
+e Was machst du gern?|چه کاری را دوست داری؟
+x order|Ich spiele gern Schach.|شطرنج را دوست دارم.
+x gap|Ich trinke gern Tee, aber noch ___ Kaffee.|lieber|gern,gut,sehr|چای دوست دارم، ولی قهوه را بیشتر.|ترجیح: lieber
+x order|Meine Schwester kocht nicht gern.|خواهرم آشپزی دوست ندارد.
+@d بعد از مسابقه|توبیاس روی مبل افتاده و فلوریان زنگ می‌زند.
+m Florian|Hi Tobias! Kommst du heute Abend mit ins Kino?|سلام توبیاس! امشب همراهمون می‌آی سینما؟
+f Tina|Hier ist Tina. Tobias liegt auf dem Sofa und schläft.|تینا هستم. توبیاس روی مبل دراز کشیده و خوابه.
+m Florian|Um sechs Uhr abends? Was ist denn passiert?|ساعت شش عصر؟ مگه چی شده؟
+f Tina|Er ist gestern beim Campuslauf gestartet. Zehn Kilometer!|دیروز تو مسابقه‌ی دوی دانشگاه شرکت کرد. ده کیلومتر!
+m Florian|Wow! Hat er viel trainiert?|وای! خیلی تمرین کرده بود؟
+f Tina|Nein, nur einen Tag. Jetzt hat er Muskelkater.|نه، فقط یه روز. الان بدنش گرفته.
+m Florian|Oh je! Dann schauen wir lieber bei euch einen Film.|ای بابا! پس ترجیحاً خونه‌ی شما فیلم می‌بینیم.
+f Tina|Gute Idee. Bring bitte Pizza mit!|فکر خوبیه. لطفاً پیتزا هم بیار!
+q|فلوریان اول چه پیشنهادی می‌دهد؟|ins Kino gehen|Sport machen;Pizza essen
+q|توبیاس چقدر تمرین کرده بود؟|einen Tag|zehn Tage;gar nicht
+q|توبیاس الان چه مشکلی دارد؟|Muskelkater|Fieber;keine Zeit
+@a
+Ich hab keinen Bock.|حوصله‌ش رو ندارم.|خیلی خودمانی و جوان‌پسند. نسخه‌ی خنثی: Ich habe keine Lust.
+Auf keinen Fall!|به هیچ وجه!|رد کردن محکم. برعکسش Auf jeden Fall! یعنی «حتماً!»
+Das macht Spaß!|کیف می‌ده!|دقت کن: نمی‌گویند Das ist Spaß، می‌گویند macht Spaß.
+Viel Glück!|موفق باشی!|قبل از مسابقه یا امتحان. قبل از یک تفریح بگو Viel Spaß!
+Krass!|عجب! ناجور!|هم برای چیز خیلی خوب و هم خیلی بد. فقط با دوست‌ها استفاده کن.
+Komm, wir gehen eine Runde laufen.|پاشو بریم یه دور بدویم.|eine Runde یعنی «یک دور»؛ برای هر کار کوتاهی به کار می‌رود: eine Runde schlafen.
+@s sp und st am Anfang|اول کلمه یا هجا sp را «شپ» و st را «شت» بخوان: Sport می‌شود «شپورت». وسط یا آخر کلمه همان «سپ» و «ست» است: Post, fast.
+der Sport|ʃpɔʁt|ورزش
+spielen|ˈʃpiːlən|بازی کردن
+aufstehen|ˈaʊ̯fˌʃteːən|بیدار شدن
+die Stadt|ʃtat|شهر
+der Test|tɛst|آزمون
+anstrengend|ˈanˌʃtʁɛŋənt|پرزحمت

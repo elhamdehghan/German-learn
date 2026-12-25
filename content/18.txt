@@ -1,0 +1,130 @@
+@lesson 18|A2|Von den Alpen bis ans Meer|از آلپ تا دریا|تعطیلات رو برنامه‌ریزی کن، مقایسه کن و بگو کجا قشنگ‌ترینه|Bodensee
+@w طبیعت
+die Alpen|(nur Plural)|کوه‌های آلپ|Im Winter fahren wir in die Alpen.|زمستان به آلپ می‌رویم.
+das Meer|die Meere|دریا|Das Meer ist heute ruhig.|دریا امروز آرام است.
+der See|die Seen|دریاچه|Der See ist sehr tief.|دریاچه خیلی عمیق است.
+die See|(nur Singular)|دریا (دریای شمال یا بالتیک)|Wir machen Urlaub an der See.|تعطیلات را کنار دریا می‌گذرانیم.
+das Ufer|die Ufer|کرانه، ساحل دریاچه|Am Ufer steht ein altes Schloss.|کنار آب قصری قدیمی هست.
+die Luft|die Lüfte|هوا (برای تنفس)|Die Luft in den Bergen ist klar.|هوای کوهستان پاک است.
+die Pflanze|die Pflanzen|گیاه|Auf der Insel wachsen tropische Pflanzen.|در جزیره گیاهان گرمسیری می‌روید.
+der Vogel|die Vögel|پرنده|Hörst du die Vögel?|صدای پرنده‌ها را می‌شنوی؟
+der Stein|die Steine|سنگ|Der Strand ist voller Steine.|ساحل پر از سنگ است.
+die Ruhe|(nur Singular)|آرامش، سکوت|Hier finde ich Ruhe.|اینجا آرامش پیدا می‌کنم.
+der Wanderweg|die Wanderwege|مسیر پیاده‌روی|Der Wanderweg führt zum Gipfel.|مسیر به قله می‌رسد.
+frisch||تازه، خنک|Ich brauche frische Luft.|هوای تازه لازم دارم.
+@w سفر و اقامت
+der Urlaub|die Urlaube|تعطیلات، مرخصی|Schönen Urlaub!|تعطیلات خوش بگذره!
+das Schiff|die Schiffe|کشتی|Das Schiff fährt um zehn ab.|کشتی ساعت ده حرکت می‌کند.
+die Fähre|die Fähren|کشتی مسافربر|Mit der Fähre sind wir schneller.|با کشتی زودتر می‌رسیم.
+der Hafen|die Häfen|بندر|Am Hafen gibt es frischen Fisch.|در بندر ماهی تازه هست.
+das Flugzeug|die Flugzeuge|هواپیما|Das Flugzeug landet pünktlich.|هواپیما سر وقت می‌نشیند.
+fliegen|er fliegt, ist geflogen|پرواز کردن|Wir fliegen nach Teheran.|به تهران پرواز می‌کنیم.
+die Ferienwohnung|die Ferienwohnungen|خانه‌ی اجاره‌ای تعطیلات|Die Ferienwohnung hat eine Küche.|خانه‌ی تعطیلات آشپزخانه دارد.
+die Pension|die Pensionen|مهمان‌پذیر|Die Pension ist klein und familiär.|مهمان‌پذیر کوچک و خانوادگی است.
+das Doppelzimmer|die Doppelzimmer|اتاق دونفره|Ein Doppelzimmer für drei Nächte, bitte.|یک اتاق دونفره برای سه شب لطفاً.
+die Halbpension|(nur Singular)|اقامت با دو وعده غذا|Wir nehmen Halbpension.|اقامت با دو وعده غذا می‌گیریم.
+das Wohnmobil|die Wohnmobile|ماشین کمپر|Sie reisen mit dem Wohnmobil.|با کمپر سفر می‌کنند.
+ankommen|er kommt an, ist angekommen|رسیدن|Wann kommt ihr an?|کِی می‌رسید؟
+@w تفریح
+die Erholung|(nur Singular)|استراحت، تجدید قوا|Ich brauche dringend Erholung.|واقعاً به استراحت نیاز دارم.
+das Erlebnis|die Erlebnisse|تجربه، ماجرا|Der Flug war ein tolles Erlebnis.|پرواز تجربه‌ی بی‌نظیری بود.
+baden|er badet, hat gebadet|آب‌تنی کردن|Im See kann man baden.|در دریاچه می‌شود آب‌تنی کرد.
+klettern|er klettert, ist geklettert|صخره‌نوردی کردن، بالا رفتن|Die Kinder klettern auf den Baum.|بچه‌ها از درخت بالا می‌روند.
+segeln|er segelt, ist gesegelt|قایق‌سواری بادبانی|Am Wochenende segeln wir.|آخر هفته قایق‌سواری می‌کنیم.
+tauchen|er taucht, hat getaucht|غواصی کردن|Kannst du tauchen?|غواصی بلدی؟
+springen|er springt, ist gesprungen|پریدن|Er springt ins Wasser.|می‌پرد توی آب.
+faulenzen|er faulenzt, hat gefaulenzt|لش کردن، بیکار استراحت کردن|Heute will ich nur faulenzen.|امروز فقط می‌خواهم لم بدهم.
+das Schwimmbad|die Schwimmbäder|استخر|Das Schwimmbad ist beheizt.|استخر گرم است.
+sich lohnen|es lohnt sich, hat sich gelohnt|ارزش داشتن|Der Weg lohnt sich!|به راهش می‌ارزد!
+sich aufwärmen|er wärmt sich auf, hat sich aufgewärmt|خود را گرم کردن|Wir wärmen uns am Kamin auf.|کنار شومینه گرم می‌شویم.
+das Schloss|die Schlösser|قصر، قفل|Das Schloss liegt auf einem Berg.|قصر روی کوه است.
+@w توصیف
+fantastisch||فوق‌العاده|Die Aussicht war fantastisch.|منظره فوق‌العاده بود.
+großartig||باشکوه، عالی|Das ist eine großartige Idee.|ایده‌ی محشری است.
+herrlich||دل‌انگیز|Was für ein herrlicher Tag!|چه روز دل‌انگیزی!
+perfekt||کامل، بی‌نقص|Das Wetter ist perfekt.|هوا عالی است.
+unbeliebt||نامحبوب|Montage sind unbeliebt.|دوشنبه‌ها محبوب نیستند.
+jung||جوان|Als ich jung war, reiste ich viel.|وقتی جوان بودم زیاد سفر می‌کردم.
+alt||پیر، قدیمی|Wie alt bist du?|چند سالت است؟
+beide||هر دو|Wir beide lieben das Meer.|هر دوی ما عاشق دریاییم.
+sogar||حتی|Es gibt sogar eine Sauna.|حتی سونا هم دارد.
+genauso||به همان اندازه|Der See ist genauso schön wie das Meer.|دریاچه به قشنگی دریاست.
+nirgends||هیچ‌جا|Nirgends ist es so schön wie hier.|هیچ‌جا مثل اینجا قشنگ نیست.
+sonst||وگرنه، به‌علاوه|Beeil dich, sonst kommen wir zu spät.|عجله کن، وگرنه دیر می‌رسیم.
+der Hunger|(nur Singular)|گرسنگی|Ich habe riesigen Hunger.|خیلی گرسنه‌ام.
+@g Komparativ und Superlativ|مقایسه: تر و ترین
+p «تر» = {-er} و «ترین» = {am -sten}. خیلی از صفت‌های یک‌هجایی اوملاوت می‌گیرند: {alt → älter}. چندتای پرکاربرد هم بی‌قاعده‌اند.
+t Positiv|Komparativ|Superlativ
+r schön|schöner|am schönsten
+r alt|älter|am ältesten
+r groß|größer|am größten
+r gut|besser|am besten
+r viel|mehr|am meisten
+r gern|lieber|am liebsten
+r hoch|höher|am höchsten
+r teuer|teurer|am teuersten
+n آلمانی هیچ‌وقت {mehr schön} نمی‌گوید! همیشه {schöner}.
+e Im Süden ist es wärmer als im Norden.|جنوب گرم‌تر از شمال است.
+x gap|Der Zug ist ___ als der Bus.|schneller|mehr schnell,schnell,schnellsten|قطار سریع‌تر از اتوبوس است.|-er برای مقایسه
+x gap|Mein Bruder ist ___ als ich.|älter|alter,ältest,mehr alt|برادرم از من بزرگ‌تر است.|alt اوملاوت می‌گیرد: älter
+x gap|Welcher Berg ist am ___?|höchsten|höhersten,hochsten,höher|کدام کوه بلندترین است؟|hoch بی‌قاعده: am höchsten
+x type|Dein Deutsch wird immer ___! (gut)|besser|آلمانی‌ات روزبه‌روز بهتر می‌شود!|gut, besser, am besten
+x type|Am ___ esse ich Pizza. (gern)|liebsten|از همه بیشتر پیتزا دوست دارم.|gern, lieber, am liebsten
+x order|Das Meer ist schöner als der See.|دریا قشنگ‌تر از دریاچه است.
+@g so ... wie / als|مثلِ یا از؟
+p اگر دو چیز برابرند: {(genau)so + صفت + wie}. اگر فرق دارند: {Komparativ + als}. خیلی از خود آلمانی‌ها هم به اشتباه {besser wie} می‌گویند، تو نگو!
+t رابطه|مثال
+r برابر|Berlin ist so laut wie Teheran.
+r نابرابر|Berlin ist grüner als Teheran.
+r منفی|Der See ist nicht so kalt wie das Meer.
+x gap|Mia ist genauso groß ___ Ben.|wie|als,so,dass|میا هم‌قد بن است.|برابر: wie
+x gap|Fliegen ist teurer ___ Zugfahren.|als|wie,so,dass|پرواز گران‌تر از قطار است.|نابرابر: als
+x order|Hier ist es nicht so teuer wie in Zürich.|اینجا به گرانی زوریخ نیست.
+x pick|کدام درست است؟|Sie ist jünger als ich.|Sie ist jünger wie ich.;Sie ist mehr jung als ich.|Komparativ + als
+@g werden: Veränderung|شدن: werden
+p {werden} به‌تنهایی یعنی «شدن»: برای شغل، سن، هوا و حالت. {er wird Arzt} یعنی دکتر می‌شود.
+t |werden|مثال
+r ich|werde|Ich werde 30.
+r du|wirst|Du wirst müde.
+r er/sie/es|wird|Es wird dunkel.
+r wir|werden|Wir werden Eltern!
+r ihr|werdet|Ihr werdet nass!
+n پرفکت: {ist geworden}: {Es ist kalt geworden.}
+x gap|Es ___ langsam dunkel.|wird|werdet,wirst,würde|کم‌کم هوا تاریک می‌شود.|es wird
+x gap|Was willst du ___?|werden|sein worden,geworden,wirst|می‌خواهی چه‌کاره شوی؟|بعد از مودال مصدر می‌آید.
+x gap|Gestern ist es kalt ___.|geworden|werden,gewesen worden,wurde|دیروز هوا سرد شد.|پرفکت: geworden
+x order|Meine Tochter wird im Mai drei.|دخترم در ماه مه سه ساله می‌شود.
+@g was für ein|چه جور ...؟
+p {Was für ein ...?} نوع و ویژگی را می‌پرسد، در حالی که {welcher} از بین چند گزینه‌ی مشخص انتخاب می‌کند. برای ابراز احساس هم عالی است: {Was für ein Tag!}
+t سؤال|جواب
+r Was für ein Zimmer möchten Sie?|Ein ruhiges Zimmer mit Balkon.
+r Welches Zimmer nehmen Sie?|Das Zimmer im ersten Stock.
+x gap|Was für ___ Urlaub magst du?|einen|ein,eine,einem|چه جور تعطیلاتی دوست داری؟|مذکر آکوزاتیو: einen
+x gap|Was für ___ schöne Stadt!|eine|ein,einen,einer|چه شهر قشنگی!|die Stadt: eine
+x order|Was für ein Zimmer möchten Sie?|چه جور اتاقی می‌خواهید؟
+@d کوه یا دریا؟|اِوا و مانی درباره‌ی تعطیلات تصمیم می‌گیرند.
+f Eva|Also, wohin fahren wir im Sommer? Ich möchte am liebsten ans Meer.|خب، تابستون کجا بریم؟ من از همه بیشتر دریا رو دوست دارم.
+m Mani|Am Meer ist es im August zu voll. In den Bergen ist es ruhiger.|دریا توی آگوست خیلی شلوغه. کوه آروم‌تره.
+f Eva|Aber in den Bergen kann man nicht baden!|ولی توی کوه نمی‌شه آب‌تنی کرد!
+m Mani|Wie wäre es mit dem Bodensee? Da gibt es beides: Wasser und Berge.|دریاچه‌ی کنستانس چطوره؟ اونجا هر دو هست: آب و کوه.
+f Eva|Gute Idee! Ist eine Ferienwohnung billiger als ein Hotel?|فکر خوبیه! خونه‌ی اجاره‌ای از هتل ارزون‌تره؟
+m Mani|Ja, viel billiger. Und wir können selbst kochen.|آره، خیلی ارزون‌تر. خودمون هم می‌تونیم آشپزی کنیم.
+f Eva|Super! Dann mieten wir auch Fahrräder und fahren um den See.|عالی! پس دوچرخه هم اجاره می‌کنیم و دور دریاچه رو می‌گردیم.
+m Mani|Um den ganzen See? Das sind 260 Kilometer!|دور کل دریاچه؟ ۲۶۰ کیلومتره!
+q|چرا مانی دریا را نمی‌خواهد؟|خیلی شلوغ است|خیلی گران است;آب سرد است
+q|آخرش کجا می‌روند؟|zum Bodensee|ans Meer;in die Alpen
+q|کجا اقامت می‌کنند؟|in einer Ferienwohnung|im Hotel;im Zelt
+@a
+Ab in den Urlaub!|پیش به سوی تعطیلات!|Ab + مقصد یعنی «بزن بریم»: Ab ins Bett! یعنی برو بخواب!
+Da ist der Wurm drin.|یه جای کار می‌لنگه.|لفظاً «کرم توش است»؛ وقتی کاری مدام خراب می‌شود.
+Ich verstehe nur Bahnhof.|هیچی نمی‌فهمم.|لفظاً «فقط ایستگاه را می‌فهمم». محبوب‌ترین اصطلاح برای زبان‌آموزها!
+Das ist nicht das Gelbe vom Ei.|چنگی به دل نمی‌زنه.|لفظاً «زرده‌ی تخم‌مرغ نیست»؛ یعنی عالی نیست.
+Man sieht sich!|می‌بینمت!|خداحافظی خودمانی وقتی قرار مشخصی نداری.
+Fernweh haben|هوس سفر داشتن|برعکس Heimweh (دلتنگی خانه). کلمه‌ای که در فارسی و انگلیسی نیست.
+@s Satzmelodie|در جمله‌ی خبری و سؤال با W لحن در آخر پایین می‌آید. در سؤال بله/خیر بالا می‌رود. در مقایسه روی کلمه‌ی مهم تکیه کن. pf، ng و ö را هم مرور کن.
+die Pflanze|ˈpflantsə|گیاه
+höher|ˈhøːɐ|بلندتر
+die Ruhe|ˈʁuːə|آرامش
+das Flugzeug|ˈfluːkˌtsɔʏ̯k|هواپیما
+der Hafen|ˈhaːfn̩|بندر
+am schönsten|ˈʃøːnstn̩|قشنگ‌ترین

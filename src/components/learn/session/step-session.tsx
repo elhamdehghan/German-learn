@@ -1,0 +1,102 @@
+"use client"
+
+import { useRouter } from "next/navigation"
+import { useCallback, useState } from "react"
+
+import { useNow } from "@/lib/learn/clock"
+import { course, findStep, lessonOutline, lineOf, loadLesson } from "@/lib/learn/course"
+import { applySession, isStepDone, isStepOpen, streak } from "@/lib/learn/progress"
+import { buildSession, seeded } from "@/lib/learn/session"
+import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
+
+import { SessionLoading, SessionNotice } from "./loading"
+import { type Outcome, Player } from "./player"
+import { Result } from "./result"
+import { useSession } from "./use-session"
+
+const PASS = 0.8
+
+export function StepSession({ id }: { id: string }) {
+  const step = findStep(id)!
+  const lesson = lessonOutline(step.lesson)!
+  const router = useRouter()
+  const progress = useProgress()
+  const now = useNow()
+  const [done, setDone] = useState<{ outcome: Outcome; xp: number; passed: boolean; missed: { de: string; fa: string }[] } | null>(null)
+  const exam = step.kind === "exam"
+
+  const build = useCallback(
+    async (seed: number) => {
+      const { lesson: n, kind, index } = findStep(id)!
+      return buildSession(await loadLesson(n), kind, index, seeded(seed))
+    },
+    [id],
+  )
+  const session = useSession(build)
+
+  if (!progress) return <SessionLoading />
+  if (!done && !isStepOpen(progress, id)) {
+    return <SessionNotice title="این ایستگاه هنوز بسته است" text="اول ایستگاه‌های قبلی را تمام کن، یا از نقشه آزمون پرش بده." />
+  }
+  if (session.failed) {
+    return <SessionNotice title="درس بارگذاری نشد" text="اینترنت را بررسی کن و دوباره وارد این درس شو." />
+  }
+
+  async function onDone(outcome: Outcome) {
+    const passed = !exam || outcome.accuracy >= PASS
+    const repeat = isStepDone(getProgress(), id)
+    const xp = passed ? (repeat ? 5 : exam ? 20 : 10) + (outcome.accuracy === 1 ? 5 : 0) : 5
+    updateProgress((p) =>
+      applySession(p, {
+        stepId: passed ? id : undefined,
+        accuracy: outcome.accuracy,
+        xp,
+        words: outcome.words,
+        now: Date.now(),
+        device: deviceId(),
+      }),
+    )
+    const words = (await loadLesson(step.lesson)).words.flatMap((group) => group.items)
+    const missed = words.filter((w) => outcome.missedWords.includes(w.id)).slice(0, 6)
+    setDone({ outcome, xp, passed, missed })
+  }
+
+  if (done) {
+    const following = course[course.indexOf(step) + 1]
+    const nextLesson = following && lessonOutline(following.lesson)
+    const newCity = exam && nextLesson && nextLesson.n !== lesson.n
+    return (
+      <Result
+        passed={done.passed}
+        celebrate={exam || done.outcome.accuracy === 1}
+        title={!done.passed ? "هنوز کمی مانده" : exam ? `درس ${lesson.fa} تمام شد!` : done.outcome.accuracy === 1 ? "بی‌نقص!" : "یک ایستگاه جلوتر رفتی"}
+        text={
+          !done.passed
+            ? "برای رد شدن ۸۰٪ جواب درست لازم است. نکته‌های زیر را مرور کن و دوباره امتحان کن."
+            : exam
+              ? nextLesson
+                ? `بلیتت مهر خورد. مقصد بعدی: {${nextLesson.city}}`
+                : "همهٔ راه را آمدی، از {Tübingen} تا {Bodensee}. Herzlichen Glückwunsch!"
+              : `${done.outcome.right.toLocaleString("fa-IR")} جواب از ${done.outcome.total.toLocaleString("fa-IR")} تا را بار اول درست زدی.`
+        }
+        ticket={
+          done.passed && following
+            ? { line: lineOf(lesson), from: newCity ? lesson.city : step.title, to: newCity ? nextLesson.city : following.title }
+            : undefined
+        }
+        accuracy={done.outcome.accuracy}
+        xp={done.xp}
+        streak={streak(progress, now)}
+        weakTopics={done.outcome.weakTopics}
+        missed={done.missed}
+        next={following && { href: `/lernen/${following.lesson}/${following.key}`, label: newCity ? `حرکت به سمت درس ${following.lesson.toLocaleString("fa-IR")}` : "ایستگاه بعدی" }}
+        onRetry={() => {
+          setDone(null)
+          session.again()
+        }}
+      />
+    )
+  }
+  if (!session.items) return <SessionLoading />
+  return <Player key={session.run} items={session.items} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push("/")} />
+}

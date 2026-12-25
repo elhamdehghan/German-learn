@@ -1,0 +1,129 @@
+@lesson 11|A2|Neu in Köln|تازه‌وارد کلن|بگو چرا اینجایی، قوانین خونه رو بفهم و از احساست بگو|Köln
+@w زندگی دانشجویی
+das Studium|die Studien|تحصیل دانشگاهی|Das Studium dauert drei Jahre.|تحصیل سه سال طول می‌کشد.
+die Hochschule|die Hochschulen|مدرسه عالی، دانشگاه|Die Hochschule hat einen guten Ruf.|این دانشگاه خوش‌نام است.
+das Fach|die Fächer|رشته، درس|Welches Fach studierst du?|چه رشته‌ای می‌خوانی؟
+die Gebühr|die Gebühren|هزینه، کارمزد|Die Gebühren sind niedrig.|هزینه‌ها پایین است.
+die Bibliothek|die Bibliotheken|کتابخانه|Ich lerne in der Bibliothek.|در کتابخانه درس می‌خوانم.
+das Ausland|(nur Singular)|خارج از کشور|Sie studiert im Ausland.|او خارج از کشور تحصیل می‌کند.
+die Erfahrung|die Erfahrungen|تجربه|Das war eine tolle Erfahrung.|تجربه‌ی فوق‌العاده‌ای بود.
+der Alltag|(nur Singular)|زندگی روزمره|Der Alltag in Köln ist bunt.|زندگی روزمره در کلن رنگارنگ است.
+kennenlernen|er lernt kennen, hat kennengelernt|آشنا شدن|Hier lernt man schnell Leute kennen.|اینجا آدم زود با بقیه آشنا می‌شود.
+die Meinung|die Meinungen|نظر|Was ist deine Meinung?|نظرت چیست؟
+hoffen|er hofft, hat gehofft|امیدوار بودن|Ich hoffe, du kommst.|امیدوارم بیایی.
+ausländisch||خارجی|Es gibt viele ausländische Studierende.|دانشجوهای خارجی زیادی هستند.
+@w نظافت و قوانین
+abwaschen|er wäscht ab, hat abgewaschen|ظرف شستن|Wer wäscht heute ab?|امروز کی ظرف می‌شوید؟
+rausbringen|er bringt raus, hat rausgebracht|بیرون بردن|Ich bringe den Müll raus.|آشغال را می‌برم بیرون.
+staubsaugen|er staubsaugt, hat gestaubsaugt|جارو برقی کشیدن|Am Samstag staubsauge ich.|شنبه جارو می‌کشم.
+der Geschirrspüler|die Geschirrspüler|ماشین ظرفشویی|Räum bitte den Geschirrspüler aus.|لطفاً ماشین ظرفشویی را خالی کن.
+das Altpapier|(nur Singular)|کاغذ باطله|Das Altpapier kommt in die blaue Tonne.|کاغذ باطله در سطل آبی می‌رود.
+einschalten|er schaltet ein, hat eingeschaltet|روشن کردن (دستگاه)|Schalte bitte den Computer ein.|لطفاً کامپیوتر را روشن کن.
+ausschalten|er schaltet aus, hat ausgeschaltet|خاموش کردن (دستگاه)|Hast du das Licht ausgeschaltet?|چراغ را خاموش کردی؟
+abschließen|er schließt ab, hat abgeschlossen|قفل کردن، به پایان رساندن|Schließ bitte die Tür ab.|لطفاً در را قفل کن.
+die Haustür|die Haustüren|درِ ورودی ساختمان|Die Haustür ist nachts zu.|درِ ورودی شب‌ها بسته است.
+die Regel|die Regeln|قانون|Unsere WG hat wenige Regeln.|خانه‌ی ما قانون کمی دارد.
+abwechselnd||نوبتی|Wir putzen abwechselnd.|نوبتی تمیز می‌کنیم.
+wichtig||مهم|Das ist nicht so wichtig.|خیلی مهم نیست.
+@w احساس و خود (فعل‌های انعکاسی)
+sich freuen|er freut sich, hat sich gefreut|خوشحال شدن|Ich freue mich auf das Wochenende.|برای آخر هفته ذوق دارم.
+sich interessieren|er interessiert sich, hat sich interessiert|علاقه داشتن|Interessierst du dich für Kunst?|به هنر علاقه داری؟
+sich fühlen|er fühlt sich, hat sich gefühlt|احساس داشتن|Ich fühle mich hier wohl.|اینجا احساس راحتی می‌کنم.
+sich erholen|er erholt sich, hat sich erholt|استراحت کردن، بهبود یافتن|Im Urlaub erholen wir uns.|در تعطیلات استراحت می‌کنیم.
+sich erkälten|er erkältet sich, hat sich erkältet|سرما خوردن|Zieh dich an, du erkältest dich!|لباس بپوش، سرما می‌خوری!
+sich vorstellen|er stellt sich vor, hat sich vorgestellt|خود را معرفی کردن|Darf ich mich vorstellen?|اجازه هست خودم را معرفی کنم؟
+sich erinnern|er erinnert sich, hat sich erinnert|به یاد آوردن|Erinnerst du dich an mich?|مرا یادت هست؟
+sich treffen|er trifft sich, hat sich getroffen|قرار گذاشتن و دیدن|Wir treffen uns am Dom.|کنار کلیسای جامع همدیگر را می‌بینیم.
+einsam||تنها (احساس)|Am Anfang war ich einsam.|اولش احساس تنهایی می‌کردم.
+fremd||غریبه، بیگانه|Alles war mir fremd.|همه‌چیز برایم غریبه بود.
+sympathisch||دوست‌داشتنی، دلنشین|Die Leute sind sympathisch.|آدم‌ها دلنشین‌اند.
+frustrierend||ناامیدکننده|Die Zimmersuche ist frustrierend.|گشتن دنبال اتاق ناامیدکننده است.
+@w شهر و فرهنگ
+der Dialekt|die Dialekte|گویش، لهجه|Kölsch ist ein Dialekt.|کُلش یک گویش است.
+das Hochdeutsch|(nur Singular)|آلمانی معیار|Im Kurs lernen wir Hochdeutsch.|در کلاس آلمانی معیار یاد می‌گیریم.
+der Karneval|die Karnevale|کارناوال|Der Karneval ist im Februar.|کارناوال در فوریه است.
+die Kneipe|die Kneipen|کافه‌بار محلی|Wir treffen uns in der Kneipe.|در کافه‌بار قرار می‌گذاریم.
+der Witz|die Witze|جوک|Er erzählt gern Witze.|جوک تعریف کردن را دوست دارد.
+der Besucher|die Besucher|بازدیدکننده|Der Dom hat täglich 20.000 Besucher.|کلیسای جامع روزی ۲۰ هزار بازدیدکننده دارد.
+beliebt||محبوب|Köln ist bei Studenten beliebt.|کلن بین دانشجوها محبوب است.
+lebendig||پرجنب‌وجوش|Das Viertel ist sehr lebendig.|محله خیلی زنده است.
+echt||واقعی، واقعاً|Das ist echt gut!|این واقعاً خوب است!
+außerdem||به‌علاوه|Außerdem ist es billig.|به‌علاوه ارزان است.
+meistens||بیشتر وقت‌ها|Meistens esse ich in der Mensa.|بیشتر وقت‌ها در سلف غذا می‌خورم.
+inzwischen||در این مدت، دیگر|Inzwischen habe ich Freunde.|حالا دیگر دوست دارم.
+@g Nebensätze mit weil und dass|جمله‌ی فرعی با weil و dass
+p بعد از {weil} (چون) و {dass} (که) جمله‌ی فرعی می‌آید و فعل به **آخرِ آخر** می‌رود. بزرگ‌ترین تفاوت با {denn} همین است: {denn} جای فعل را عوض نمی‌کند.
+t جمله اصلی|رابط|...|فعل
+r Ich lerne Deutsch,|weil|ich in Köln|studiere.
+r Ich glaube,|dass|das Zimmer frei|ist.
+r Ich bleibe hier,|weil|ich arbeiten|muss.
+n فعل جداشدنی در جمله‌ی فرعی دوباره به هم می‌چسبد: {..., weil ich früh aufstehe.}
+e Ich bin müde, weil ich wenig geschlafen habe.|خسته‌ام چون کم خوابیده‌ام.
+x order|Ich bleibe zu Hause, weil ich krank bin.|خانه می‌مانم چون مریضم.
+x order|Ich denke, dass Köln sehr schön ist.|فکر می‌کنم کلن خیلی زیباست.
+x order|Er kommt nicht, weil er arbeiten muss.|نمی‌آید چون باید کار کند.
+x gap|Ich hoffe, ___ du bald kommst.|dass|das,weil,denn|امیدوارم زود بیایی.|«که» با دو s نوشته می‌شود: dass
+x pick|کدام جمله درست است؟|..., weil ich keine Zeit habe.|..., weil ich habe keine Zeit.;..., weil habe ich keine Zeit.|بعد از weil فعل آخر می‌آید.
+@g Reflexive Verben|فعل‌های انعکاسی: sich
+p بعضی فعل‌ها همیشه یک ضمیر انعکاسی همراه دارند، حتی وقتی در فارسی «خود» نمی‌گوییم: {sich freuen}، {sich erholen}. ضمیر با فاعل عوض می‌شود.
+t Person|sich freuen|sich merken (Dativ)
+r ich|freue mich|merke mir
+r du|freust dich|merkst dir
+r er/sie/es|freut sich|merkt sich
+r wir|freuen uns|merken uns
+r ihr|freut euch|merkt euch
+r sie/Sie|freuen sich|merken sich
+n حرف اضافه‌ها را با فعل حفظ کن: {sich freuen auf} (برای آینده)، {sich freuen über} (بابت چیزی که شده)، {sich interessieren für}.
+x gap|Ich freue ___ auf die Party.|mich|mir,sich,dich|برای مهمانی ذوق دارم.|ich: mich
+x gap|Interessiert ihr ___ für Musik?|euch|sich,uns,ihr|شماها به موسیقی علاقه دارید؟|ihr: euch
+x gap|Er interessiert sich ___ Fußball.|für|auf,an,über|او به فوتبال علاقه دارد.|sich interessieren für
+x type|Wir treffen ___ um acht. (sich)|uns|ساعت هشت همدیگر را می‌بینیم.|wir: uns
+x order|Ich habe mich gestern erkältet.|دیروز سرما خوردم.
+@g Adjektivendungen nach Artikel|پسوند صفت بعد از آرتیکل
+p نگران جدول نباش، دو قانون ساده کافی است. بعد از {der/das/die} مفرد نومیناتیو فقط {-e} و تقریباً همه‌ی بقیه‌ی حالت‌ها {-en}. بعد از {ein/mein/kein} چون آرتیکل ناقص است، صفت جنس را نشان می‌دهد.
+t |M|N|F|Plural
+r bestimmt Nom.|der neue Freund|das neue Zimmer|die neue Stadt|die neuen Leute
+r bestimmt Akk.|den neuen Freund|das neue Zimmer|die neue Stadt|die neuen Leute
+r unbestimmt Nom.|ein neuer Freund|ein neues Zimmer|eine neue Stadt|meine neuen Leute
+r unbestimmt Akk.|einen neuen Freund|ein neues Zimmer|eine neue Stadt|meine neuen Leute
+r Dativ|dem/einem neuen|dem/einem neuen|der/einer neuen|den neuen
+n در داتیو همیشه و بدون استثنا {-en} می‌آید.
+x gap|Das ist ein ___ Film.|guter|gute,guten,gutes|این فیلم خوبی است.|ein + مذکر: guter
+x gap|Ich habe ein ___ Zimmer.|kleines|kleiner,kleine,kleinen|یک اتاق کوچک دارم.|ein + خنثی: kleines
+x gap|Der ___ Mitbewohner heißt Jan.|neue|neuer,neuen,neues|هم‌خانه‌ی جدید اسمش یان است.|بعد از der: -e
+x gap|Ich wohne mit einem ___ Studenten.|netten|netter,nettem,nette|با یک دانشجوی مهربان زندگی می‌کنم.|داتیو همیشه: -en
+x type|Kennst du die ___ Studentin? (neu)|neue|دانشجوی جدید را می‌شناسی؟|die + مفرد: -e
+@g ab, von ... bis, zwischen ... und|از کی تا کی؟
+p {ab} یعنی «از ... به بعد»، {von ... bis} شروع و پایان مشخص و {zwischen ... und} یعنی «جایی بین این دو».
+t حرف اضافه|مثال
+r ab|Ab Mai wohne ich in Köln.
+r von ... bis|Von 22 bis 6 Uhr ist Ruhezeit.
+r zwischen ... und|Zwischen acht und neun bin ich da.
+x gap|___ Oktober studiere ich in Köln.|Ab|Von,Bis,Zwischen|از اکتبر به بعد در کلن درس می‌خوانم.|شروع بدون پایان: ab
+x gap|Ich rufe dich zwischen fünf ___ sechs an.|und|bis,ab,oder|بین پنج تا شش زنگ می‌زنم.|zwischen ... und
+@d قوانین WG|نیما تازه به خانه‌ی اشتراکی در کلن آمده است.
+f Hanna|So Nima, hier ist dein Zimmer. Und das ist unser Putzplan.|خب نیما، این اتاقته. اینم برنامه‌ی نظافتمونه.
+m Nima|Ein Putzplan? Wer ist diese Woche dran?|برنامه‌ی نظافت؟ این هفته نوبت کیه؟
+f Hanna|Du! Weil du neu bist, fängst du mit dem Bad an. War nur ein Witz!|تو! چون تازه اومدی، از حموم شروع می‌کنی. شوخی کردم بابا!
+m Nima|Puh! Ich dachte schon, dass ich gleich putzen muss.|اوف! فکر کردم همین الان باید تمیزکاری کنم.
+f Hanna|Nein, ruh dich aus. Wichtig ist nur, dass du die Haustür abends abschließt.|نه، استراحت کن. فقط مهمه که شب‌ها در ورودی رو قفل کنی.
+m Nima|Klar. Und wie ist das mit der Musik?|حتماً. موسیقی چی؟
+f Hanna|Ab 22 Uhr bitte leise, weil die Nachbarn sich sonst ärgern.|از ساعت ۲۲ لطفاً آروم، چون وگرنه همسایه‌ها ناراحت می‌شن.
+m Nima|Alles klar. Ich freue mich, dass ich hier bin!|باشه. خوشحالم که اینجام!
+q|این هفته واقعاً نیما باید حمام را تمیز کند؟|نه، شوخی بود|بله;فقط یکشنبه
+q|شب‌ها چه کاری مهم است؟|قفل کردن در ورودی|خاموش کردن اجاق;بردن زباله
+q|از چه ساعتی باید ساکت بود؟|ab 22 Uhr|ab 20 Uhr;ab 6 Uhr
+@a
+Et hätt noch immer jot jejange.|همیشه آخرش خوب شده.|جمله‌ی معروف «قانون اساسی کلن» به گویش Kölsch. یعنی سخت نگیر.
+Alaaf!|هورا! (کارناوال)|شعار کارناوال کلن. در دوسلدورف حتماً بگو Helau، نه Alaaf!
+Ich bin dran.|نوبت منه.|در صف، بازی یا نظافت. Wer ist dran? یعنی نوبت کیست.
+Mach dir keine Sorgen!|نگران نباش!|دلداری دوستانه. رسمی: Machen Sie sich keine Sorgen.
+Das ist nicht mein Ding.|باب میل من نیست.|وقتی چیزی به سلیقه‌ات نمی‌خورد، محترمانه و خودمانی.
+Tschö!|خداحافظ!|خداحافظی راین‌لند. در جنوب Servus و در شمال Tschüss می‌گویند.
+@s Unbetontes e und lange Komposita|e آخر کلمه یک صدای خنثی و کوتاه است [ə]، شبیه «ـه» خیلی کوتاه. h بعد از مصوت خوانده نمی‌شود، فقط مصوت را می‌کشد: fühlen می‌شود «فولِن» با ü کشیده.
+fühlen|ˈfyːlən|احساس کردن
+die Kneipe|ˈknaɪ̯pə|کافه‌بار
+das Hochdeutsch|ˈhoːxˌdɔʏ̯tʃ|آلمانی معیار
+die Erfahrung|ɛɐ̯ˈfaːʁʊŋ|تجربه
+sympathisch|zʏmˈpaːtɪʃ|دلنشین
+die Gebühr|ɡəˈbyːɐ̯|هزینه

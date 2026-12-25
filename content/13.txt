@@ -1,0 +1,124 @@
+@lesson 13|A2|Gesund und munter|سالم و سرحال|به دکتر بگو کجات درد می‌کنه، نسخه رو بفهم و توصیه بده|Dresden
+@w بدن
+der Körper|die Körper|بدن|Der Körper braucht Schlaf.|بدن به خواب نیاز دارد.
+der Kopf|die Köpfe|سر|Mein Kopf tut weh.|سرم درد می‌کند.
+das Auge|die Augen|چشم|Sie hat grüne Augen.|چشم‌هایش سبز است.
+das Ohr|die Ohren|گوش|Mir tun die Ohren weh.|گوش‌هایم درد می‌کند.
+die Nase|die Nasen|بینی|Meine Nase läuft.|آبریزش بینی دارم.
+der Mund|die Münder|دهان|Machen Sie bitte den Mund auf.|لطفاً دهانتان را باز کنید.
+der Hals|die Hälse|گردن، گلو|Ich habe Halsschmerzen.|گلودرد دارم.
+der Rücken|die Rücken|کمر، پشت|Mein Rücken ist steif.|کمرم گرفته است.
+der Arm|die Arme|بازو، دست|Er hat sich den Arm gebrochen.|دستش شکسته است.
+die Hand|die Hände|دست|Wasch dir die Hände!|دست‌هایت را بشور!
+der Bauch|die Bäuche|شکم|Das Kind hat Bauchschmerzen.|بچه دل‌درد دارد.
+das Bein|die Beine|پا (از ران تا مچ)|Meine Beine sind müde.|پاهایم خسته‌اند.
+der Fuß|die Füße|پا (از مچ به پایین)|Der linke Fuß tut weh.|پای چپم درد می‌کند.
+@w بیماری
+die Krankheit|die Krankheiten|بیماری|Die Krankheit ist nicht schlimm.|بیماری خطرناکی نیست.
+die Gesundheit|(nur Singular)|سلامتی|Gesundheit ist das Wichtigste.|سلامتی مهم‌ترین چیز است.
+der Schmerz|die Schmerzen|درد|Haben Sie Schmerzen?|درد دارید؟
+das Fieber|(nur Singular)|تب|Ich habe 39 Grad Fieber.|۳۹ درجه تب دارم.
+der Husten|(nur Singular)|سرفه|Der Husten wird schlimmer.|سرفه بدتر می‌شود.
+der Schnupfen|(nur Singular)|آبریزش بینی، زکام|Ich habe nur Schnupfen.|فقط زکام دارم.
+die Allergie|die Allergien|حساسیت|Ich habe eine Allergie gegen Nüsse.|به آجیل حساسیت دارم.
+erkältet||سرماخورده|Ich bin stark erkältet.|بدجور سرما خورده‌ام.
+weh tun|es tut weh, hat wehgetan|درد کردن|Wo tut es Ihnen weh?|کجایتان درد می‌کند؟
+fehlen|es fehlt, hat gefehlt|کم بودن، مشکل داشتن|Was fehlt Ihnen?|چه ناراحتی‌ای دارید؟
+messen|er misst, hat gemessen|اندازه گرفتن|Miss mal deine Temperatur.|تبت را اندازه بگیر.
+schwanger||باردار|Meine Schwester ist schwanger.|خواهرم باردار است.
+häufig||مکرر، زیاد|Ich habe häufig Kopfschmerzen.|زیاد سردرد می‌گیرم.
+@w نزد پزشک و داروخانه
+die Praxis|die Praxen|مطب|Die Praxis ist mittwochs geschlossen.|مطب چهارشنبه‌ها بسته است.
+die Krankenkasse|die Krankenkassen|بیمه‌ی درمانی|Bei welcher Krankenkasse sind Sie?|بیمه‌ی شما کدام است؟
+das Rezept|die Rezepte|نسخه، دستور پخت|Ich schreibe Ihnen ein Rezept.|برایتان نسخه می‌نویسم.
+die Apotheke|die Apotheken|داروخانه|Die Apotheke hat noch offen.|داروخانه هنوز باز است.
+das Medikament|die Medikamente|دارو|Nehmen Sie das Medikament morgens.|دارو را صبح‌ها بخورید.
+die Tablette|die Tabletten|قرص|Eine Tablette nach dem Essen.|یک قرص بعد از غذا.
+der Tropfen|die Tropfen|قطره|Nehmen Sie 20 Tropfen mit Wasser.|۲۰ قطره با آب مصرف کنید.
+verschreiben|er verschreibt, hat verschrieben|تجویز کردن|Der Arzt verschreibt ein Antibiotikum.|دکتر آنتی‌بیوتیک تجویز می‌کند.
+untersuchen|er untersucht, hat untersucht|معاینه کردن|Die Ärztin untersucht das Kind.|دکتر بچه را معاینه می‌کند.
+behandeln|er behandelt, hat behandelt|درمان کردن|Man kann die Krankheit gut behandeln.|بیماری را می‌شود خوب درمان کرد.
+die Nebenwirkung|die Nebenwirkungen|عارضه جانبی|Gibt es Nebenwirkungen?|عوارض جانبی دارد؟
+der Beipackzettel|die Beipackzettel|بروشور دارو|Lesen Sie den Beipackzettel.|بروشور دارو را بخوانید.
+die Krankschreibung|die Krankschreibungen|گواهی استعلاجی|Ich brauche eine Krankschreibung.|گواهی استعلاجی لازم دارم.
+@w سالم ماندن
+sich ausruhen|er ruht sich aus, hat sich ausgeruht|استراحت کردن|Du musst dich ausruhen.|باید استراحت کنی.
+spazieren gehen|er geht spazieren, ist spazieren gegangen|قدم زدن|Wir gehen im Park spazieren.|در پارک قدم می‌زنیم.
+sich anstrengen|er strengt sich an, hat sich angestrengt|تلاش کردن، به خود فشار آوردن|Streng dich nicht so an!|این‌قدر به خودت فشار نیاور!
+verschieben|er verschiebt, hat verschoben|عقب انداختن|Können wir den Termin verschieben?|می‌شود وقت را عقب بیندازیم؟
+die Sorge|die Sorgen|نگرانی|Ich mache mir Sorgen.|نگرانم.
+der Rat|die Ratschläge|توصیه|Darf ich dir einen Rat geben?|می‌توانم نصیحتی بکنم؟
+täglich||روزانه|Trinken Sie täglich zwei Liter.|روزی دو لیتر بنوشید.
+stark||قوی، شدید|Die Schmerzen sind stark.|درد شدید است.
+nötig||لازم|Das ist nicht nötig.|لازم نیست.
+deutlich||واضح|Sprechen Sie bitte deutlich.|لطفاً واضح صحبت کنید.
+selbst||خود، شخصاً|Das mache ich selbst.|خودم انجامش می‌دهم.
+die Mahlzeit|die Mahlzeiten|وعده غذا|Drei Mahlzeiten am Tag.|سه وعده در روز.
+@g seit(dem) und bis|از وقتی که، تا وقتی که
+p {seitdem} یا {seit} یعنی «از وقتی که» و {bis} یعنی «تا وقتی که». هر دو جمله‌ی فرعی می‌سازند و فعل آخر می‌آید. چیزی که هنوز ادامه دارد با زمان **حال** گفته می‌شود.
+t رابط|مثال
+r seitdem|Seitdem ich jogge, schlafe ich besser.
+r bis|Bleib im Bett, bis du gesund bist.
+r seit + Dativ|Seit einer Woche habe ich Husten.
+n فارسی‌زبان‌ها اشتباه می‌کنند: «یک هفته است سرفه می‌کنم» = {Ich huste seit einer Woche.} زمان حال، نه گذشته!
+x gap|___ ich Sport mache, geht es mir besser.|Seitdem|Bis,Dass,Als|از وقتی ورزش می‌کنم حالم بهتر است.|شروع در گذشته تا الان: seitdem
+x gap|Warte, ___ der Arzt kommt.|bis|seit,als,dass|صبر کن تا دکتر بیاید.|پایان زمان: bis
+x gap|Ich lerne ___ zwei Jahren Deutsch.|seit|vor,bis,ab|دو سال است آلمانی یاد می‌گیرم.|هنوز ادامه دارد: seit + داتیو
+x order|Bleib im Bett, bis du gesund bist.|در تخت بمان تا خوب شوی.
+@g nicht/kein ... brauchen + zu|لازم نیست ...
+p برای «لازم نیست» به جای {nicht müssen} خیلی وقت‌ها {nicht brauchen + zu + مصدر} می‌گویند. {zu} درست قبل از مصدر می‌آید و در فعل جداشدنی وسط دو تکه می‌نشیند.
+t با müssen|با brauchen
+r Du musst nicht kommen.|Du brauchst nicht zu kommen.
+r Sie müssen nicht anrufen.|Sie brauchen nicht anzurufen.
+r Er muss keine Tabletten nehmen.|Er braucht keine Tabletten zu nehmen.
+x order|Sie brauchen keine Angst zu haben.|لازم نیست بترسید.
+x order|Du brauchst nicht zu kommen.|لازم نیست بیایی.
+x gap|Du brauchst mich nicht ___.|anzurufen|anrufen,zu anrufen,angerufen|لازم نیست بهم زنگ بزنی.|zu وسط فعل جداشدنی: anzurufen
+x gap|Sie brauchen heute nicht ___ arbeiten.|zu|für,um,nicht|لازم نیست امروز کار کنید.|brauchen + zu
+@g deshalb, darum, deswegen, daher|به همین خاطر
+p این چهار کلمه هم‌معنی‌اند: «به همین دلیل». برخلاف {weil} اینجا **نتیجه** گفته می‌شود و چون قید هستند، در جایگاه ۱ می‌نشینند و فعل بلافاصله بعدشان می‌آید.
+t دلیل|نتیجه
+r Ich bin krank.|Deshalb bleibe ich zu Hause.
+r Ich bleibe zu Hause,|weil ich krank bin.
+x order|Ich bin müde, deshalb gehe ich schlafen.|خسته‌ام، برای همین می‌روم بخوابم.
+x gap|Er hat Fieber, ___ kommt er heute nicht.|deshalb|weil,denn,dass|تب دارد، برای همین امروز نمی‌آید.|بعدش مستقیم فعل آمده: deshalb
+x gap|Ich gehe zum Arzt, ___ ich Schmerzen habe.|weil|deshalb,denn,darum|پیش دکتر می‌روم چون درد دارم.|فعل آخر آمده: weil
+x pick|کدام جمله درست است؟|Es regnet, darum nehme ich den Bus.|Es regnet, darum ich nehme den Bus.;Es regnet, darum ich den Bus nehme.|darum جایگاه ۱ است و بعدش فعل می‌آید.
+@g Modalverben: Bedeutungen|معنی‌های ظریف فعل‌های مودال
+p {sollen} یعنی کسی دیگر گفته: {Der Arzt sagt, ich soll viel trinken.} و {sollte} توصیه‌ی دوستانه است: {Du solltest zum Arzt gehen.}
+t فعل|معنی|مثال
+r müssen|اجبار|Ich muss Tabletten nehmen.
+r sollen|دیگری گفته|Ich soll Tee trinken.
+r dürfen|اجازه|Darf ich aufstehen?
+r nicht dürfen|ممنوع|Sie dürfen nicht rauchen.
+r sollte|توصیه|Du solltest mehr schlafen.
+x gap|Der Arzt sagt, ich ___ im Bett bleiben.|soll|darf,will,kann|دکتر می‌گوید باید در تخت بمانم.|حرف شخص دیگر: soll
+x gap|Mit Fieber ___ du nicht zur Arbeit gehen.|darfst|musst,willst,möchtest|با تب نباید سر کار بروی.|ممنوعیت: nicht dürfen
+x type|Du ___ zum Arzt gehen. (sollen، توصیه)|solltest|بهتر است پیش دکتر بروی.|توصیه: solltest
+@d در مطب|آقای کاظمی سه روز است مریض است.
+f Ärztin|Guten Morgen, Herr Kazemi. Was fehlt Ihnen?|صبح بخیر آقای کاظمی. چه ناراحتی‌ای دارید؟
+m Herr Kazemi|Mir geht es gar nicht gut. Ich habe seit drei Tagen Halsschmerzen und Fieber.|اصلاً خوب نیستم. سه روزه گلودرد و تب دارم.
+f Ärztin|Machen Sie bitte den Mund auf und sagen Sie „Aaa“. Oh ja, der Hals ist ganz rot.|لطفاً دهنتون رو باز کنید و بگید «آآآ». بله، گلوتون خیلی قرمزه.
+m Herr Kazemi|Ist es schlimm?|جدیه؟
+f Ärztin|Nein, Sie brauchen keine Angst zu haben. Haben Sie Allergien?|نه، لازم نیست نگران باشید. حساسیت دارید؟
+m Herr Kazemi|Ja, gegen Penicillin.|بله، به پنی‌سیلین.
+f Ärztin|Gut, deshalb verschreibe ich Ihnen etwas anderes. Dreimal täglich eine Tablette nach dem Essen.|خوبه که گفتید، پس چیز دیگه‌ای براتون می‌نویسم. روزی سه بار یه قرص بعد از غذا.
+m Herr Kazemi|Und kann ich arbeiten gehen?|می‌تونم برم سر کار؟
+f Ärztin|Nein, ich schreibe Sie bis Freitag krank. Gute Besserung!|نه، تا جمعه براتون استعلاجی می‌نویسم. زودتر خوب بشید!
+q|او چند روز است مریض است؟|drei Tage|eine Woche;seit Freitag
+q|به چه چیزی حساسیت دارد؟|Penicillin|Nüsse;Tabletten
+q|قرص را کِی باید بخورد؟|بعد از غذا|قبل از غذا;قبل از خواب
+@a
+Gesundheit!|عافیت باشه!|بعد از عطسه می‌گویند. جواب: Danke!
+Ich bin total kaputt.|له له‌ام!|kaputt برای آدم یعنی خیلی خسته، نه مریض.
+Der Doktor hat mich krankgeschrieben.|دکتر برام استعلاجی نوشت.|معمولاً از روز سوم یا چهارم بیماری گواهی لازم است؛ قرارداد کارت را نگاه کن.
+Mir ist schlecht.|حالت تهوع دارم.|دقت کن: Ich bin schlecht یعنی «من آدم بدی‌ام» یا «در کاری ضعیفم»!
+Ich hab die Nase voll.|دیگه کلافه شدم!|لفظاً «دماغم پر است» ولی ربطی به سرماخوردگی ندارد.
+Pass auf dich auf!|مواظب خودت باش!|خداحافظی گرم و صمیمی.
+@s Konsonanten häufen sich|آلمانی صامت‌ها را پشت هم می‌چیند. بین آن‌ها مصوت اضافه نکن: Schmerz را «شِمِرتس» نخوان، یک‌نفس بگو «شمرتس». pf با لب بسته شروع می‌شود.
+der Schmerz|ʃmɛʁts|درد
+der Kopf|kɔpf|سر
+der Tropfen|ˈtʁɔpfn̩|قطره
+die Apotheke|apoˈteːkə|داروخانه
+der Husten|ˈhuːstn̩|سرفه
+die Krankheit|ˈkʁaŋkhaɪ̯t|بیماری

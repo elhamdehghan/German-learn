@@ -1,0 +1,131 @@
+@lesson 1|A1|Ich und die anderen|من و بقیه|سلام کن، خودت رو معرفی کن و یه فرم ساده پر کن|Tübingen
+@w سلام و معرفی
+Hallo||سلام|Hallo, ich bin Sara.|سلام، من سارام.
+Guten Tag||روز بخیر، سلام (رسمی)|Guten Tag, Frau Weber!|روز بخیر خانم وبر!
+Guten Morgen||صبح بخیر|Guten Morgen! Wie geht es Ihnen?|صبح بخیر! حالتان چطور است؟
+Tschüss||خداحافظ (خودمانی)|Tschüss, bis morgen!|خداحافظ، تا فردا!
+Auf Wiedersehen||خداحافظ (رسمی)|Auf Wiedersehen, Herr Klein.|خدانگهدار آقای کلاین.
+heißen|er heißt, hat geheißen|نام داشتن|Ich heiße Amir.|اسم من امیر است.
+kommen|er kommt, ist gekommen|آمدن، اهلِ جایی بودن|Ich komme aus dem Iran.|من اهل ایرانم.
+wohnen|er wohnt, hat gewohnt|زندگی کردن، ساکن بودن|Ich wohne in Berlin.|من در برلین زندگی می‌کنم.
+sein|er ist, ist gewesen|بودن|Wir sind neu hier.|ما اینجا تازه‌واردیم.
+ja||بله|Ja, ich komme aus Köln.|بله، من اهل کلن هستم.
+nein||نه|Nein, ich wohne in Bonn.|نه، من در بُن زندگی می‌کنم.
+danke||ممنون|Danke, gut. Und dir?|ممنون، خوبم. تو چطوری؟
+@w فرم و مشخصات
+der Name|die Namen|نام|Wie ist Ihr Name?|نام شما چیست؟
+der Vorname|die Vornamen|نام کوچک|Mein Vorname ist Lena.|نام کوچک من لناست.
+der Nachname|die Nachnamen|نام خانوادگی|Wie schreibt man Ihren Nachnamen?|نام خانوادگی‌تان چطور نوشته می‌شود؟
+die Adresse|die Adressen|نشانی|Meine Adresse ist Gartenweg 5.|نشانی من گارتن‌وِگ ۵ است.
+die Straße|die Straßen|خیابان|Die Straße ist sehr lang.|این خیابان خیلی طولانی است.
+die Hausnummer|die Hausnummern|شماره پلاک|Die Hausnummer ist zwölf.|پلاک، دوازده است.
+die Postleitzahl|die Postleitzahlen|کد پستی|Wie ist Ihre Postleitzahl?|کد پستی شما چند است؟
+der Wohnort|die Wohnorte|محل سکونت|Mein Wohnort ist Hamburg.|محل سکونت من هامبورگ است.
+die Telefonnummer|die Telefonnummern|شماره تلفن|Wie ist deine Telefonnummer?|شماره تلفنت چند است؟
+das Handy|die Handys|موبایل|Mein Handy ist neu.|موبایل من نو است.
+die E-Mail-Adresse|die E-Mail-Adressen|نشانی ایمیل|Wie ist Ihre E-Mail-Adresse?|نشانی ایمیل شما چیست؟
+die Nationalität|die Nationalitäten|ملیت|Meine Nationalität ist iranisch.|ملیت من ایرانی است.
+@w کشورها و زبان‌ها
+das Land|die Länder|کشور|Deutschland ist ein schönes Land.|آلمان کشور زیبایی است.
+die Sprache|die Sprachen|زبان|Welche Sprachen sprichst du?|چه زبان‌هایی بلدی؟
+sprechen|er spricht, hat gesprochen|صحبت کردن|Ich spreche Persisch und ein bisschen Deutsch.|من فارسی و کمی آلمانی صحبت می‌کنم.
+die Muttersprache|die Muttersprachen|زبان مادری|Meine Muttersprache ist Persisch.|زبان مادری من فارسی است.
+Deutschland||آلمان|Er kommt aus Deutschland.|او اهل آلمان است.
+der Iran||ایران|Teheran liegt im Iran.|تهران در ایران است.
+die Türkei||ترکیه|Sie kommt aus der Türkei.|او اهل ترکیه است.
+Deutsch||زبان آلمانی|Wir lernen Deutsch.|ما آلمانی یاد می‌گیریم.
+Persisch||زبان فارسی|Sprechen Sie Persisch?|شما فارسی صحبت می‌کنید؟
+Englisch||زبان انگلیسی|Mein Englisch ist gut.|انگلیسی من خوب است.
+verstehen|er versteht, hat verstanden|فهمیدن|Entschuldigung, ich verstehe das nicht.|ببخشید، این را نمی‌فهمم.
+buchstabieren|er buchstabiert, hat buchstabiert|هجی کردن|Buchstabieren Sie das bitte.|لطفاً هجی‌اش کنید.
+@w دانشگاه و کلاس
+die Universität|die Universitäten|دانشگاه|Die Universität ist sehr alt.|این دانشگاه خیلی قدیمی است.
+der Student|die Studenten|دانشجوی مرد|Tarik ist Student.|طارق دانشجو است.
+die Studentin|die Studentinnen|دانشجوی زن|Sara ist Studentin.|سارا دانشجو است.
+der Kurs|die Kurse|دوره، کلاس|Der Kurs beginnt heute.|دوره امروز شروع می‌شود.
+der Lehrer|die Lehrer|معلم مرد|Der Lehrer spricht langsam.|معلم آرام صحبت می‌کند.
+die Lehrerin|die Lehrerinnen|معلم زن|Unsere Lehrerin ist nett.|معلم ما مهربان است.
+studieren|er studiert, hat studiert|در دانشگاه تحصیل کردن|Ich studiere Informatik.|من کامپیوتر می‌خوانم.
+lernen|er lernt, hat gelernt|یاد گرفتن، درس خواندن|Wir lernen zusammen.|ما با هم درس می‌خوانیم.
+arbeiten|er arbeitet, hat gearbeitet|کار کردن|Er arbeitet als Ingenieur.|او به عنوان مهندس کار می‌کند.
+das Gespräch|die Gespräche|گفت‌وگو|Das Gespräch ist interessant.|این گفت‌وگو جالب است.
+das Hobby|die Hobbys|سرگرمی|Mein Hobby ist Musik.|سرگرمی من موسیقی است.
+fragen|er fragt, hat gefragt|پرسیدن|Darf ich etwas fragen?|می‌توانم چیزی بپرسم؟
+@g Verben im Präsens|صرف فعل در زمان حال
+p در آلمانی ته فعل با فاعل عوض می‌شود. {-en} را از آخر مصدر بردار تا ریشه بماند، بعد پسوند هر شخص را بچسبان: {komm} + {-e} می‌شود {ich komme}.
+t |kommen|wohnen|arbeiten|heißen
+r ich|komme|wohne|arbeite|heiße
+r du|kommst|wohnst|arbeitest|heißt
+r er/sie/es|kommt|wohnt|arbeitet|heißt
+r wir|kommen|wohnen|arbeiten|heißen
+r ihr|kommt|wohnt|arbeitet|heißt
+r sie/Sie|kommen|wohnen|arbeiten|heißen
+n اگر ریشه به {-t} یا {-d} ختم شود، برای راحتی تلفظ یک {e} اضافه می‌آید: {du arbeitest}. اگر به {-ß}، {-s} یا {-z} ختم شود، برای {du} فقط {t} می‌آید: {du heißt}.
+e Ich wohne in Berlin.|من در برلین زندگی می‌کنم.
+e Du arbeitest viel.|تو زیاد کار می‌کنی.
+x gap|Ich ___ aus Teheran.|komme|kommst,kommt,kommen|من اهل تهرانم.|برای ich پسوند -e می‌آید.
+x gap|Wo ___ du?|wohnst|wohne,wohnt,wohnen|کجا زندگی می‌کنی؟|برای du پسوند -st می‌آید.
+x gap|Mein Bruder ___ in Köln.|arbeitet|arbeite,arbeitest,arbeiten|برادرم در کلن کار می‌کند.|ریشه arbeit- به t ختم می‌شود، پس یک e اضافه می‌گیرد.
+x gap|Wie ___ du?|heißt|heiße,heißen,heißst|اسمت چیست؟|بعد از ß برای du فقط t می‌آید.
+x gap|Wir ___ zusammen Deutsch.|lernen|lerne,lernt,lernst|ما با هم آلمانی یاد می‌گیریم.|برای wir فعل همان شکل مصدر را دارد.
+x type|Ihr ___ in Bonn. (wohnen)|wohnt|شما (چند دوست) در بُن زندگی می‌کنید.|برای ihr پسوند -t می‌آید.
+x type|Anna ___ aus Wien. (kommen)|kommt|آنا اهل وین است.|برای er/sie/es پسوند -t می‌آید.
+x order|Ich studiere in Berlin.|من در برلین درس می‌خوانم.
+x order|Wir kommen aus dem Iran.|ما اهل ایرانیم.
+@g „sein“ im Präsens|فعل «بودن»
+p {sein} پرکاربردترین فعل آلمانی و کاملاً بی‌قاعده است. باید حفظش کنی، ولی چون هر روز ده‌ها بار به کار می‌رود زود ملکه‌ی ذهنت می‌شود.
+t Person|sein|معنی
+r ich|bin|هستم
+r du|bist|هستی
+r er/sie/es|ist|هست
+r wir|sind|هستیم
+r ihr|seid|هستید (دوستانه)
+r sie/Sie|sind|هستند / هستید (رسمی)
+n {sie} با حرف کوچک یعنی «آنها» یا «او (مؤنث)»، ولی {Sie} با حرف بزرگ همیشه «شما»ی محترمانه است.
+e Ich bin Studentin.|من دانشجو هستم.
+e Seid ihr aus Berlin?|شماها اهل برلینید؟
+x gap|Ich ___ neu im Kurs.|bin|bist,ist,sind|من در این کلاس تازه‌واردم.|ich bin
+x gap|___ Sie Frau Weber?|Sind|Ist,Seid,Bist|شما خانم وبر هستید؟|Sie (رسمی) با sind می‌آید.
+x gap|Ihr ___ sehr nett.|seid|sind,ist,bist|شماها خیلی مهربانید.|ihr seid
+x type|Das ___ mein Lehrer. (sein)|ist|این معلم من است.|das مثل er/sie/es صرف می‌شود.
+x order|Bist du Student?|تو دانشجویی؟
+@g Wortstellung|جای فعل در جمله
+p قانون طلایی آلمانی: در جمله‌ی خبری فعل همیشه در **جایگاه دوم** است. در سؤال با کلمه‌ی پرسشی هم همین‌طور. فقط در سؤال بله/خیر فعل به **جایگاه اول** می‌آید.
+t نوع جمله|1|2|...
+r خبری|Ich|komme|aus Marokko.
+r سؤال با W|Woher|kommen|Sie?
+r بله/خیر|Kommen|Sie|aus Marokko?
+n کلمه‌های پرسشی: {Wie?} چطور، {Wo?} کجا، {Woher?} از کجا.
+e Woher kommst du?|اهل کجایی؟
+e Wohnst du in Hamburg?|تو در هامبورگ زندگی می‌کنی؟
+x order|Woher kommen Sie?|شما اهل کجایید؟
+x order|Wo wohnst du?|کجا زندگی می‌کنی؟
+x order|Sprechen Sie Deutsch?|شما آلمانی صحبت می‌کنید؟
+x gap|___ kommst du? Aus Spanien?|Woher|Wo,Wie,Was|اهل کجایی؟ اسپانیا؟|برای پرسیدن مبدأ woher می‌آید.
+x gap|___ heißen Sie?|Wie|Wo,Woher,Was|اسم شما چیست؟|برای پرسیدن اسم در آلمانی wie می‌آید، نه was.
+@d اولین روز کلاس|سارا و طارق روز اول دوره‌ی تابستانی کنار هم می‌نشینند.
+f Sara|Hallo! Ist hier noch frei?|سلام! اینجا خالیه؟
+m Tarik|Ja, klar. Ich bin Tarik. Und wie heißt du?|آره، حتماً. من طارقم. اسم تو چیه؟
+f Sara|Ich heiße Sara. Freut mich!|اسمم ساراست. خوشبختم!
+m Tarik|Freut mich auch. Woher kommst du, Sara?|منم خوشبختم. اهل کجایی سارا؟
+f Sara|Ich komme aus dem Iran, aber ich wohne jetzt in Tübingen. Und du?|اهل ایرانم، ولی الان در توبینگن زندگی می‌کنم. تو چی؟
+m Tarik|Aus Marokko. Ich spreche Arabisch, Französisch und ein bisschen Deutsch.|از مراکش. عربی، فرانسوی و کمی آلمانی بلدم.
+f Sara|Dein Deutsch ist doch super! Was studierst du?|آلمانیت که عالیه! چی می‌خونی؟
+m Tarik|Informatik. Oh, da kommt die Lehrerin!|کامپیوتر. اوه، معلم داره میاد!
+q|سارا الان کجا زندگی می‌کند؟|Tübingen|Teheran;Marokko
+q|طارق چه رشته‌ای می‌خواند؟|Informatik|Medizin;Deutsch
+q|طارق چه زبانی را فقط کمی بلد است؟|Deutsch|Arabisch;Französisch
+@a
+Na, wie geht’s?|خب، چطوری؟|دوست‌ها به جای Wie geht es dir می‌گویند. حتی خود Na? به‌تنهایی یعنی «چه خبر؟»
+Alles klar!|حله! باشه!|هم به معنی «باشه» و هم به شکل سؤالی یعنی «همه‌چی ردیفه؟»
+Moin!|سلام!|در شمال آلمان (هامبورگ، برمن) در هر ساعتی از روز می‌گویند، نه فقط صبح.
+Grüß Gott!|سلام!|سلام رسمی در بایرن و اتریش. خارج از آنجا عجیب به نظر می‌رسد.
+Wir können uns duzen.|می‌تونیم با هم خودمونی باشیم.|پیشنهاد برای گذر از Sie به du. معمولاً فرد بزرگ‌تر یا رئیس پیشنهاد می‌دهد.
+Ist hier noch frei?|اینجا خالیه؟|در قطار، کافه و کلاس قبل از نشستن حتماً بپرس.
+@s Ich-Laut und ach-Laut|ch بعد از e، i و ä، ö، ü نرم است؛ مثل صدای «ش»ِ خیلی نازک که با لبخند و هوا گفته می‌شود [ç]. بعد از a، o، u درست مثل «خ» فارسی است [x]. ß همیشه «س» کشیده است.
+ich|ɪç|من
+sprechen|ˈʃpʁɛçn̩|صحبت کردن
+auch|aʊ̯x|هم
+das Buch|buːx|کتاب
+heißen|ˈhaɪ̯sn̩|نام داشتن
+möchten|ˈmœçtn̩|خواستن

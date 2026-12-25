@@ -1,0 +1,119 @@
+@lesson 17|A2|Praktikum und Büro|کارآموزی و اداره|رزومه بفرست، مصاحبه بده و بگو چیزها چطور ساخته می‌شن|Berlin
+@w درخواست کار
+die Bewerbung|die Bewerbungen|درخواست کار|Ich habe zehn Bewerbungen geschrieben.|ده تا درخواست کار نوشته‌ام.
+sich bewerben|er bewirbt sich, hat sich beworben|درخواست کار دادن|Ich bewerbe mich um ein Praktikum.|برای کارآموزی درخواست می‌دهم.
+der Lebenslauf|die Lebensläufe|رزومه|Mein Lebenslauf ist zwei Seiten lang.|رزومه‌ام دو صفحه است.
+das Vorstellungsgespräch|die Vorstellungsgespräche|مصاحبه شغلی|Morgen habe ich ein Vorstellungsgespräch.|فردا مصاحبه‌ی کاری دارم.
+die Unterlagen|(nur Plural)|مدارک|Bitte schicken Sie Ihre Unterlagen.|لطفاً مدارکتان را بفرستید.
+die Kenntnis|die Kenntnisse|دانش، مهارت|Sie hat gute Deutschkenntnisse.|آلمانی‌اش خوب است.
+die Voraussetzung|die Voraussetzungen|پیش‌نیاز|Englisch ist Voraussetzung.|انگلیسی پیش‌نیاز است.
+die Stelle|die Stellen|موقعیت شغلی|Die Stelle ist noch frei.|این موقعیت شغلی هنوز خالی است.
+sich vorbereiten|er bereitet sich vor, hat sich vorbereitet|آماده شدن|Ich bereite mich auf das Gespräch vor.|برای مصاحبه آماده می‌شوم.
+teilnehmen|er nimmt teil, hat teilgenommen|شرکت کردن|Ich nehme an einem Kurs teil.|در یک دوره شرکت می‌کنم.
+der Brief|die Briefe|نامه|Der Brief ist angekommen.|نامه رسید.
+das Handout|die Handouts|برگه‌ی خلاصه|Das Handout bekommen Sie später.|برگه‌ی خلاصه را بعداً می‌گیرید.
+@w شرکت
+die Fabrik|die Fabriken|کارخانه|Die Fabrik produziert Schokolade.|کارخانه شکلات تولید می‌کند.
+die Produktion|die Produktionen|تولید|Die Produktion läuft Tag und Nacht.|تولید شبانه‌روزی است.
+herstellen|er stellt her, hat hergestellt|تولید کردن|Wir stellen Möbel her.|ما مبلمان تولید می‌کنیم.
+das Produkt|die Produkte|محصول|Das Produkt ist neu auf dem Markt.|محصول تازه وارد بازار شده.
+die Ware|die Waren|کالا|Die Ware kommt am Montag.|کالا دوشنبه می‌رسد.
+die Verpackung|die Verpackungen|بسته‌بندی|Die Verpackung ist aus Papier.|بسته‌بندی از کاغذ است.
+der Mitarbeiter|die Mitarbeiter|کارمند مرد|Die Firma hat 50 Mitarbeiter.|شرکت ۵۰ کارمند دارد.
+das Personal|(nur Singular)|پرسنل|Wir suchen neues Personal.|دنبال پرسنل جدیدیم.
+die Personalabteilung|die Personalabteilungen|بخش منابع انسانی|Fragen Sie die Personalabteilung.|از بخش منابع انسانی بپرسید.
+der Chef|die Chefs|رئیس مرد|Mein Chef ist im Urlaub.|رئیسم مرخصی است.
+der Markt|die Märkte|بازار|Der Markt ist sehr groß.|بازار خیلی بزرگ است.
+die Marke|die Marken|برند|Die Marke ist weltbekannt.|این برند در همه دنیا معروف است.
+@w ساعت کار و وظیفه
+die Arbeitszeit|die Arbeitszeiten|ساعت کاری|Die Arbeitszeit beträgt 38 Stunden.|ساعت کاری ۳۸ ساعت است.
+die Gleitzeit|(nur Singular)|ساعت کاری شناور|Wir haben Gleitzeit.|ساعت کاری ما شناور است.
+die Überstunde|die Überstunden|اضافه‌کاری|Ich mache oft Überstunden.|زیاد اضافه‌کاری می‌کنم.
+die Schicht|die Schichten|شیفت|Er arbeitet in der Nachtschicht.|او شیفت شب کار می‌کند.
+das Projekt|die Projekte|پروژه|Das Projekt ist fast fertig.|پروژه تقریباً تمام است.
+die Tätigkeit|die Tätigkeiten|فعالیت، کار|Die Tätigkeit ist abwechslungsreich.|کار متنوعی است.
+kontrollieren|er kontrolliert, hat kontrolliert|کنترل کردن|Bitte kontrollieren Sie die Rechnung.|لطفاً صورت‌حساب را کنترل کنید.
+entwickeln|er entwickelt, hat entwickelt|توسعه دادن|Sie entwickelt eine App.|او یک اپ توسعه می‌دهد.
+sich konzentrieren|er konzentriert sich, hat sich konzentriert|تمرکز کردن|Ich kann mich nicht konzentrieren.|نمی‌توانم تمرکز کنم.
+erfahren|er erfährt, hat erfahren|مطلع شدن|Ich habe es gestern erfahren.|دیروز باخبر شدم.
+aufgeben|er gibt auf, hat aufgegeben|تسلیم شدن|Gib nicht auf!|تسلیم نشو!
+die Leistung|die Leistungen|عملکرد، دستاورد|Das ist eine tolle Leistung!|دستاورد فوق‌العاده‌ای است!
+@w صفت‌ها و دیگر
+erfolgreich||موفق|Das Projekt war erfolgreich.|پروژه موفق بود.
+freiwillig||داوطلبانه|Die Teilnahme ist freiwillig.|شرکت کردن داوطلبانه است.
+üblich||معمول|Das ist hier so üblich.|اینجا این‌طور معمول است.
+gleich||یکسان، الان|Wir haben die gleiche Meinung.|هم‌نظریم.
+zusätzlich||اضافی، علاوه بر این|Das kostet zusätzlich fünf Euro.|پنج یورو اضافه می‌شود.
+vertraut||آشنا، مأنوس|Die Arbeit ist mir vertraut.|با این کار آشنا هستم.
+der Laden|die Läden|مغازه|Der Laden macht um zehn auf.|مغازه ساعت ده باز می‌شود.
+die Note|die Noten|نمره|Meine Noten sind gut.|نمره‌هایم خوب است.
+die Weiterbildung|die Weiterbildungen|آموزش تکمیلی|Die Firma bezahlt die Weiterbildung.|شرکت هزینه‌ی آموزش را می‌دهد.
+die Umgangssprache|die Umgangssprachen|زبان محاوره|Das ist Umgangssprache.|این زبان محاوره است.
+die Gründung|die Gründungen|تأسیس|Die Gründung war 1932.|تأسیسش در ۱۹۳۲ بود.
+schützen|er schützt, hat geschützt|محافظت کردن|Der Helm schützt den Kopf.|کلاه ایمنی از سر محافظت می‌کند.
+@g Passiv Präsens|مجهول: مهم نیست کی
+p وقتی خود **کار** مهم است نه انجام‌دهنده، از مجهول استفاده می‌کنیم: {werden} در جایگاه ۲ و {Partizip II} در آخر.
+t معلوم|مجهول
+r Man produziert hier Schokolade.|Hier wird Schokolade produziert.
+r Der Chef prüft die Briefe.|Die Briefe werden geprüft.
+t |werden
+r ich|werde
+r du|wirst
+r er/sie/es|wird
+r wir / sie / Sie|werden
+r ihr|werdet
+n اگر بخواهی انجام‌دهنده را بگویی: {von + Dativ}: {Die Ware wird vom Kollegen kontrolliert.}
+x gap|Hier ___ Autos gebaut.|werden|wird,sind,haben|اینجا ماشین ساخته می‌شود.|جمع: werden
+x gap|Die Tür ___ um acht geschlossen.|wird|werden,ist,hat|در ساعت هشت بسته می‌شود.|مفرد: wird
+x gap|Der Brief wird ___ der Chefin geschrieben.|von|durch,mit,bei|نامه توسط رئیس نوشته می‌شود.|انجام‌دهنده: von + داتیو
+x type|Die Waren werden ___. (verpacken)|verpackt|کالاها بسته‌بندی می‌شوند.|Partizip II بدون ge: verpackt
+x order|Hier wird Schokolade produziert.|اینجا شکلات تولید می‌شود.
+@g Passiv Präteritum|مجهول در گذشته
+p فقط {werden} به گذشته می‌رود: {wurde / wurden}. بقیه‌ی جمله ثابت می‌ماند. این شکل در خبر، تاریخچه و موزه خیلی دیده می‌شود.
+t زمان|مثال
+r Präsens|Die Firma wird verkauft.
+r Präteritum|Die Firma wurde verkauft.
+r mit Jahr|1932 wurde die Firma gegründet.
+x gap|Das Haus ___ 1890 gebaut.|wurde|würde,wird,worden|خانه در ۱۸۹۰ ساخته شد.|گذشته‌ی مجهول: wurde
+x gap|Die Fotos ___ gestern gemacht.|wurden|wurde,würden,werden|عکس‌ها دیروز گرفته شدند.|جمع: wurden
+x pick|wurde و würde چه فرقی دارند؟|wurde گذشته و würde کنیونکتیو است|هیچ فرقی ندارند;wurde جمع و würde مفرد است|اوملاوت معنی را عوض می‌کند!
+x order|Die Firma wurde 1932 gegründet.|شرکت در ۱۹۳۲ تأسیس شد.
+@g Verben mit Präposition|فعل با حرف اضافه‌ی ثابت
+p خیلی از فعل‌ها حرف اضافه‌ی خاص خودشان را دارند و باید با هم حفظ شوند. حرف اضافه‌ی فارسی معمولاً کمکی نمی‌کند!
+t فعل|معنی
+r warten auf + Akk|منتظرِ ... بودن
+r sich bewerben um + Akk|درخواست دادن برای
+r sich konzentrieren auf + Akk|تمرکز روی
+r teilnehmen an + Dat|شرکت در
+r sich vorbereiten auf + Akk|آماده شدن برای
+r denken an + Akk|فکر کردن به
+x gap|Ich warte ___ den Bus.|auf|für,an,um|منتظر اتوبوسم.|warten auf + آکوزاتیو
+x gap|Sie nimmt ___ einem Seminar teil.|an|in,auf,bei|او در یک سمینار شرکت می‌کند.|teilnehmen an + داتیو
+x gap|Er bewirbt sich ___ die Stelle.|um|an,zu,nach|او برای آن شغل درخواست می‌دهد.|sich bewerben um
+x type|Ich denke oft ___ dich.|an|زیاد به تو فکر می‌کنم.|denken an + آکوزاتیو
+@d مصاحبه برای کارآموزی|مریم در یک کارخانه‌ی شکلات مصاحبه دارد.
+m Herr Vogt|Frau Rahimi, warum möchten Sie das Praktikum bei uns machen?|خانم رحیمی، چرا می‌خواید پیش ما کارآموزی کنید؟
+f Maryam|Ich interessiere mich für die Produktion. Und ich liebe Schokolade!|به تولید علاقه دارم. و عاشق شکلاتم!
+m Herr Vogt|Das hören wir gern! Welche Erfahrungen haben Sie?|خوشحالیم اینو می‌شنویم! چه تجربه‌ای دارید؟
+f Maryam|Im Studium habe ich an einem Laborprojekt teilgenommen.|توی دانشگاه در یه پروژه‌ی آزمایشگاهی شرکت کردم.
+m Herr Vogt|Sehr gut. Bei uns wird in zwei Schichten gearbeitet. Ist das ein Problem?|خیلی خوب. پیش ما دو شیفته کار می‌کنن. مشکلی ندارید؟
+f Maryam|Nein, kein Problem. Darf ich fragen, wie das Praktikum bezahlt wird?|نه، مشکلی نیست. می‌تونم بپرسم حقوق کارآموزی چطوریه؟
+m Herr Vogt|Sie bekommen 900 Euro im Monat. Wann könnten Sie anfangen?|ماهی ۹۰۰ یورو می‌گیرید. کی می‌تونید شروع کنید؟
+f Maryam|Ab dem ersten März.|از اول مارس.
+q|مریم به چه چیزی علاقه دارد؟|die Produktion|der Verkauf;das Marketing
+q|در شرکت چند شیفت کار می‌کنند؟|zwei|drei;eine
+q|مریم از کی می‌تواند شروع کند؟|از اول مارس|از اول مه;از فردا
+@a
+Wir melden uns bei Ihnen.|باهاتون تماس می‌گیریم.|آخر هر مصاحبه. اگر دو هفته خبری نشد، خودت مؤدبانه پیگیری کن.
+Ich bin im Homeoffice.|دورکارم.|کلمه‌ی انگلیسی‌نما! در انگلیسی اصلاً این معنی را ندارد.
+Schönes Wochenende!|آخر هفته‌ی خوبی داشته باشی!|از جمعه ظهر به بعد جمله‌ی اجباری اداره. جواب: Danke, gleichfalls!
+Da muss ich passen.|این یکی رو بلد نیستم.|وقتی جوابی نداری یا می‌خواهی محترمانه رد کنی.
+Das kriegen wir hin!|درستش می‌کنیم!|اعتمادبه‌نفس تیمی. kriegen خودمانیِ bekommen است.
+Kurze Frage:|یه سؤال کوتاه:|شروع مؤدبانه و رایج پیام به همکار.
+@s Lange Wörter knacken|کلمه‌ی بلند را از ته به جلو بشکن: Vorstellungs-gespräch. تکیه روی بخش اول است. -ung را «اونگ» با g بی‌صدا بگو و s بین دو بخش فقط چسب است.
+die Bewerbung|bəˈvɛʁbʊŋ|درخواست کار
+der Lebenslauf|ˈleːbn̩sˌlaʊ̯f|رزومه
+das Vorstellungsgespräch|ˈfoːɐ̯ʃtɛlʊŋsɡəˌʃpʁɛːç|مصاحبه
+die Verpackung|fɛɐ̯ˈpakʊŋ|بسته‌بندی
+üblich|ˈyːplɪç|معمول
+die Fabrik|faˈbʁiːk|کارخانه

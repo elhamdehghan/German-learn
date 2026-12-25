@@ -1,0 +1,124 @@
+@lesson 10|A2|Umziehen, ausziehen, einziehen|اسباب‌کشی|آگهی خونه رو بخون، با صاحبخونه حرف بزن و وسایلت رو بچین|Zürich
+@w آگهی خانه
+die Lage|die Lagen|موقعیت|Die Lage ist sehr zentral.|موقعیتش خیلی مرکزی است.
+das Viertel|die Viertel|محله|Das Viertel ist ruhig.|محله آرام است.
+der Altbau|die Altbauten|ساختمان قدیمی|Wir wohnen in einem Altbau.|در یک ساختمان قدیمی زندگی می‌کنیم.
+die Nebenkosten|(nur Plural)|هزینه‌های جانبی|Die Nebenkosten sind inklusive.|هزینه‌های جانبی حساب شده است.
+die Kaution|die Kautionen|پول پیش، ودیعه|Die Kaution beträgt zwei Monatsmieten.|ودیعه دو ماه اجاره است.
+der Vermieter|die Vermieter|صاحبخانه مرد|Der Vermieter wohnt im Haus.|صاحبخانه در همین ساختمان زندگی می‌کند.
+vermieten|er vermietet, hat vermietet|اجاره دادن|Sie vermietet ein Zimmer.|او یک اتاق اجاره می‌دهد.
+der Mietvertrag|die Mietverträge|قرارداد اجاره|Lesen Sie den Mietvertrag genau.|قرارداد اجاره را دقیق بخوانید.
+unterschreiben|er unterschreibt, hat unterschrieben|امضا کردن|Wo muss ich unterschreiben?|کجا را باید امضا کنم؟
+ausfüllen|er füllt aus, hat ausgefüllt|پر کردن (فرم)|Füllen Sie bitte das Formular aus.|لطفاً فرم را پر کنید.
+die Besichtigung|die Besichtigungen|بازدید|Die Besichtigung ist morgen um fünf.|بازدید فردا ساعت پنج است.
+umziehen|er zieht um, ist umgezogen|اسباب‌کشی کردن|Wir ziehen nächste Woche um.|هفته‌ی بعد اسباب‌کشی می‌کنیم.
+ruhig||آرام، ساکت|Hier ist es sehr ruhig.|اینجا خیلی ساکت است.
+zentral||مرکزی|Die Wohnung liegt zentral.|آپارتمان در مرکز است.
+@w ساختمان
+das Erdgeschoss|die Erdgeschosse|طبقه همکف|Das Büro ist im Erdgeschoss.|دفتر در همکف است.
+die Etage|die Etagen|طبقه|Ich wohne in der dritten Etage.|طبقه‌ی سوم زندگی می‌کنم.
+der Aufzug|die Aufzüge|آسانسور|Der Aufzug ist schon wieder kaputt.|آسانسور باز خراب شده.
+die Treppe|die Treppen|پله|Wir nehmen die Treppe.|از پله می‌رویم.
+der Keller|die Keller|زیرزمین، انباری|Das Fahrrad steht im Keller.|دوچرخه در زیرزمین است.
+der Balkon|die Balkone|بالکن|Der Balkon ist sonnig.|بالکن آفتاب‌گیر است.
+das Dach|die Dächer|سقف، پشت‌بام|Auf dem Dach sitzt ein Vogel.|پرنده‌ای روی پشت‌بام نشسته است.
+der Flur|die Flure|راهرو|Die Schuhe stehen im Flur.|کفش‌ها در راهرو است.
+das Schlafzimmer|die Schlafzimmer|اتاق خواب|Das Schlafzimmer ist dunkel.|اتاق خواب تاریک است.
+das Wohnzimmer|die Wohnzimmer|اتاق نشیمن|Wir sitzen im Wohnzimmer.|در نشیمن نشسته‌ایم.
+die Wand|die Wände|دیوار|An der Wand hängt ein Bild.|تابلویی به دیوار آویزان است.
+der Boden|die Böden|کف، زمین|Der Boden ist aus Holz.|کف چوبی است.
+die Mülltonne|die Mülltonnen|سطل بزرگ زباله|Die Mülltonnen stehen im Hof.|سطل‌های زباله در حیاط است.
+@w چیدن وسایل
+der Teppich|die Teppiche|فرش|Der Teppich kommt aus Kaschan.|فرش مال کاشان است.
+die Decke|die Decken|سقف، پتو|Die Lampe hängt an der Decke.|چراغ از سقف آویزان است.
+das Waschbecken|die Waschbecken|دستشویی، روشویی|Das Waschbecken ist im Bad.|روشویی در حمام است.
+die Spüle|die Spülen|سینک|Die Teller stehen in der Spüle.|بشقاب‌ها در سینک است.
+die Steckdose|die Steckdosen|پریز|Wo ist hier eine Steckdose?|اینجا پریز کجاست؟
+stellen|er stellt, hat gestellt|گذاشتن (ایستاده)|Stell die Flasche auf den Tisch.|بطری را روی میز بگذار.
+legen|er legt, hat gelegt|گذاشتن (خوابیده)|Leg das Buch auf das Bett.|کتاب را روی تخت بگذار.
+hängen|er hängt, hat gehängt|آویزان کردن|Ich hänge das Bild an die Wand.|تابلو را به دیوار می‌زنم.
+stehen|er steht, hat gestanden|ایستادن، قرار داشتن|Der Tisch steht am Fenster.|میز کنار پنجره است.
+liegen|er liegt, hat gelegen|دراز بودن، قرار داشتن|Die Zeitung liegt auf dem Sofa.|روزنامه روی مبل است.
+renovieren|er renoviert, hat renoviert|بازسازی کردن|Wir renovieren das Bad.|حمام را بازسازی می‌کنیم.
+teilen|er teilt, hat geteilt|تقسیم کردن، شریک شدن|Wir teilen die Küche.|آشپزخانه را شریکیم.
+klingeln|er klingelt, hat geklingelt|زنگ زدن (در، تلفن)|Es hat geklingelt!|زنگ زدند!
+@w جهت‌ها و توصیف
+der Norden|(nur Singular)|شمال|Hamburg liegt im Norden.|هامبورگ در شمال است.
+der Süden|(nur Singular)|جنوب|München liegt im Süden.|مونیخ در جنوب است.
+der Osten|(nur Singular)|شرق|Leipzig liegt im Osten.|لایپزیگ در شرق است.
+der Westen|(nur Singular)|غرب|Köln liegt im Westen.|کلن در غرب است.
+der Lärm|(nur Singular)|سروصدا|Der Lärm stört mich.|سروصدا اذیتم می‌کند.
+eng||تنگ|Der Flur ist sehr eng.|راهرو خیلی تنگ است.
+praktisch||کاربردی، به‌دردبخور|Der Schrank ist praktisch.|کمد کاربردی است.
+wunderschön||بسیار زیبا|Der Ausblick ist wunderschön.|منظره فوق‌العاده زیباست.
+scheußlich||افتضاح، زشت|Die Farbe ist scheußlich!|این رنگ افتضاح است!
+ledig||مجرد|Ich bin ledig.|مجردم.
+geschieden||طلاق‌گرفته|Sie ist geschieden.|او جدا شده است.
+besonders||به‌خصوص|Die Küche ist besonders schön.|آشپزخانه به‌خصوص قشنگ است.
+der Abschied|die Abschiede|خداحافظی، وداع|Der Abschied war schwer.|خداحافظی سخت بود.
+@g Wechselpräpositionen|حرف اضافه‌های دوحالته
+p نُه حرف اضافه دو حالت دارند: {in, an, auf, unter, über, vor, hinter, neben, zwischen}. حرکت به سمت جایی ({Wohin?}) = **آکوزاتیو**. جای ثابت ({Wo?}) = **داتیو**.
+t Wohin? + Akk|Wo? + Dat
+r Ich stelle die Lampe auf den Tisch.|Die Lampe steht auf dem Tisch.
+r Ich lege das Buch ins Regal.|Das Buch liegt im Regal.
+r Ich hänge das Bild an die Wand.|Das Bild hängt an der Wand.
+n فعل‌های حرکتی باقاعده‌اند ({stellen, legen, hängen → gehängt}) و فعل‌های ثابت بی‌قاعده ({stehen, liegen, hängen → gehangen}).
+x gap|Ich stelle den Stuhl neben ___ Tisch.|den|dem,der,das|صندلی را کنار میز می‌گذارم.|Wohin? آکوزاتیو: den
+x gap|Der Stuhl steht neben ___ Tisch.|dem|den,der,das|صندلی کنار میز است.|Wo? داتیو: dem
+x gap|Leg das Handy bitte auf ___ Sofa.|das|dem,den,der|موبایل را روی مبل بگذار.|Wohin? آکوزاتیو: das
+x gap|Die Bilder ___ schon an der Wand.|hängen|legen,stellen,stehen|تابلوها دیگر به دیوار آویزان‌اند.|جای ثابت و آویزان: hängen
+x type|Der Teppich ___ auf dem Boden. (liegen)|liegt|فرش روی زمین پهن است.|جای ثابت و خوابیده: liegen
+x order|Wir stellen den Schrank an die Wand.|کمد را کنار دیوار می‌گذاریم.
+@g Adjektive ohne Artikel|صفت بدون آرتیکل
+p وقتی اسم آرتیکل ندارد (مثل آگهی‌ها)، صفت خودش نقش آرتیکل را بازی می‌کند و همان پسوند را می‌گیرد: {der → -er}، {das → -es}، {die → -e}.
+t |M|N|F|Plural
+r Nominativ|großer Balkon|helles Zimmer|kleine Küche|helle Räume
+r Akkusativ|großen Balkon|helles Zimmer|kleine Küche|helle Räume
+r Dativ|großem Balkon|hellem Zimmer|kleiner Küche|hellen Räumen
+e Schöne Wohnung mit großem Balkon zu vermieten.|آپارتمان زیبا با بالکن بزرگ اجاره داده می‌شود.
+x gap|Suche ___ Zimmer in Zürich.|helles|heller,helle,hellen|دنبال اتاق روشن در زوریخ می‌گردم.|das Zimmer: helles
+x gap|Wohnung mit ___ Küche.|kleiner|kleine,kleinem,kleinen|آپارتمان با آشپزخانه‌ی کوچک.|mit + داتیو مؤنث: kleiner
+x gap|___ Balkon, sehr sonnig!|Großer|Großes,Große,Großem|بالکن بزرگ، خیلی آفتابی!|der Balkon: großer
+@g Possessivpronomen: meiner, meins, meine|مال من!
+p وقتی نمی‌خواهی اسم را تکرار کنی، ضمیر ملکی تنها می‌آید و پسوند کامل می‌گیرد: {Ist das dein Schlüssel? Ja, das ist meiner.}
+t |M|N|F|Plural
+r Nominativ|meiner|meins|meine|meine
+r Akkusativ|meinen|meins|meine|meine
+x gap|Wem gehört der Schlüssel? Das ist ___.|meiner|mein,meins,meinen|کلید مال کیست؟ مال من است.|der Schlüssel: meiner
+x gap|Ist das dein Fahrrad? Ja, das ist ___.|meins|mein,meiner,meine|دوچرخه‌ی توست؟ بله، مال من است.|das Fahrrad: meins
+x gap|Meine Tasche ist rot. Und ___?|deine|dein,deiner,deins|کیف من قرمز است. مال تو چی؟|die Tasche: deine
+@g sondern und aber|بلکه یا اما؟
+p {und, aber, oder, denn, sondern} همگی جایگاه صفر دارند. {sondern} یعنی «بلکه» و فقط بعد از جمله‌ی **منفی** می‌آید و آن را تصحیح می‌کند.
+t جمله|رابط
+r Die Wohnung ist klein,|aber schön.
+r Die Wohnung ist nicht groß,|sondern klein.
+x gap|Er wohnt nicht in Bern, ___ in Zürich.|sondern|aber,denn,oder|او در برن زندگی نمی‌کند، بلکه در زوریخ.|تصحیح جمله‌ی منفی: sondern
+x gap|Das Zimmer ist teuer, ___ sehr schön.|aber|sondern,denn,oder|اتاق گران است اما خیلی قشنگ.|جمله منفی نیست: aber
+x order|Ich nehme nicht den Bus, sondern das Fahrrad.|با اتوبوس نمی‌روم، بلکه با دوچرخه.
+@d بازدید خانه|کریستینا آپارتمانی را در زوریخ می‌بیند.
+m Vermieter|Grüezi! Kommen Sie rein. Das hier ist das Wohnzimmer.|سلام! بفرمایید تو. اینجا نشیمنه.
+f Christina|Oh, wie hell! Und der Balkon geht nach Süden?|وای، چه روشنه! بالکن رو به جنوبه؟
+m Vermieter|Genau. Hier ist das Schlafzimmer. Es geht zum Hof und ist sehr ruhig.|دقیقاً. اینجا اتاق خوابه. رو به حیاطه و خیلی ساکته.
+f Christina|Sind die Nebenkosten in der Miete inklusive?|هزینه‌های جانبی توی اجاره هست؟
+m Vermieter|Die Heizung ja, der Strom nicht.|گرمایش بله، برق نه.
+f Christina|Und wie hoch ist die Kaution?|ودیعه چقدره؟
+m Vermieter|Zwei Monatsmieten. Haben Sie Haustiere?|دو ماه اجاره. حیوون خونگی دارید؟
+f Christina|Nein. Ab wann ist die Wohnung frei?|نه. از کی خالی می‌شه؟
+m Vermieter|Ab sofort. Füllen Sie bitte dieses Formular aus.|از همین الان. لطفاً این فرم رو پر کنید.
+q|اتاق خواب رو به کجاست؟|zum Hof|zur Straße;nach Süden
+q|چه چیزی در اجاره حساب نشده؟|der Strom|die Heizung;der Balkon
+q|خانه از کی خالی است؟|از همین الان|از ماه بعد;از دو ماه دیگر
+@a
+Wohnst du zur Miete?|مستأجری؟|بیش از نصف آلمانی‌ها مستأجرند و این کاملاً عادی است.
+Wo soll das hin?|اینو کجا بذارم؟|جمله‌ی کلیدی روز اسباب‌کشی. جواب: Ins Schlafzimmer, bitte!
+Es zieht!|کوران میاد!|آلمانی‌ها به جریان باد خانه خیلی حساس‌اند، ولی هر روز هم Stoßlüften می‌کنند.
+Stell es einfach irgendwohin.|یه جایی بذارش دیگه.|irgend- یعنی نامشخص: irgendwo، irgendwer، irgendwann.
+Mir fällt die Decke auf den Kopf.|از خونه موندن کلافه شدم.|لفظاً «سقف دارد روی سرم می‌ریزد»؛ یعنی باید بزنم بیرون.
+Einweihungsparty|مهمونی خونه‌ی نو|رسم است برای خانه‌ی نو نان و نمک (Brot und Salz) ببرند.
+@s Wortakzent bei Komposita|در کلمه‌های مرکب تکیه روی بخش **اول** است و بخش آخر جنس را تعیین می‌کند: der MIETvertrag چون der Vertrag. مکث نکن، یک‌نفس بگو.
+der Mietvertrag|ˈmiːtfɛɐ̯ˌtʁaːk|قرارداد اجاره
+das Schlafzimmer|ˈʃlaːfˌtsɪmɐ|اتاق خواب
+die Steckdose|ˈʃtɛkˌdoːzə|پریز
+das Erdgeschoss|ˈeːɐ̯tɡəˌʃɔs|همکف
+das Waschbecken|ˈvaʃˌbɛkn̩|روشویی
+der Aufzug|ˈaʊ̯fˌtsuːk|آسانسور

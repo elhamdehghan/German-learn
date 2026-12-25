@@ -1,0 +1,119 @@
+@lesson 12|A2|Bankgeschichten und andere|ماجراهای بانکی و غیره|حساب باز کن، گم‌شدن کیف رو گزارش بده و قصه تعریف کن|Frankfurt am Main
+@w در بانک
+die Bank|die Banken|بانک|Die Bank macht um neun auf.|بانک ساعت نه باز می‌شود.
+das Konto|die Konten|حساب بانکی|Ich möchte ein Konto eröffnen.|می‌خواهم حساب باز کنم.
+eröffnen|er eröffnet, hat eröffnet|افتتاح کردن|Man kann das Konto online eröffnen.|می‌شود حساب را آنلاین باز کرد.
+der Geldautomat|die Geldautomaten|خودپرداز|Gibt es hier einen Geldautomaten?|اینجا خودپرداز هست؟
+die Karte|die Karten|کارت|Meine Karte funktioniert nicht.|کارتم کار نمی‌کند.
+das Bargeld|(nur Singular)|پول نقد|Hast du Bargeld dabei?|پول نقد همراهت هست؟
+abheben|er hebt ab, hat abgehoben|برداشت کردن پول|Ich hebe 100 Euro ab.|۱۰۰ یورو برداشت می‌کنم.
+einzahlen|er zahlt ein, hat eingezahlt|واریز نقدی کردن|Kann ich hier Geld einzahlen?|اینجا می‌توانم پول واریز کنم؟
+überweisen|er überweist, hat überwiesen|انتقال دادن پول|Ich habe die Miete überwiesen.|اجاره را واریز کردم.
+die Geheimzahl|die Geheimzahlen|رمز کارت|Ich habe meine Geheimzahl vergessen.|رمزم را فراموش کرده‌ام.
+sperren|er sperrt, hat gesperrt|مسدود کردن|Bitte sperren Sie meine Karte!|لطفاً کارتم را مسدود کنید!
+der Betrag|die Beträge|مبلغ|Geben Sie den Betrag ein.|مبلغ را وارد کنید.
+die Quittung|die Quittungen|رسید|Möchten Sie eine Quittung?|رسید می‌خواهید؟
+kostenlos||رایگان|Das Konto ist kostenlos.|این حساب رایگان است.
+@w پلیس و اشیای گم‌شده
+die Polizei|(nur Singular)|پلیس|Rufen Sie die Polizei!|به پلیس زنگ بزنید!
+der Dieb|die Diebe|دزد|Der Dieb war sehr schnell.|دزد خیلی سریع بود.
+stehlen|er stiehlt, hat gestohlen|دزدیدن|Jemand hat mein Rad gestohlen.|یکی دوچرخه‌ام را دزدیده.
+das Portemonnaie|die Portemonnaies|کیف پول|Mein Portemonnaie ist weg!|کیف پولم نیست!
+der Ausweis|die Ausweise|کارت شناسایی|Ihren Ausweis, bitte.|کارت شناسایی‌تان لطفاً.
+das Fundbüro|die Fundbüros|دفتر اشیای پیداشده|Fragen Sie im Fundbüro.|از دفتر اشیای پیداشده بپرسید.
+verlieren|er verliert, hat verloren|گم کردن، باختن|Ich habe meinen Schlüssel verloren.|کلیدم را گم کرده‌ام.
+die Anzeige|die Anzeigen|شکایت رسمی، آگهی|Ich möchte eine Anzeige erstatten.|می‌خواهم شکایت ثبت کنم.
+ehrlich||صادق، درستکار|Der Finder war ehrlich.|پیداکننده آدم درستکاری بود.
+der Finderlohn|(nur Singular)|مژدگانی|Sie bekommt einen Finderlohn.|او مژدگانی می‌گیرد.
+jemand||کسی|Hat jemand angerufen?|کسی زنگ زده؟
+niemand||هیچ‌کس|Niemand hat etwas gesehen.|هیچ‌کس چیزی ندیده.
+@w قصه‌ها
+das Märchen|die Märchen|قصه، افسانه|Oma erzählt ein Märchen.|مادربزرگ قصه می‌گوید.
+der König|die Könige|پادشاه|Der König hatte drei Söhne.|پادشاه سه پسر داشت.
+die Hexe|die Hexen|جادوگر|Die Hexe wohnte im Wald.|جادوگر در جنگل زندگی می‌کرد.
+der Wald|die Wälder|جنگل|Der Wald war dunkel.|جنگل تاریک بود.
+das Herz|die Herzen|قلب|Er hat ein gutes Herz.|او قلب مهربانی دارد.
+das Gold|(nur Singular)|طلا|Das Haus war voll Gold.|خانه پر از طلا بود.
+glauben|er glaubt, hat geglaubt|باور کردن|Das glaube ich dir nicht!|حرفت را باور نمی‌کنم!
+wachsen|er wächst, ist gewachsen|رشد کردن|Der Baum wächst schnell.|درخت سریع رشد می‌کند.
+rennen|er rennt, ist gerannt|با سرعت دویدن|Sie rannte nach Hause.|او به سمت خانه دوید.
+arm||فقیر|Es war einmal ein armer Mann.|یکی بود یکی نبود، مرد فقیری بود.
+plötzlich||ناگهان|Plötzlich war es still.|ناگهان همه‌جا ساکت شد.
+komisch||عجیب|Das ist aber komisch.|چقدر عجیب!
+der Unterschied|die Unterschiede|تفاوت|Wo ist der Unterschied?|تفاوتش کجاست؟
+@w فعل‌ها و کلمه‌های کاربردی
+sich entschuldigen|er entschuldigt sich, hat sich entschuldigt|عذرخواهی کردن|Ich möchte mich entschuldigen.|می‌خواهم عذرخواهی کنم.
+sich bedanken|er bedankt sich, hat sich bedankt|تشکر کردن|Sie bedankt sich bei der Polizei.|او از پلیس تشکر می‌کند.
+sich verabschieden|er verabschiedet sich, hat sich verabschiedet|خداحافظی کردن|Wir müssen uns verabschieden.|باید خداحافظی کنیم.
+zurückgeben|er gibt zurück, hat zurückgegeben|پس دادن|Gib mir bitte das Buch zurück.|لطفاً کتاب را پسم بده.
+vereinbaren|er vereinbart, hat vereinbart|قرار گذاشتن|Wir vereinbaren einen Termin.|یک وقت تعیین می‌کنیم.
+beraten|er berät, hat beraten|مشاوره دادن|Die Bank berät Sie gern.|بانک با کمال میل راهنمایی‌تان می‌کند.
+der Ausgang|die Ausgänge|خروجی|Der Ausgang ist dort hinten.|خروجی آن پشت است.
+die Firma|die Firmen|شرکت|Die Firma ist sehr bekannt.|این شرکت خیلی شناخته‌شده است.
+der Erfolg|die Erfolge|موفقیت|Viel Erfolg!|موفق باشی!
+bekannt||شناخته‌شده|Das Märchen ist weltweit bekannt.|این قصه در همه دنیا معروف است.
+aufmerksam||حواس‌جمع|Sie hört aufmerksam zu.|او با دقت گوش می‌دهد.
+genau||دقیق، دقیقاً|Was genau ist passiert?|دقیقاً چه اتفاقی افتاد؟
+@g wenn: Bedingung|اگر ...
+p {wenn} یعنی «اگر» یا «وقتی که» و جمله‌ی فرعی می‌سازد، پس فعلش آخر می‌آید. اگر جمله‌ی {wenn} اول بیاید، جمله‌ی اصلی مستقیم با **فعل** شروع می‌شود: فعل، فعل!
+t جمله wenn|جمله اصلی
+r Wenn man die Karte verliert,|muss man die Bank anrufen.
+r Wenn du Zeit hast,|(dann) komm doch mit!
+e Wenn es regnet, bleiben wir zu Hause.|اگر باران بیاید، خانه می‌مانیم.
+x order|Wenn ich Zeit habe, helfe ich dir.|اگر وقت داشته باشم، کمکت می‌کنم.
+x order|Ruf mich an, wenn du Probleme hast.|اگر مشکلی داشتی بهم زنگ بزن.
+x gap|Wenn du müde ___, geh schlafen.|bist|bin,ist,sein|اگر خسته‌ای برو بخواب.|فعل آخر جمله‌ی wenn: bist
+x pick|کدام جمله درست است؟|Wenn es kalt ist, trinke ich Tee.|Wenn es kalt ist, ich trinke Tee.;Wenn es ist kalt, trinke ich Tee.|بعد از ویرگول مستقیم فعل می‌آید.
+@g Präteritum|گذشته‌ی نوشتاری (پرتریتوم)
+p در کتاب، خبر و قصه به جای پرفکت از پرتریتوم استفاده می‌شود. در حرف زدن فقط {war}، {hatte} و مودال‌ها رایج‌اند. باقاعده: ریشه + {-te}. بی‌قاعده: مصوت عوض می‌شود و **اول و سوم شخص پسوند ندارند**.
+t |sagen|gehen|bringen|können
+r ich|sagte|ging|brachte|konnte
+r du|sagtest|gingst|brachtest|konntest
+r er/sie/es|sagte|ging|brachte|konnte
+r wir|sagten|gingen|brachten|konnten
+r ihr|sagtet|gingt|brachtet|konntet
+r sie/Sie|sagten|gingen|brachten|konnten
+n مودال‌ها در گذشته اوملاوت ندارند: {müssen → musste}، {können → konnte}، {dürfen → durfte}.
+e Es war einmal ein König. Er lebte allein.|یکی بود یکی نبود، پادشاهی بود که تنها زندگی می‌کرد.
+x gap|Der König ___ in den Wald.|ging|gehte,geht,gang|پادشاه به جنگل رفت.|gehen: ging
+x gap|Ich ___ gestern nicht kommen.|konnte|könnte,kann,konntet|دیروز نتوانستم بیایم.|können بدون اوملاوت: konnte
+x gap|Sie ___ ihm das Gold.|brachte|bringte,bracht,brang|او طلا را برایش آورد.|فعل مخلوط: brachte
+x type|Wir ___ lange warten. (müssen, گذشته)|mussten|مجبور شدیم زیاد منتظر بمانیم.|müssen: mussten
+x type|Er ___ nichts. (sagen, گذشته)|sagte|او چیزی نگفت.|ریشه + te
+x order|Es war einmal eine alte Hexe.|یکی بود یکی نبود، جادوگر پیری بود.
+@g als: einmal in der Vergangenheit|وقتی که (یک بار در گذشته)
+p برای یک اتفاق یا دوره‌ی **یک‌باره در گذشته** از {als} استفاده کن، نه {wenn}. فعل باز هم آخر می‌آید.
+t موقعیت|رابط
+r یک بار در گذشته|Als ich zehn war, ...
+r هر بار، تکراری|(Immer) wenn ich krank war, ...
+r حال یا آینده|Wenn ich komme, ...
+x gap|___ ich klein war, wohnten wir in Isfahan.|Als|Wenn,Dass,Weil|وقتی بچه بودم، در اصفهان زندگی می‌کردیم.|یک دوره در گذشته: als
+x gap|Immer ___ ich Oma besuchte, gab es Kuchen.|wenn|als,dass,ob|هر بار که پیش مادربزرگ می‌رفتم، کیک بود.|تکرار: wenn
+x order|Als ich nach Hause kam, regnete es.|وقتی به خانه رسیدم، باران می‌آمد.
+@d کیف پول گم شده|خانم ناوارو در کلانتری است.
+m Polizist|Guten Tag, was kann ich für Sie tun?|روز بخیر، چه کمکی از دستم برمیاد؟
+f Frau Navarro|Mein Portemonnaie ist weg! Ich glaube, jemand hat es gestohlen.|کیف پولم نیست! فکر کنم یکی دزدیدتش.
+m Polizist|Wann und wo ist das passiert?|کی و کجا این اتفاق افتاد؟
+f Frau Navarro|Vor einer Stunde in der U-Bahn. Als ich ausstieg, war die Tasche offen.|یه ساعت پیش توی مترو. وقتی پیاده شدم، کیفم باز بود.
+m Polizist|Was war in dem Portemonnaie?|توی کیف چی بود؟
+f Frau Navarro|Mein Ausweis, 50 Euro und meine Bankkarte.|کارت شناسایی، ۵۰ یورو و کارت بانکیم.
+m Polizist|Haben Sie die Karte schon gesperrt? Die Nummer ist 116 116.|کارت رو مسدود کردید؟ شماره‌ش ۱۱۶۱۱۶ هست.
+f Frau Navarro|Ja, sofort. Und wenn jemand das Portemonnaie findet?|بله، فوری. اگه کسی کیف رو پیدا کنه چی؟
+m Polizist|Dann rufen wir Sie an. Fragen Sie auch im Fundbüro nach.|اون وقت بهتون زنگ می‌زنیم. از دفتر اشیای پیداشده هم بپرسید.
+q|اتفاق کجا افتاد؟|in der U-Bahn|in der Bank;im Bus
+q|چه چیزی در کیف نبود؟|der Schlüssel|der Ausweis;die Bankkarte
+q|او اول چه کار کرده است؟|کارت را مسدود کرده|به دفتر اشیای پیداشده رفته;به بانک رفته
+@a
+Mit Karte oder bar?|کارت یا نقد؟|هنوز خیلی از کافه‌ها در آلمان فقط نقد می‌گیرند: Nur Barzahlung!
+Ich bin pleite.|آس و پاسم.|خودمانی برای «پول ندارم»، معمولاً آخر ماه.
+Nicht zu fassen!|باورم نمی‌شه!|واکنش به خبر عجیب. شبیهش: Das gibt’s doch nicht!
+Kannst du mir Geld leihen?|می‌شه بهم پول قرض بدی؟|leihen هم قرض دادن است و هم قرض گرفتن: Ich leihe mir ein Buch.
+Ende gut, alles gut.|شاهنامه آخرش خوش است.|وقتی ماجرایی بالاخره به خیر تمام می‌شود.
+Ohne Moos nichts los.|بی‌مایه فطیره.|Moos در زبان عامیانه یعنی پول. کلمه‌های دیگر: Kohle، Knete.
+@s ä oder e? und h am Anfang|h فقط در شروع هجا شنیده می‌شود: Haus, Hexe. وسط کلمه بعد از مصوت ساکت است: stehlen. qu را «کو» با و لبی‌دندانی بخوان [kv].
+die Hexe|ˈhɛksə|جادوگر
+stehlen|ˈʃteːlən|دزدیدن
+die Quittung|ˈkvɪtʊŋ|رسید
+das Märchen|ˈmɛːɐ̯çən|قصه
+der König|ˈkøːnɪç|پادشاه
+das Herz|hɛʁts|قلب

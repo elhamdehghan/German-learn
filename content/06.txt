@@ -1,0 +1,133 @@
+@lesson 6|A1|Endlich ein Zimmer|بالاخره یه اتاق!|دنبال اتاق بگرد، بگو چی کجاست و با هم‌خونه‌ای‌ها کنار بیا|Freiburg
+@w خانه و اجاره
+das Haus|die Häuser|خانه|Das Haus hat drei Etagen.|این خانه سه طبقه دارد.
+die Wohnung|die Wohnungen|آپارتمان|Die Wohnung ist hell und ruhig.|آپارتمان روشن و آرام است.
+das Zimmer|die Zimmer|اتاق|Ich suche ein Zimmer in Freiburg.|در فرایبورگ دنبال اتاق می‌گردم.
+die Wohngemeinschaft|die Wohngemeinschaften|خانه‌ی اشتراکی (WG)|Ich wohne in einer Wohngemeinschaft.|من در خانه‌ی اشتراکی زندگی می‌کنم.
+das Wohnheim|die Wohnheime|خوابگاه|Das Wohnheim liegt am Campus.|خوابگاه کنار دانشگاه است.
+der Mitbewohner|die Mitbewohner|هم‌خانه (مرد)|Mein Mitbewohner kocht gut.|هم‌خانه‌ام خوب آشپزی می‌کند.
+die Miete|die Mieten|اجاره|Die Miete ist zu hoch.|اجاره خیلی بالاست.
+mieten|er mietet, hat gemietet|اجاره کردن|Wir möchten die Wohnung mieten.|می‌خواهیم آپارتمان را اجاره کنیم.
+der Schlüssel|die Schlüssel|کلید|Wo ist mein Schlüssel?|کلیدم کجاست؟
+der Hausmeister|die Hausmeister|سرایدار|Der Hausmeister repariert die Heizung.|سرایدار شوفاژ را تعمیر می‌کند.
+einziehen|er zieht ein, ist eingezogen|به خانه‌ی جدید آمدن|Wann kann ich einziehen?|کِی می‌توانم اسباب بیاورم؟
+ausziehen|er zieht aus, ist ausgezogen|از خانه رفتن|Lisa zieht im Mai aus.|لیزا در ماه مه از اینجا می‌رود.
+frei||خالی، آزاد|Ist das Zimmer noch frei?|اتاق هنوز خالی است؟
+@w اتاق‌ها و مبلمان
+die Küche|die Küchen|آشپزخانه|Die Küche ist sehr klein.|آشپزخانه خیلی کوچک است.
+das Bad|die Bäder|حمام|Das Bad hat kein Fenster.|حمام پنجره ندارد.
+das Fenster|die Fenster|پنجره|Mach bitte das Fenster zu.|لطفاً پنجره را ببند.
+das Bett|die Betten|تخت|Das Bett ist bequem.|تخت راحت است.
+der Tisch|die Tische|میز|Das Buch liegt auf dem Tisch.|کتاب روی میز است.
+der Stuhl|die Stühle|صندلی|Wir brauchen noch zwei Stühle.|دو صندلی دیگر لازم داریم.
+der Schrank|die Schränke|کمد|Der Schrank ist aus Holz.|کمد چوبی است.
+der Kühlschrank|die Kühlschränke|یخچال|Die Milch ist im Kühlschrank.|شیر در یخچال است.
+das Regal|die Regale|قفسه|Im Regal stehen viele Bücher.|در قفسه کتاب‌های زیادی هست.
+die Lampe|die Lampen|چراغ|Die Lampe hängt über dem Tisch.|چراغ بالای میز آویزان است.
+der Spiegel|die Spiegel|آینه|Der Spiegel hängt im Bad.|آینه در حمام آویزان است.
+der Sessel|die Sessel|مبل تک‌نفره|Oma sitzt im Sessel.|مادربزرگ روی مبل نشسته است.
+der Herd|die Herde|اجاق گاز|Der Herd ist noch heiß.|اجاق هنوز داغ است.
+@w کارهای خانه
+aufräumen|er räumt auf, hat aufgeräumt|مرتب کردن|Räum bitte dein Zimmer auf!|لطفاً اتاقت را مرتب کن!
+putzen|er putzt, hat geputzt|تمیز کردن|Heute putze ich das Bad.|امروز حمام را تمیز می‌کنم.
+einkaufen|er kauft ein, hat eingekauft|خرید کردن|Wer kauft heute ein?|امروز کی خرید می‌کند؟
+anmachen|er macht an, hat angemacht|روشن کردن|Mach bitte das Licht an.|لطفاً چراغ را روشن کن.
+ausmachen|er macht aus, hat ausgemacht|خاموش کردن|Hast du den Herd ausgemacht?|اجاق را خاموش کردی؟
+der Müll|(nur Singular)|زباله|Bring bitte den Müll raus.|لطفاً آشغال را بیرون ببر.
+der Eimer|die Eimer|سطل|Der Eimer ist schon voll.|سطل دیگر پر است.
+abholen|er holt ab, hat abgeholt|دنبال کسی یا چیزی رفتن|Ich hole dich am Bahnhof ab.|می‌آیم دنبالت ایستگاه.
+mitbringen|er bringt mit, hat mitgebracht|با خود آوردن|Bringst du Brot mit?|نان هم می‌آوری؟
+vergessen|er vergisst, hat vergessen|فراموش کردن|Ich habe den Termin vergessen.|قرار را فراموش کردم.
+bekommen|er bekommt, hat bekommen|دریافت کردن، گرفتن|Ich habe das Zimmer bekommen!|اتاق را گرفتم!
+bleiben|er bleibt, ist geblieben|ماندن|Wie lange bleibst du?|چقدر می‌مانی؟
+die Nachricht|die Nachrichten|پیام، خبر|Ich habe eine Nachricht für dich.|برایت پیامی دارم.
+@w توصیف
+klein||کوچک|Das Zimmer ist klein, aber schön.|اتاق کوچک ولی قشنگ است.
+groß||بزرگ|Der Garten ist sehr groß.|حیاط خیلی بزرگ است.
+gebraucht||دست‌دوم|Das Sofa ist gebraucht.|مبل دست‌دوم است.
+neu||نو، جدید|Die Möbel sind neu.|مبلمان نو است.
+hoch||بلند، بالا|Der Schrank ist zwei Meter hoch.|ارتفاع کمد دو متر است.
+niedrig||کوتاه، پایین|Der Tisch ist zu niedrig.|میز زیادی کوتاه است.
+leer||خالی|Der Kühlschrank ist leer.|یخچال خالی است.
+möbliert||مبله|Das Zimmer ist möbliert.|اتاق مبله است.
+das Holz|die Hölzer|چوب|Der Tisch ist aus Holz.|میز از چوب است.
+der Kunststoff|die Kunststoffe|پلاستیک|Der Stuhl ist aus Kunststoff.|صندلی پلاستیکی است.
+endlich||بالاخره|Endlich habe ich ein Zimmer!|بالاخره یک اتاق دارم!
+sofort||فوراً|Ich komme sofort.|همین الان می‌آیم.
+vielleicht||شاید|Vielleicht ziehe ich um.|شاید اسباب‌کشی کنم.
+@g Perfekt: unregelmäßige Verben|پرفکت فعل‌های بی‌قاعده
+p فعل‌های بی‌قاعده به جای {-t} پسوند {-en} می‌گیرند و اغلب مصوتشان عوض می‌شود: {finden → gefunden}. گروه سوم «مخلوط» است: مصوت عوض می‌شود ولی {-t} دارد: {bringen → gebracht}.
+t مصدر|Partizip II|نوع
+r finden|gefunden|بی‌قاعده
+r schreiben|geschrieben|بی‌قاعده
+r nehmen|genommen|بی‌قاعده
+r bringen|gebracht|مخلوط
+r denken|gedacht|مخلوط
+r aufstehen|aufgestanden|جداشدنی
+r vergessen|vergessen|جدانشدنی، بدون ge
+n این‌ها را باید حفظ کرد. در مرور روزانه، هر فعل را با شکل پرفکتش تکرار کن.
+e Ich habe endlich ein Zimmer gefunden.|بالاخره یک اتاق پیدا کردم.
+x gap|Ich habe dir eine Mail ___.|geschrieben|geschreibt,schreiben,geschrieb|برایت ایمیل نوشتم.|schreiben: geschrieben
+x gap|Hast du Brot ___?|mitgebracht|mitgebringt,gemitbracht,mitbringen|نان آوردی؟|mitbringen: mitgebracht
+x gap|Ich habe den Schlüssel ___.|vergessen|gevergessen,vergesst,vergisst|کلید را جا گذاشتم.|ver- هیچ‌وقت ge نمی‌گیرد.
+x gap|Wann ___ du aufgestanden?|bist|hast,ist,sein|کی بیدار شدی؟|تغییر حالت: sein
+x type|Wir haben eine Wohnung ___. (finden)|gefunden|ما یک آپارتمان پیدا کردیم.|finden: gefunden
+x type|Er ist im Mai ___. (einziehen)|eingezogen|او در ماه مه به اینجا آمد.|پیشوند + ge + zogen
+x order|Ich habe das Zimmer bekommen.|اتاق را گرفتم.
+@g Wo? + Dativ|کجا؟ حرف اضافه‌های مکان با داتیو
+p وقتی می‌پرسیم {Wo?} و چیزی **سر جایش** است، بعد از حرف اضافه «داتیو» می‌آید: {der/das → dem}، {die → der} و جمع {den} (اسم هم -n می‌گیرد).
+t حرف اضافه|معنی|مثال
+r an|روی سطح عمودی، کنار|an der Wand
+r auf|روی|auf dem Tisch
+r in|داخل|im Schrank
+r unter|زیر|unter dem Bett
+r über|بالای|über dem Tisch
+r neben|کنار|neben der Tür
+r vor / hinter|جلوی / پشت|vor dem Haus
+r zwischen|بین|zwischen den Stühlen
+n کوتاه‌شده‌ها: {in dem = im} و {an dem = am}. فعل‌ها: {stehen} ایستاده، {liegen} خوابیده، {hängen} آویزان، {sitzen} نشسته.
+e Die Katze liegt unter dem Sofa.|گربه زیر مبل خوابیده است.
+x gap|Das Handy liegt auf ___ Tisch.|dem|den,der,das|موبایل روی میز است.|Tisch مذکر، داتیو: dem
+x gap|Das Bild hängt an ___ Wand.|der|die,dem,den|عکس به دیوار آویزان است.|Wand مؤنث، داتیو: der
+x gap|Der Schrank steht zwischen ___ Fenstern.|den|die,dem,der|کمد بین پنجره‌هاست.|جمع در داتیو: den ... -n
+x gap|Die Bücher ___ im Regal.|stehen|sitzen,hängen,wohnen|کتاب‌ها در قفسه‌اند.|کتاب ایستاده: stehen
+x type|Die Milch ist ___ Kühlschrank. (in dem)|im|شیر در یخچال است.|in dem کوتاه می‌شود: im
+x order|Der Schlüssel liegt neben dem Laptop.|کلید کنار لپ‌تاپ است.
+@g Nachfragen|وقتی خوب نشنیدی، دوباره بپرس
+p اگر بخشی از حرف را نفهمیدی، همان بخش را با کلمه‌ی سؤال بپرس. این جمله‌ها از همان روز اول نجاتت می‌دهند.
+t موقعیت|جمله
+r نشنیدم|Wie bitte?
+r تکرار|Können Sie das bitte wiederholen?
+r آهسته‌تر|Können Sie bitte langsamer sprechen?
+r چقدر؟|Wie hoch ist die Miete, sagten Sie?
+e Entschuldigung, ich habe Sie nicht verstanden.|ببخشید، متوجه نشدم.
+x order|Können Sie das bitte wiederholen?|می‌شود لطفاً تکرار کنید؟
+x order|Können Sie bitte langsamer sprechen?|می‌شود لطفاً آرام‌تر صحبت کنید؟
+x pick|وقتی چیزی را نشنیدی، مؤدبانه‌ترین واکنش کدام است؟|Wie bitte?|Was?;Hä?|Was? تند است و Hä? بی‌ادبانه.
+@d تماس برای اتاق|نوید برای یک اتاق در خانه‌ی اشتراکی زنگ می‌زند.
+f Kristin|Hallo, hier ist Kristin.|الو، کریستین هستم.
+m Navid|Hallo, ich heiße Navid. Ich habe eure Anzeige gelesen. Ist das Zimmer noch frei?|سلام، من نویدم. آگهیتون رو خوندم. اتاق هنوز خالیه؟
+f Kristin|Ja, noch. Es ist 16 Quadratmeter groß und möbliert.|آره، فعلاً. ۱۶ متره و مبله هم هست.
+m Navid|Super! Und wie hoch ist die Miete?|عالیه! اجاره‌ش چقدره؟
+f Kristin|380 Euro warm. Internet ist auch dabei.|۳۸۰ یورو با هزینه‌ی گرمایش. اینترنت هم روشه.
+m Navid|Entschuldigung, 380 oder 318?|ببخشید، ۳۸۰ یا ۳۱۸؟
+f Kristin|Dreihundertachtzig. Möchtest du das Zimmer morgen anschauen?|سیصد و هشتاد. می‌خوای فردا اتاق رو ببینی؟
+m Navid|Gern! Um wie viel Uhr?|با کمال میل! ساعت چند؟
+f Kristin|Um 18 Uhr. Klingel bei „Sommer“, zweiter Stock.|ساعت ۱۸. زنگ «زومر» رو بزن، طبقه‌ی دوم.
+q|اجاره‌ی اتاق چقدر است؟|380 Euro|318 Euro;830 Euro
+q|کدام درست است؟|اتاق مبله است|اتاق خالی از وسیله است;اینترنت جدا حساب می‌شود
+q|نوید کِی اتاق را می‌بیند؟|فردا ساعت ۱۸|امروز ساعت ۱۸;فردا ساعت ۸
+@a
+Kalt oder warm?|بدون شارژ یا با شارژ؟|Kaltmiete اجاره‌ی خالی است و Warmmiete با هزینه‌ی گرمایش و آب. همیشه بپرس.
+Wer ist dran?|نوبت کیه؟|در WG برای تمیزکاری (Putzplan) هر هفته نوبت یکی است.
+Bringst du den Müll runter?|آشغال رو می‌بری پایین؟|زباله تفکیک می‌شود: Papier، Bio، Gelber Sack و Restmüll.
+Fühl dich wie zu Hause!|خونه‌ی خودته، راحت باش!|تعارف صاحبخانه. ولی کفشت را دربیاور، در بیشتر خانه‌ها رسم است.
+Ich bin gleich da.|الان می‌رسم.|یعنی چند دقیقه‌ی دیگر. اگر بیشتر از ده دقیقه دیر می‌کنی، حتماً خبر بده.
+Ruhezeit!|ساعت سکوت!|از ۲۲ تا ۶ و کل یکشنبه سروصدا ممنوع است؛ جاروبرقی هم!
+@s Endung -en und langes i|-en آخر کلمه خیلی کوتاه خوانده می‌شود، تقریباً فقط «ن» [n̩]. ie همیشه «ای» کشیده است [iː] و ei «آی» [aɪ̯]. این دو را قاطی نکن!
+die Miete|ˈmiːtə|اجاره
+bleiben|ˈblaɪ̯bn̩|ماندن
+liegen|ˈliːɡn̩|قرار داشتن
+klein|klaɪ̯n|کوچک
+der Spiegel|ˈʃpiːɡl̩|آینه
+einziehen|ˈaɪ̯nˌtsiːən|اسباب آوردن

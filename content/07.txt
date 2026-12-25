@@ -1,0 +1,117 @@
+@lesson 7|A1|Kleider machen Freunde|لباس‌ها دوست می‌سازن|از لباس و رنگ بگو، ماشین لباسشویی رو راه بنداز و مؤدبانه خواهش کن|Hamburg
+@w لباس‌ها
+die Kleidung|(nur Singular)|لباس، پوشاک|Die Kleidung ist noch nass.|لباس‌ها هنوز خیس‌اند.
+die Hose|die Hosen|شلوار|Die Hose ist zu lang.|شلوار زیادی بلند است.
+das Hemd|die Hemden|پیراهن مردانه|Das weiße Hemd ist schick.|پیراهن سفید شیک است.
+die Bluse|die Blusen|بلوز زنانه|Die Bluse ist aus Seide.|بلوز از ابریشم است.
+das Kleid|die Kleider|پیراهن زنانه|Das Kleid steht dir gut.|این پیراهن بهت می‌آید.
+der Rock|die Röcke|دامن|Der Rock ist rot.|دامن قرمز است.
+der Mantel|die Mäntel|پالتو|Im Winter brauche ich einen Mantel.|زمستان پالتو لازم دارم.
+die Jacke|die Jacken|ژاکت، کاپشن|Zieh deine Jacke an!|کاپشنت را بپوش!
+der Anzug|die Anzüge|کت‌وشلوار|Er trägt einen Anzug.|او کت‌وشلوار پوشیده.
+die Socke|die Socken|جوراب|Wo ist die zweite Socke?|لنگه‌ی دیگر جوراب کجاست؟
+der Schal|die Schals|شال گردن|Der Schal ist sehr warm.|شال گردن خیلی گرم است.
+die Mütze|die Mützen|کلاه بافتنی|Vergiss deine Mütze nicht!|کلاهت را یادت نرود!
+der Handschuh|die Handschuhe|دستکش|Ich habe meine Handschuhe verloren.|دستکش‌هایم را گم کرده‌ام.
+die Tasche|die Taschen|کیف، جیب|Die Tasche ist aus Leder.|کیف چرمی است.
+@w رنگ و جنس
+rot||قرمز|Die Ampel ist rot.|چراغ قرمز است.
+blau||آبی|Der Himmel ist blau.|آسمان آبی است.
+gelb||زرد|Die Post ist in Deutschland gelb.|پست در آلمان زرد است.
+grün||سبز|Der Wald ist grün.|جنگل سبز است.
+schwarz||سیاه|Ich trage gern Schwarz.|دوست دارم سیاه بپوشم.
+weiß||سفید|Der Schnee ist weiß.|برف سفید است.
+braun||قهوه‌ای|Meine Schuhe sind braun.|کفش‌هایم قهوه‌ای‌اند.
+grau||خاکستری|Der Tag ist grau.|روز خاکستری و گرفته‌ای است.
+bunt||رنگارنگ|Der Schal ist bunt.|شال گردن رنگارنگ است.
+hellblau||آبی روشن|Das Hemd ist hellblau.|پیراهن آبی روشن است.
+die Baumwolle|(nur Singular)|پنبه، نخ|Das T-Shirt ist aus Baumwolle.|تی‌شرت نخی است.
+die Wolle|(nur Singular)|پشم|Wolle ist warm, aber sie kratzt.|پشم گرم است ولی خارش می‌آورد.
+das Leder|(nur Singular)|چرم|Der Gürtel ist aus Leder.|کمربند از چرم است.
+@w لباسشویی
+die Wäsche|(nur Singular)|رخت، لباس‌های شستنی|Ich muss heute Wäsche waschen.|امروز باید لباس بشورم.
+die Waschmaschine|die Waschmaschinen|ماشین لباسشویی|Die Waschmaschine ist fertig.|ماشین لباسشویی کارش تمام شد.
+waschen|er wäscht, hat gewaschen|شستن|Man wäscht Wolle kalt.|پشم را با آب سرد می‌شویند.
+der Trockner|die Trockner|خشک‌کن|Der Trockner ist kaputt.|خشک‌کن خراب است.
+das Waschpulver|die Waschpulver|پودر لباسشویی|Wir haben kein Waschpulver mehr.|دیگر پودر نداریم.
+sortieren|er sortiert, hat sortiert|جدا کردن، مرتب کردن|Sortier die Wäsche nach Farben.|لباس‌ها را بر اساس رنگ جدا کن.
+öffnen|er öffnet, hat geöffnet|باز کردن|Öffnen Sie bitte die Tür.|لطفاً در را باز کنید.
+schließen|er schließt, hat geschlossen|بستن|Der Laden schließt um acht.|مغازه ساعت هشت می‌بندد.
+drücken|er drückt, hat gedrückt|فشار دادن|Drücken Sie auf „Start“.|دکمه‌ی استارت را بزنید.
+wählen|er wählt, hat gewählt|انتخاب کردن|Wählen Sie ein Programm.|یک برنامه انتخاب کنید.
+sauber||تمیز|Das Hemd ist wieder sauber.|پیراهن دوباره تمیز شد.
+nass||خیس|Meine Schuhe sind nass.|کفش‌هایم خیس‌اند.
+fertig||آماده، تمام|Bist du fertig?|آماده‌ای؟
+@w کمک و خواهش
+helfen|er hilft, hat geholfen|کمک کردن|Kannst du mir helfen?|می‌توانی کمکم کنی؟
+bringen|er bringt, hat gebracht|آوردن، بردن|Bring mir bitte ein Glas Wasser.|لطفاً یک لیوان آب برایم بیاور.
+nehmen|er nimmt, hat genommen|برداشتن، گرفتن|Nimm den Bus Nummer fünf.|اتوبوس شماره پنج را سوار شو.
+warten|er wartet, hat gewartet|منتظر ماندن|Warte bitte kurz!|یک لحظه صبر کن لطفاً!
+aufpassen|er passt auf, hat aufgepasst|مواظب بودن|Pass auf, es ist heiß!|مواظب باش، داغ است!
+einladen|er lädt ein, hat eingeladen|دعوت کردن|Ich lade dich zum Kaffee ein.|به یک قهوه دعوتت می‌کنم.
+versuchen|er versucht, hat versucht|سعی کردن|Versuch es noch einmal!|یک بار دیگر امتحان کن!
+bedeuten|es bedeutet, hat bedeutet|معنی دادن|Was bedeutet das Wort?|این کلمه یعنی چه؟
+die Bitte|die Bitten|خواهش، درخواست|Ich habe eine Bitte.|یک خواهش دارم.
+der Vorschlag|die Vorschläge|پیشنهاد|Das ist ein guter Vorschlag.|پیشنهاد خوبی است.
+die Angst|die Ängste|ترس|Hab keine Angst!|نترس!
+vorsichtig||محتاط، با احتیاط|Sei vorsichtig!|احتیاط کن!
+höflich||مؤدب|Er ist immer höflich.|او همیشه مؤدب است.
+langsam||آهسته|Sprechen Sie bitte langsam.|لطفاً آهسته صحبت کنید.
+@g Imperativ|فعل امر
+p برای دستور، خواهش یا راهنمایی از فعل امر استفاده می‌کنیم. در شکل {du} ضمیر و پسوند {-st} می‌افتد. در {ihr} فقط ضمیر حذف می‌شود و در {Sie} فعل اول می‌آید و {Sie} باقی می‌ماند.
+t مصدر|du|ihr|Sie
+r warten|Warte!|Wartet!|Warten Sie!
+r nehmen|Nimm!|Nehmt!|Nehmen Sie!
+r fahren|Fahr!|Fahrt!|Fahren Sie!
+r aufstehen|Steh auf!|Steht auf!|Stehen Sie auf!
+r sein|Sei!|Seid!|Seien Sie!
+r haben|Hab!|Habt!|Haben Sie!
+n تغییر {e → i} در امر می‌ماند: {Nimm!}، {Lies!}. ولی اوملاوت می‌افتد: {du fährst} اما {Fahr!}
+e Nimm bitte den Mantel mit!|لطفاً پالتو را با خودت ببر!
+x gap|___ bitte langsamer, Tom!|Sprich|Sprech,Sprichst,Sprecht|تام، لطفاً آرام‌تر حرف بزن!|e به i تبدیل می‌شود: Sprich!
+x gap|___ Sie bitte hier!|Warten|Wartet,Warte,Wartest|لطفاً اینجا صبر کنید!|رسمی: مصدر + Sie
+x gap|___ leise, Kinder!|Seid|Sei,Seien,Sind|بچه‌ها، ساکت باشید!|ihr: Seid!
+x gap|___ keine Angst, Lena!|Hab|Hast,Habt,Haben|لنا، نترس!|du: Hab!
+x type|___ vorsichtig, Mia! (sein)|Sei|میا، احتیاط کن!|امر du از sein: Sei!
+x order|Machen Sie bitte das Fenster zu.|لطفاً پنجره را ببندید.
+x order|Steh endlich auf!|دیگر بلند شو!
+@g Bitten und Vorschläge|خواهش و پیشنهاد دادن
+p آلمانی‌ها خواهش را با {können} یا {doch mal} نرم می‌کنند. برای پیشنهاد مشترک {Wollen wir ...?} یا فعل در ابتدای جمله می‌آید: {Gehen wir!} و برای پیشنهاد کمک {Soll ich ...?}
+t منظور|جمله
+r خواهش|Kannst du mir bitte helfen?
+r خواهش نرم|Hilf mir doch bitte mal!
+r پیشنهاد مشترک|Wollen wir einen Kaffee trinken?
+r بیا بریم!|Gehen wir!
+r پیشنهاد کمک|Soll ich dir helfen?
+n {doch} و {mal} ترجمه‌ی مستقیم ندارند ولی دستور را دوستانه می‌کنند. {Komm!} دستور است، {Komm doch mal!} دعوت.
+e Soll ich das Fenster aufmachen?|می‌خواهی پنجره را باز کنم؟
+x order|Wollen wir zusammen essen?|بیا با هم غذا بخوریم؟
+x order|Soll ich dir einen Tee machen?|می‌خواهی برایت چای درست کنم؟
+x gap|___ ich dir helfen?|Soll|Sollst,Will,Sollen|می‌خواهی کمکت کنم؟|پیشنهاد کمک: Soll ich ...?
+x pick|کدام دوستانه‌تر است؟|Komm doch mal vorbei!|Komm vorbei!;Du kommst vorbei!|doch mal لحن را نرم و دوستانه می‌کند.
+@d در خشکشویی سکه‌ای|ماکس اولین بار است لباس می‌شوید و لنا کمکش می‌کند.
+m Max|Entschuldigung, wie funktioniert denn die Maschine?|ببخشید، این دستگاه چطوری کار می‌کنه؟
+f Lena|Ganz einfach. Sortier zuerst die Wäsche: Weiß und Bunt.|خیلی ساده. اول لباس‌ها رو جدا کن: سفید و رنگی.
+m Max|Oh. Muss ich das wirklich machen?|اوه. واقعاً باید این کارو بکنم؟
+f Lena|Ja! Sonst ist dein weißes Hemd am Ende rosa.|آره! وگرنه پیراهن سفیدت آخرش صورتی می‌شه.
+m Max|Okay. Und dann?|باشه. بعدش؟
+f Lena|Dann nimm Waschpulver, wähl das Programm und drück auf „Start“.|بعد پودر بریز، برنامه رو انتخاب کن و استارت رو بزن.
+m Max|Danke! Das dauert eine Stunde. Wollen wir einen Kaffee trinken?|ممنون! یه ساعت طول می‌کشه. بریم یه قهوه بخوریم؟
+f Lena|Gern. Aber pass auf deine Socken auf!|با کمال میل. ولی حواست به جوراب‌هات باشه!
+q|لنا می‌گوید اول چه کار کند؟|Wäsche sortieren|Start drücken;Kaffee trinken
+q|اگر جدا نکند چه می‌شود؟|پیراهن صورتی می‌شود|دستگاه خراب می‌شود;لباس‌ها کوچک می‌شوند
+q|شستن چقدر طول می‌کشد؟|eine Stunde|zwei Stunden;eine halbe Stunde
+@a
+Steht dir!|بهت میاد!|کوتاه‌شده‌ی Das steht dir gut. تعریف رایج از لباس.
+Kannst du mal kurz ...?|می‌شه یه لحظه ...؟|شروع نود درصد خواهش‌های روزمره: Kannst du mal kurz halten?
+Zieh dich warm an!|لباس گرم بپوش!|در معنی کنایی یعنی «خودت را برای دردسر آماده کن!»
+Das ist mir Wurst.|برام فرقی نداره.|لفظاً: «برایم سوسیس است». خودمانی به جای Das ist mir egal.
+Warte mal!|یه لحظه وایسا!|mal دستور را نرم می‌کند. بدون آن کمی تند است.
+Es gibt kein schlechtes Wetter, nur falsche Kleidung.|هوای بد نداریم، لباس نامناسب داریم|جمله‌ی محبوب آلمانی‌ها وقتی زیر باران پیاده‌روی می‌کنند.
+@s sch, z und w|w را همیشه «و» بخوان [v] و v را معمولاً «ف» [f]. z یک صدای تند «تس» است [ts]، هیچ‌وقت «ز» نیست. s قبل از مصوت «ز» خوانده می‌شود [z].
+waschen|ˈvaʃn̩|شستن
+die Mütze|ˈmʏtsə|کلاه
+schwarz|ʃvaʁts|سیاه
+versuchen|fɛɐ̯ˈzuːxn̩|سعی کردن
+die Socke|ˈzɔkə|جوراب
+der Anzug|ˈanˌtsuːk|کت‌وشلوار

@@ -1,0 +1,145 @@
+@lesson 2|A1|Menschen und Dinge|آدم‌ها و چیزها|از خانواده بگو، وسیله‌ها رو نام ببر و توی رستوران سفارش بده|Berlin
+@w وسیله‌ها و فناوری
+der Computer|die Computer|کامپیوتر|Der Computer ist kaputt.|کامپیوتر خراب است.
+der Laptop|die Laptops|لپ‌تاپ|Ich brauche einen Laptop.|من به یک لپ‌تاپ نیاز دارم.
+das Smartphone|die Smartphones|گوشی هوشمند|Mein Smartphone ist alt.|گوشی من قدیمی است.
+das Telefon|die Telefone|تلفن|Das Telefon klingelt.|تلفن زنگ می‌زند.
+die Kamera|die Kameras|دوربین|Die Kamera ist modern.|این دوربین مدرن است.
+der Akku|die Akkus|باتری شارژی|Mein Akku ist leer.|باتری‌ام خالی شده.
+das Foto|die Fotos|عکس|Das ist ein Foto von Jan.|این عکس یان است.
+das Navigationsgerät|die Navigationsgeräte|مسیریاب|Wir haben kein Navigationsgerät.|ما مسیریاب نداریم.
+funktionieren|er funktioniert, hat funktioniert|کار کردن (وسیله)|Das Handy funktioniert nicht.|موبایل کار نمی‌کند.
+brauchen|er braucht, hat gebraucht|نیاز داشتن|Brauchst du Hilfe?|کمک لازم داری؟
+benutzen|er benutzt, hat benutzt|استفاده کردن|Ich benutze das Tablet jeden Tag.|هر روز از تبلت استفاده می‌کنم.
+telefonieren|er telefoniert, hat telefoniert|تلفنی حرف زدن|Sie telefoniert mit Oma.|او با مادربزرگ تلفنی حرف می‌زند.
+modern||مدرن|Die Wohnung ist modern.|این خانه مدرن است.
+altmodisch||قدیمی، از مُد افتاده|Der Plattenspieler ist altmodisch.|گرامافون از مُد افتاده است.
+@w خانواده
+die Familie|die Familien|خانواده|Meine Familie ist groß.|خانواده من بزرگ است.
+die Eltern|(nur Plural)|پدر و مادر|Meine Eltern leben in Shiraz.|پدر و مادرم در شیراز زندگی می‌کنند.
+der Vater|die Väter|پدر|Mein Vater heißt Reza.|اسم پدرم رضاست.
+die Mutter|die Mütter|مادر|Meine Mutter ist Ärztin.|مادرم پزشک است.
+der Sohn|die Söhne|پسر (فرزند)|Ihr Sohn ist drei Jahre alt.|پسرش سه ساله است.
+die Tochter|die Töchter|دختر (فرزند)|Seine Tochter heißt Mia.|اسم دخترش میاست.
+das Kind|die Kinder|بچه|Haben Sie Kinder?|شما بچه دارید؟
+der Bruder|die Brüder|برادر|Mein Bruder studiert in Bonn.|برادرم در بُن درس می‌خواند.
+die Schwester|die Schwestern|خواهر|Ich habe zwei Schwestern.|من دو تا خواهر دارم.
+die Geschwister|(nur Plural)|خواهر و برادرها|Hast du Geschwister?|خواهر یا برادر داری؟
+die Großeltern|(nur Plural)|پدربزرگ و مادربزرگ|Meine Großeltern sind sehr nett.|پدربزرگ و مادربزرگم خیلی مهربان‌اند.
+der Onkel|die Onkel|عمو، دایی|Mein Onkel hat ein Restaurant.|عمویم یک رستوران دارد.
+die Tante|die Tanten|عمه، خاله|Meine Tante lebt in Wien.|خاله‌ام در وین زندگی می‌کند.
+verheiratet||متأهل|Bist du verheiratet?|متأهلی؟
+@w رستوران
+das Restaurant|die Restaurants|رستوران|Das Restaurant ist heute geschlossen.|رستوران امروز بسته است.
+der Gast|die Gäste|مهمان، مشتری رستوران|Der Gast möchte zahlen.|مشتری می‌خواهد حساب کند.
+der Kellner|die Kellner|گارسون مرد|Der Kellner bringt die Suppe.|گارسون سوپ را می‌آورد.
+das Wasser|(nur Singular)|آب|Ein Wasser ohne Kohlensäure, bitte.|یک آب بدون گاز لطفاً.
+der Salat|die Salate|سالاد|Ich nehme den Salat.|من سالاد برمی‌دارم.
+die Suppe|die Suppen|سوپ|Die Suppe ist heiß.|سوپ داغ است.
+der Fisch|die Fische|ماهی|Heute gibt es Fisch.|امروز ماهی داریم.
+die Kartoffel|die Kartoffeln|سیب‌زمینی|Ich mag Kartoffeln.|من سیب‌زمینی دوست دارم.
+das Eis|(nur Singular)|بستنی، یخ|Möchtest du ein Eis?|بستنی می‌خوای؟
+bestellen|er bestellt, hat bestellt|سفارش دادن|Wir möchten bestellen.|می‌خواهیم سفارش بدهیم.
+zahlen|er zahlt, hat gezahlt|پرداخت کردن، حساب کردن|Zahlen, bitte!|لطفاً حساب کنید!
+essen|er isst, hat gegessen|خوردن|Was isst du gern?|چی دوست داری بخوری؟
+trinken|er trinkt, hat getrunken|نوشیدن|Ich trinke einen Tee.|من یک چای می‌خورم.
+das Trinkgeld|(nur Singular)|انعام|Das Trinkgeld ist für Sie.|انعام برای شماست.
+@w روزهای هفته و کلمه‌های پرکاربرد
+der Montag|die Montage|دوشنبه|Am Montag arbeite ich.|دوشنبه کار می‌کنم.
+der Mittwoch|die Mittwoche|چهارشنبه|Der Kurs ist am Mittwoch.|کلاس چهارشنبه است.
+der Freitag|die Freitage|جمعه|Am Freitag gehen wir essen.|جمعه می‌رویم بیرون غذا بخوریم.
+der Samstag|die Samstage|شنبه|Am Samstag habe ich Zeit.|شنبه وقت دارم.
+der Sonntag|die Sonntage|یکشنبه|Am Sonntag ist alles zu.|یکشنبه همه‌جا بسته است.
+das Wochenende|die Wochenenden|آخر هفته|Schönes Wochenende!|آخر هفته‌ی خوبی داشته باشی!
+der Freund|die Freunde|دوست (مرد)، دوست‌پسر|Das ist mein Freund Tim.|این دوستم تیم است.
+die Freundin|die Freundinnen|دوست (زن)، دوست‌دختر|Meine Freundin kommt später.|دوستم دیرتر می‌آید.
+die Stadt|die Städte|شهر|Berlin ist eine große Stadt.|برلین شهر بزرگی است.
+haben|er hat, hat gehabt|داشتن|Ich habe keine Zeit.|وقت ندارم.
+kennen|er kennt, hat gekannt|شناختن|Kennst du das Café?|این کافه رو می‌شناسی؟
+heute||امروز|Heute ist Dienstag.|امروز سه‌شنبه است.
+früher||قبلاً، در گذشته|Früher hatte ich ein altes Handy.|قبلاً یک موبایل قدیمی داشتم.
+viel||زیاد|Wir haben viel Arbeit.|ما کار زیادی داریم.
+@g Artikel: der, das, die|حرف تعریف و جنس اسم
+p هر اسم آلمانی یک جنس دارد: مذکر {der}، خنثی {das} یا مؤنث {die}. جنس معمولاً منطق ندارد، پس **هر اسم را همیشه با آرتیکلش حفظ کن**. در اپ، {der} آبی، {die} صورتی و {das} نارنجی است.
+t |M|N|F|Plural
+r معین|der Computer|das Telefon|die Kamera|die Fotos
+r نامعین|ein Computer|ein Telefon|eine Kamera|Fotos
+r منفی|kein Computer|kein Telefon|keine Kamera|keine Fotos
+n اسم‌هایی که به {-ung}، {-heit}، {-keit}، {-tät} یا {-ion} ختم می‌شوند همیشه {die} هستند. اسم‌های با {-chen} همیشه {das}.
+e Das ist ein Laptop. Der Laptop ist neu.|این یک لپ‌تاپ است. لپ‌تاپ نو است.
+e Das ist kein Tablet.|این تبلت نیست.
+x gap|Das ist ___ Kamera.|eine|ein,einen,der|این یک دوربین است.|Kamera مؤنث است: eine Kamera.
+x gap|___ Telefon klingelt.|Das|Der,Die,Den|تلفن زنگ می‌زند.|Telefon خنثی است: das Telefon.
+x gap|Das ist ___ Computer, das ist ein Laptop.|kein|keine,nicht,keinen|این کامپیوتر نیست، لپ‌تاپ است.|برای منفی کردن اسمِ نامعین kein می‌آید.
+x gap|Das sind ___ Fotos von mir.|keine|kein,keinen,nicht|این‌ها عکس‌های من نیستند.|در جمع همیشه keine می‌آید.
+x type|Das ist ___ Smartphone. (یک)|ein|این یک گوشی است.|Smartphone خنثی است.
+@g Akkusativ|مفعول مستقیم (آکوزاتیو)
+p چیزی که فعل مستقیم رویش انجام می‌شود «آکوزاتیو» است: چی را می‌خرم؟ چی را دارم؟ خبر خوب: **فقط مذکر عوض می‌شود**: {der} می‌شود {den} و {ein} می‌شود {einen}.
+t |M|N|F|Plural
+r Nominativ|der / ein|das / ein|die / eine|die / -
+r Akkusativ|den / einen|das / ein|die / eine|die / -
+n فعل‌هایی مثل {haben}، {brauchen}، {nehmen}، {möchten}، {kennen} و عبارت {es gibt} آکوزاتیو می‌گیرند.
+e Ich nehme den Salat.|من سالاد را برمی‌دارم.
+e Hast du einen Bruder?|برادر داری؟
+x gap|Ich möchte ___ Kaffee, bitte.|einen|ein,eine,der|یک قهوه می‌خواهم لطفاً.|Kaffee مذکر است و اینجا مفعول: einen.
+x gap|Wir nehmen ___ Suppe.|die|der,den,das|ما سوپ را برمی‌داریم.|مؤنث در آکوزاتیو تغییر نمی‌کند.
+x gap|Ich habe ___ Bruder.|keinen|kein,keine,nicht|من برادر ندارم.|Bruder مذکر است: keinen.
+x gap|Kennst du ___ Restaurant hier?|das|den,der,die|رستوران اینجا رو می‌شناسی؟|خنثی در آکوزاتیو تغییر نمی‌کند.
+x type|Sie braucht ___ Laptop. (یک)|einen|او یک لپ‌تاپ لازم دارد.|Laptop مذکر است.
+x order|Ich nehme einen Salat und ein Wasser.|من یک سالاد و یک آب برمی‌دارم.
+x order|Wir haben heute keinen Fisch.|ما امروز ماهی نداریم.
+@g Possessivartikel|ضمیر ملکی: mein, dein, sein ...
+p ضمیر ملکی دو چیز را نشان می‌دهد: صاحب کیست (مال من، مال تو) و اسم بعدش چه جنسی دارد. پسوندها دقیقاً مثل {ein} هستند: مؤنث و جمع یک {-e} می‌گیرند.
+t Person|M / N|F / Plural
+r ich|mein Sohn|meine Tochter
+r du|dein Sohn|deine Tochter
+r er / es|sein Sohn|seine Tochter
+r sie|ihr Sohn|ihre Tochter
+r wir|unser Sohn|unsere Tochter
+r ihr|euer Sohn|eure Tochter
+r sie / Sie|ihr / Ihr Sohn|ihre / Ihre Tochter
+n در فارسی «ش» برای زن و مرد یکی است، ولی در آلمانی نه: {sein Auto} ماشینِ آن آقا، {ihr Auto} ماشینِ آن خانم.
+e Das ist meine Schwester.|این خواهرم است.
+e Lena und ihr Mann haben zwei Kinder.|لنا و شوهرش دو بچه دارند.
+x gap|Das ist Tim und das ist ___ Schwester.|seine|sein,ihre,ihr|این تیم است و این خواهرش.|صاحب مذکر (Tim) و Schwester مؤنث: seine.
+x gap|Anna wohnt hier. Das ist ___ Haus.|ihr|sein,ihre,seine|آنا اینجا زندگی می‌کند. این خانه‌اش است.|صاحب مؤنث (Anna) و Haus خنثی: ihr.
+x gap|Wo sind ___ Eltern, Kinder?|eure|euer,ihre,dein|پدر و مادرتان کجا هستند بچه‌ها؟|برای ihr و جمع: eure.
+x type|Das ist ___ Vater. (مال من)|mein|این پدرم است.|Vater مذکر است، پس بدون e.
+x order|Unsere Kinder heißen Mia und Ben.|اسم بچه‌های ما میا و بن است.
+@g aber, oder, und|وصل کردن جمله‌ها
+p {und} (و)، {aber} (اما) و {oder} (یا) در **جایگاه صفر** می‌نشینند؛ یعنی ترتیب جمله‌ی بعدی را اصلاً به هم نمی‌زنند.
+t جمله ۱|0|1|2|...
+r Ich bin müde,|aber|ich|arbeite|noch.
+r Sie heiraten|oder|sie|leben|zusammen.
+n قبل از {aber} همیشه ویرگول می‌آید. اگر فاعل یکی باشد، بعد از {und} می‌توانی تکرارش نکنی.
+e Ich habe Zeit, aber ich habe kein Geld.|وقت دارم اما پول ندارم.
+x gap|Das Handy ist alt, ___ es funktioniert.|aber|oder,und,denn|موبایل قدیمی است اما کار می‌کند.|تضاد داریم: aber.
+x gap|Möchten Sie Tee ___ Kaffee?|oder|aber,und,nein|چای میل دارید یا قهوه؟|انتخاب بین دو چیز: oder.
+x order|Ich komme, aber ich habe nicht viel Zeit.|می‌آیم اما وقت زیادی ندارم.
+@d ناهار در برلین|لنا و دوستش پل در رستوران سفارش می‌دهند.
+m Kellner|Guten Tag! Was bekommen Sie?|روز بخیر! چی میل دارید؟
+f Lena|Ich nehme den Fisch mit Kartoffeln, bitte.|من ماهی با سیب‌زمینی برمی‌دارم لطفاً.
+m Kellner|Gern. Und was möchten Sie trinken?|با کمال میل. و نوشیدنی چی میل دارید؟
+f Lena|Ein Wasser ohne Kohlensäure. Paul, nimmst du auch den Fisch?|یک آب بدون گاز. پل، تو هم ماهی می‌خوری؟
+m Paul|Nein, ich esse keinen Fisch. Ich möchte eine Suppe und einen Salat.|نه، من ماهی نمی‌خورم. یک سوپ و یک سالاد می‌خوام.
+m Kellner|Sehr gern. Kommt sofort!|چشم. الان میاد!
+f Lena|Entschuldigung, wir möchten bitte zahlen.|ببخشید، می‌خواهیم حساب کنیم.
+m Kellner|Zusammen oder getrennt?|با هم یا جدا؟
+f Lena|Getrennt, bitte.|جدا لطفاً.
+q|پل چه چیزی نمی‌خورد؟|Fisch|Salat;Suppe
+q|لنا چه نوشیدنی‌ای سفارش می‌دهد؟|Wasser|Tee;Limonade
+q|چطور حساب می‌کنند؟|getrennt (جدا)|zusammen (با هم);mit Karte (با کارت)
+@a
+Stimmt so!|بقیه‌ش مال خودتون!|وقتی پول را می‌دهی و نمی‌خواهی بقیه‌اش را پس بگیری. انعام معمول ۵ تا ۱۰ درصد است.
+Zusammen oder getrennt?|با هم یا جدا؟|در آلمان جدا حساب کردن کاملاً عادی است و کسی ناراحت نمی‌شود.
+Ich hätte gern einen Kaffee.|یه قهوه می‌خواستم.|مؤدبانه‌ترین و رایج‌ترین راه سفارش دادن. از Ich will استفاده نکن، بی‌ادبانه است.
+Guten Appetit!|نوش جان!|قبل از غذا به هم می‌گویند. جواب: Danke, gleichfalls!
+Mein Akku ist fast leer.|شارژم داره تموم می‌شه.|برای باتری نمی‌گویند kaputt، می‌گویند leer (خالی).
+Ich bin satt.|سیر شدم.|مراقب باش: Ich bin voll در زبان خودمانی یعنی «مستم»!
+@s Umlaut: ä, ö, ü|برای ü بگو «ای» و همزمان لب‌ها را مثل «او» گرد کن. برای ö بگو «اِ» و لب‌ها را گرد کن. ä مثل «اِ»ی کشیده است. این نقطه‌ها معنی را عوض می‌کنند!
+die Mütter|ˈmʏtɐ|مادرها
+die Söhne|ˈzøːnə|پسرها
+schön|ʃøːn|زیبا
+früher|ˈfʁyːɐ|قبلاً
+der Käse|ˈkɛːzə|پنیر
+zwölf|tsvœlf|دوازده

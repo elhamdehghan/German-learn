@@ -1,0 +1,127 @@
+@lesson 4|A1|Wirtschaft trifft Kultur|کار و فرهنگ|از شغل و برنامه‌هات بگو، قرار بذار و بگو چی می‌تونی و چی باید انجام بدی|Schwäbisch Hall
+@w شغل‌ها
+der Beruf|die Berufe|شغل، حرفه|Was sind Sie von Beruf?|شغلتان چیست؟
+der Arzt|die Ärzte|پزشک مرد|Der Arzt hat heute keine Zeit.|دکتر امروز وقت ندارد.
+die Ärztin|die Ärztinnen|پزشک زن|Meine Ärztin ist sehr nett.|دکترم خیلی مهربان است.
+der Koch|die Köche|آشپز مرد|Der Koch macht eine Suppe.|آشپز سوپ درست می‌کند.
+der Schauspieler|die Schauspieler|بازیگر مرد|Der Schauspieler ist sehr gut.|این بازیگر خیلی خوب است.
+der Architekt|die Architekten|معمار مرد|Ein Architekt plant Häuser.|معمار خانه طراحی می‌کند.
+der Informatiker|die Informatiker|متخصص کامپیوتر (مرد)|Er arbeitet als Informatiker.|او متخصص کامپیوتر است.
+die Webentwicklerin|die Webentwicklerinnen|توسعه‌دهنده‌ی وب (زن)|Lea ist Webentwicklerin in Ulm.|لئا در اولم توسعه‌دهنده‌ی وب است.
+der Automechaniker|die Automechaniker|مکانیک ماشین (مرد)|Der Automechaniker repariert das Auto.|مکانیک ماشین را تعمیر می‌کند.
+der Bauer|die Bauern|کشاورز مرد|Der Bauer hat viele Kühe.|کشاورز گاوهای زیادی دارد.
+der Patient|die Patienten|بیمار، مراجع پزشک|Der Patient wartet schon lange.|بیمار مدتی است منتظر است.
+verdienen|er verdient, hat verdient|درآمد داشتن|Sie verdient gut.|درآمدش خوب است.
+reparieren|er repariert, hat repariert|تعمیر کردن|Kannst du mein Fahrrad reparieren?|می‌توانی دوچرخه‌ام را تعمیر کنی؟
+@w در شرکت
+das Büro|die Büros|دفتر کار|Ich bin heute nicht im Büro.|امروز در دفتر نیستم.
+der Kollege|die Kollegen|همکار مرد|Mein Kollege kommt aus Polen.|همکارم اهل لهستان است.
+die Kollegin|die Kolleginnen|همکار زن|Meine Kollegin spricht drei Sprachen.|همکارم سه زبان بلد است.
+das Unternehmen|die Unternehmen|شرکت|Das Unternehmen hat 200 Mitarbeiter.|شرکت ۲۰۰ کارمند دارد.
+die Filiale|die Filialen|شعبه|Unsere Filiale ist in Stuttgart.|شعبه‌ی ما در اشتوتگارت است.
+der Schreibtisch|die Schreibtische|میز کار|Mein Schreibtisch ist voll.|میزم پر است.
+die Besprechung|die Besprechungen|جلسه|Die Besprechung dauert eine Stunde.|جلسه یک ساعت طول می‌کشد.
+das Treffen|die Treffen|دیدار، ملاقات|Das Treffen ist am Dienstag.|دیدار سه‌شنبه است.
+der Kalender|die Kalender|تقویم|Ich schaue in meinen Kalender.|به تقویمم نگاه می‌کنم.
+das Geld|(nur Singular)|پول|Geld ist nicht alles.|پول همه‌چیز نیست.
+verkaufen|er verkauft, hat verkauft|فروختن|Wir verkaufen Fahrräder.|ما دوچرخه می‌فروشیم.
+pünktlich||سرِ وقت|Bitte seien Sie pünktlich!|لطفاً سر وقت باشید!
+freundlich||خوش‌برخورد|Das Team ist sehr freundlich.|تیم خیلی خوش‌برخورد است.
+@w فصل‌ها و ماه‌ها
+der Frühling|die Frühlinge|بهار|Im Frühling blühen die Blumen.|در بهار گل‌ها باز می‌شوند.
+der Sommer|die Sommer|تابستان|Im Sommer fahren wir ans Meer.|تابستان می‌رویم کنار دریا.
+der Herbst|die Herbste|پاییز|Der Herbst ist oft windig.|پاییز اغلب بادی است.
+der Winter|die Winter|زمستان|Der Winter ist hier lang.|زمستان اینجا طولانی است.
+der Januar||ژانویه|Im Januar ist es kalt.|در ژانویه هوا سرد است.
+der März||مارس|Der Kurs beginnt im März.|دوره در مارس شروع می‌شود.
+der Mai||مه|Der erste Mai ist frei.|اول ماه مه تعطیل است.
+der Juli||ژوئیه|Im Juli habe ich Urlaub.|در ژوئیه مرخصی دارم.
+der Oktober||اکتبر|Im Oktober beginnt das Semester.|ترم در اکتبر شروع می‌شود.
+der Dezember||دسامبر|Im Dezember ist Weihnachten.|کریسمس در دسامبر است.
+der Monat|die Monate|ماه|Ein Monat hat vier Wochen.|یک ماه چهار هفته دارد.
+das Jahr|die Jahre|سال|Ich lerne seit einem Jahr Deutsch.|یک سال است آلمانی یاد می‌گیرم.
+@w وقت آزاد و تئاتر
+der Ausflug|die Ausflüge|گردش یک‌روزه|Am Sonntag machen wir einen Ausflug.|یکشنبه می‌رویم گردش.
+die Fahrradtour|die Fahrradtouren|دوچرخه‌سواری گروهی|Die Fahrradtour ist 30 Kilometer lang.|مسیر دوچرخه‌سواری ۳۰ کیلومتر است.
+das Kino|die Kinos|سینما|Gehen wir ins Kino?|برویم سینما؟
+das Theater|die Theater|تئاتر|Das Theater ist in der Altstadt.|تئاتر در بافت قدیم شهر است.
+die Bühne|die Bühnen|صحنه|Die Schauspieler sind auf der Bühne.|بازیگرها روی صحنه‌اند.
+die Probe|die Proben|تمرین (تئاتر، موسیقی)|Die Probe beginnt um sechs.|تمرین ساعت شش شروع می‌شود.
+wandern|er wandert, ist gewandert|پیاده‌روی در طبیعت|Wir wandern gern in den Bergen.|ما پیاده‌روی در کوه را دوست داریم.
+spielen|er spielt, hat gespielt|بازی کردن، نواختن|Die Kinder spielen im Garten.|بچه‌ها در حیاط بازی می‌کنند.
+malen|er malt, hat gemalt|نقاشی کردن|Meine Tochter malt gern.|دخترم نقاشی را دوست دارد.
+entspannen|er entspannt, hat entspannt|استراحت کردن، آرام شدن|Am Wochenende will ich entspannen.|آخر هفته می‌خواهم استراحت کنم.
+mitnehmen|er nimmt mit, hat mitgenommen|با خود بردن|Ich nehme eine Jacke mit.|یک ژاکت با خودم می‌برم.
+der Wunsch|die Wünsche|آرزو، خواسته|Hast du einen Wunsch?|آرزویی داری؟
+laut||بلند، پرسروصدا|Die Musik ist zu laut.|صدای موسیقی زیادی بلند است.
+erlaubt||مجاز|Ist das hier erlaubt?|این کار اینجا مجاز است؟
+@g Modalverben|فعل‌های کمکی: باید، می‌توانم، می‌خواهم
+p فعل‌های مودال حال‌وهوای فعل اصلی را عوض می‌کنند: {müssen} (مجبور بودن)، {können} (توانستن)، {dürfen} (اجازه داشتن)، {wollen} (خواستن) و {möchte} (مایل بودن). اول شخص و سوم شخص مفرد **هیچ پسوندی ندارند** و مصوتشان معمولاً عوض می‌شود.
+t |müssen|können|dürfen|wollen|möchte
+r ich|muss|kann|darf|will|möchte
+r du|musst|kannst|darfst|willst|möchtest
+r er/sie/es|muss|kann|darf|will|möchte
+r wir|müssen|können|dürfen|wollen|möchten
+r ihr|müsst|könnt|dürft|wollt|möchtet
+r sie/Sie|müssen|können|dürfen|wollen|möchten
+n دام معروف: {Du musst nicht} یعنی «مجبور نیستی»، نه «نباید». برای «نباید» بگو {Du darfst nicht}.
+e Ich muss morgen arbeiten.|فردا باید کار کنم.
+e Hier darf man nicht rauchen.|اینجا نباید سیگار کشید.
+x gap|Ich ___ heute lange schlafen, es ist Sonntag.|kann|kannst,könnt,können|امروز می‌توانم زیاد بخوابم، یکشنبه است.|توانایی یا امکان: ich kann
+x gap|Hier ___ man nicht parken.|darf|muss,will,dürfen|اینجا نباید پارک کرد.|ممنوعیت: darf nicht
+x gap|Du ___ früh aufstehen, der Zug kommt um sechs.|musst|muss,darfst,willst|باید زود بیدار شوی، قطار ساعت شش می‌آید.|اجبار: du musst
+x gap|Lena ___ Schauspielerin werden.|will|wollt,willst,wollen|لنا می‌خواهد بازیگر شود.|سوم شخص مفرد بدون پسوند: will
+x type|Ich ___ einen Kaffee, bitte. (möchten)|möchte|یک قهوه می‌خواستم لطفاً.|ich möchte، مؤدبانه‌تر از ich will
+x pick|Du musst nicht kommen یعنی چه؟|مجبور نیستی بیایی|نباید بیایی;نمی‌توانی بیایی|برای «نباید» از nicht dürfen استفاده می‌شود.
+@g Satzklammer|فعل اصلی می‌رود ته جمله
+p وقتی فعل مودال داریم، مودال در **جایگاه دوم** می‌نشیند و فعل اصلی به شکل مصدر به **آخر جمله** می‌رود. جمله مثل یک پرانتز بین این دو قرار می‌گیرد؛ آلمانی‌ها به آن {Satzklammer} می‌گویند.
+t 1|2|...|آخر
+r Ich|muss|heute im Büro|arbeiten.
+r Morgen|will|Jan ins Kino|gehen.
+r |Kannst|du mir|helfen?
+n {denn} (چون) هم مثل {und} و {aber} جایگاه صفر دارد: {Ich komme nicht, denn ich muss arbeiten.}
+e Kann ich hier mit Karte zahlen?|می‌توانم اینجا با کارت حساب کنم؟
+x order|Ich muss heute lange arbeiten.|امروز باید تا دیروقت کار کنم.
+x order|Kannst du mir bitte helfen?|می‌توانی لطفاً کمکم کنی؟
+x order|Am Samstag wollen wir wandern.|شنبه می‌خواهیم برویم پیاده‌روی.
+x order|Er kommt nicht, denn er ist krank.|نمی‌آید، چون مریض است.
+x pick|کدام جمله درست است؟|Wir müssen morgen früh aufstehen.|Wir müssen aufstehen morgen früh.;Wir morgen früh müssen aufstehen.|مصدر باید آخرین کلمه باشد.
+@g am, im, um + Datum|تاریخ و زمان: am، im، um
+p برای روز و تاریخ {am}، برای ماه و فصل {im} و برای ساعت {um} می‌آید. در تاریخ از عدد ترتیبی استفاده می‌شود: تا ۱۹ پسوند {-te} و از ۲۰ به بعد {-ste}. بعد از {am} یک {-n} هم اضافه می‌شود.
+t عدد|der ...|am ...
+r 1.|der erste|am ersten
+r 3.|der dritte|am dritten
+r 7.|der siebte|am siebten
+r 15.|der fünfzehnte|am fünfzehnten
+r 21.|der einundzwanzigste|am einundzwanzigsten
+n در تاریخ نوشتاری بعد از عدد نقطه می‌گذارند: {am 3. Mai} و می‌خوانند {am dritten Mai}.
+e Ich habe am fünften Juni Geburtstag.|تولد من پنجم ژوئن است.
+x gap|___ Sommer ist es warm.|Im|Am,Um,In|در تابستان هوا گرم است.|فصل: im
+x gap|Die Premiere ist ___ 12. Mai.|am|im,um,in|شب افتتاحیه دوازدهم مه است.|تاریخ: am
+x gap|Das Meeting beginnt ___ neun Uhr.|um|am,im,an|جلسه ساعت نه شروع می‌شود.|ساعت: um
+x gap|Heute ist der ___ Oktober. (3.)|dritte|dreite,dritten,drei|امروز سوم اکتبر است.|عدد سه بی‌قاعده است: der dritte
+x type|Wir treffen uns am ___ März. (1.)|ersten|اول مارس همدیگر را می‌بینیم.|بعد از am پسوند -n می‌آید: am ersten
+@d قرار کاری|خانم برگر و آقای شولتس دنبال یک وقت مشترک برای جلسه می‌گردند.
+f Frau Berger|Herr Schulz, wir müssen über das Projekt sprechen. Können Sie am Dienstag?|آقای شولتس، باید درباره‌ی پروژه حرف بزنیم. سه‌شنبه می‌تونید؟
+m Herr Schulz|Am Dienstag kann ich leider nicht. Da bin ich in der Filiale in Ulm.|سه‌شنبه متأسفانه نمی‌تونم. اون روز شعبه‌ی اولم هستم.
+f Frau Berger|Und am Donnerstag? Vielleicht um zehn Uhr?|پنجشنبه چی؟ مثلاً ساعت ده؟
+m Herr Schulz|Vormittags habe ich eine Besprechung. Geht es auch am Nachmittag?|پیش از ظهر جلسه دارم. بعدازظهر هم می‌شه؟
+f Frau Berger|Ja, um halb drei passt es gut.|بله، ساعت دو و نیم خوبه.
+m Herr Schulz|Prima. Dann bis Donnerstag um halb drei in meinem Büro!|عالیه. پس تا پنجشنبه دو و نیم، دفتر من!
+q|آقای شولتس سه‌شنبه کجاست؟|in Ulm|im Büro;im Theater
+q|جلسه بالاخره کِی است؟|پنجشنبه ساعت ۲:۳۰|پنجشنبه ساعت ۱۰;پنجشنبه ساعت ۳:۳۰
+q|جلسه کجا برگزار می‌شود؟|im Büro von Herrn Schulz|in der Filiale;im Café
+@a
+Passt!|اوکیه! خوبه!|کوتاه‌ترین راه برای موافقت با یک قرار یا پیشنهاد.
+Da kann ich leider nicht.|اون موقع متأسفانه نمی‌تونم.|برای رد کردن یک زمان. در محیط کاری کاملاً مؤدبانه است.
+Feierabend!|تعطیل! کار تموم شد!|لحظه‌ی تمام شدن کار روزانه. همکارها موقع رفتن می‌گویند Schönen Feierabend!
+Mahlzeit!|سلامِ وقت ناهار|حدود ظهر در اداره به جای سلام می‌گویند. جواب هم همان Mahlzeit است.
+Ich drücke dir die Daumen!|برات آرزوی موفقیت می‌کنم!|به جای انگشت‌های ضربدری، آلمانی‌ها شست را در مشت فشار می‌دهند.
+Fünf Minuten vor der Zeit ist des Deutschen Pünktlichkeit.|پنج دقیقه زودتر، یعنی سر وقت|ضرب‌المثل شوخی‌آمیز. برای قرار کاری همیشه چند دقیقه زودتر برس.
+@s r am Wortende und Zungen-r|حرف r در شروع هجا از ته گلو و شبیه «غ» ملایم گفته می‌شود [ʁ]. در پایان هجا و در er- تقریباً به «آ»ی کوتاه تبدیل می‌شود [ɐ]: Lehrer را «لِـرَ» بخوان، نه «لِـرِر».
+der Beruf|bəˈʁuːf|شغل
+reparieren|ʁepaˈʁiːʁən|تعمیر کردن
+der Winter|ˈvɪntɐ|زمستان
+der Koch|kɔx|آشپز
+dürfen|ˈdʏʁfn̩|اجازه داشتن
+die Uhr|uːɐ̯|ساعت

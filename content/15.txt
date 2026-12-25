@@ -1,0 +1,112 @@
+@lesson 15|A2|Eine Reise nach Wien|سفر به وین|سفر برنامه‌ریزی کن، بلیت بخر و مؤدبانه سؤال بپرس|Wien
+@w سفر و جاده
+die Reise|die Reisen|سفر|Die Reise dauert fünf Stunden.|سفر پنج ساعت طول می‌کشد.
+die Fahrt|die Fahrten|مسیر، سفر با وسیله|Gute Fahrt!|سفر بی‌خطر!
+die Abfahrt|die Abfahrten|حرکت، عزیمت|Die Abfahrt ist um 8.15 Uhr.|حرکت ساعت ۸:۱۵ است.
+der Fahrplan|die Fahrpläne|برنامه حرکت|Der Fahrplan hängt am Gleis.|برنامه‌ی حرکت کنار سکو نصب است.
+die Autobahn|die Autobahnen|بزرگراه|Auf der Autobahn ist Stau.|در اتوبان ترافیک است.
+die Grenze|die Grenzen|مرز|An der Grenze gab es eine Kontrolle.|در مرز بازرسی بود.
+das Fahrzeug|die Fahrzeuge|وسیله نقلیه|Bitte parken Sie Ihr Fahrzeug hier.|لطفاً خودرویتان را اینجا پارک کنید.
+das Parkhaus|die Parkhäuser|پارکینگ طبقاتی|Das Parkhaus ist voll.|پارکینگ پر است.
+die Tankstelle|die Tankstellen|پمپ بنزین|Wo ist die nächste Tankstelle?|نزدیک‌ترین پمپ بنزین کجاست؟
+parken|er parkt, hat geparkt|پارک کردن|Darf man hier parken?|اینجا می‌شود پارک کرد؟
+unterwegs||در راه|Wir sind schon unterwegs.|دیگر در راهیم.
+die Jugendherberge|die Jugendherbergen|مسافرخانه جوانان|Wir schlafen in der Jugendherberge.|در مسافرخانه‌ی جوانان می‌خوابیم.
+der Campingplatz|die Campingplätze|محل کمپ|Der Campingplatz liegt am See.|محل کمپ کنار دریاچه است.
+@w بلیت و مسیر
+das Ticket|die Tickets|بلیت|Die Tickets sind ausverkauft.|بلیت‌ها تمام شده.
+der Fahrschein|die Fahrscheine|بلیت (حمل‌ونقل)|Die Fahrscheine, bitte!|بلیت‌ها لطفاً!
+gültig||معتبر|Das Ticket ist zwei Tage gültig.|بلیت دو روز اعتبار دارد.
+gelten|es gilt, hat gegolten|اعتبار داشتن|Das Ticket gilt nur heute.|بلیت فقط امروز معتبر است.
+umsonst||مجانی، بیهوده|Kinder fahren umsonst.|بچه‌ها رایگان سوار می‌شوند.
+die Richtung|die Richtungen|جهت|Ist das die richtige Richtung?|این جهت درست است؟
+vorbeigehen|er geht vorbei, ist vorbeigegangen|از کنار جایی رد شدن|Gehen Sie am Dom vorbei.|از کنار کلیسای جامع رد شوید.
+überqueren|er überquert, hat überquert|عبور کردن از|Überqueren Sie die Straße.|از خیابان عبور کنید.
+folgen|er folgt, ist gefolgt|دنبال کردن|Folgen Sie den Schildern.|تابلوها را دنبال کنید.
+gegenüber||روبه‌رو|Das Hotel ist gegenüber vom Bahnhof.|هتل روبه‌روی ایستگاه است.
+entlang||در امتداد|Gehen Sie die Straße entlang.|در امتداد خیابان بروید.
+sich auskennen|er kennt sich aus, hat sich ausgekannt|جایی را بلد بودن|Kennen Sie sich hier aus?|اینجا را بلدید؟
+@w گردش در شهر
+der Stadtrundgang|die Stadtrundgänge|گردش پیاده در شهر|Der Stadtrundgang beginnt um elf.|گردش شهری ساعت یازده شروع می‌شود.
+der Spaziergang|die Spaziergänge|پیاده‌روی|Wir machen einen Spaziergang.|می‌رویم قدم بزنیم.
+der Dom|die Dome|کلیسای جامع|Der Dom ist das Wahrzeichen der Stadt.|کلیسای جامع نماد شهر است.
+das Wahrzeichen|die Wahrzeichen|نماد شهر|Das Riesenrad ist ein Wahrzeichen Wiens.|چرخ‌وفلک یکی از نمادهای وین است.
+der Flohmarkt|die Flohmärkte|بازار دست‌دوم|Samstags ist Flohmarkt.|شنبه‌ها بازار دست‌دوم است.
+die Vorstellung|die Vorstellungen|نمایش، تصور|Die Vorstellung ist ausverkauft.|بلیت نمایش تمام شده.
+die Oper|die Opern|اپرا|Wir haben Karten für die Oper.|بلیت اپرا داریم.
+das Jahrhundert|die Jahrhunderte|قرن|Das Haus ist aus dem 18. Jahrhundert.|خانه مال قرن هجدهم است.
+fotografieren|er fotografiert, hat fotografiert|عکس گرفتن|Fotografieren ist hier verboten.|عکاسی اینجا ممنوع است.
+öffentlich||عمومی|Wir nutzen öffentliche Verkehrsmittel.|از وسایل نقلیه‌ی عمومی استفاده می‌کنیم.
+weltberühmt||معروف جهانی|Das Café ist weltberühmt.|این کافه شهرت جهانی دارد.
+das Zentrum|die Zentren|مرکز شهر|Das Hotel liegt im Zentrum.|هتل در مرکز شهر است.
+@w برنامه و نظر
+beschließen|er beschließt, hat beschlossen|تصمیم گرفتن|Wir haben beschlossen, länger zu bleiben.|تصمیم گرفتیم بیشتر بمانیم.
+nachdenken|er denkt nach, hat nachgedacht|فکر کردن (عمیق)|Ich muss darüber nachdenken.|باید درباره‌اش فکر کنم.
+sich melden|er meldet sich, hat sich gemeldet|خبر دادن، تماس گرفتن|Melde dich, wenn du da bist!|رسیدی خبر بده!
+die Idee|die Ideen|ایده|Das ist eine super Idee.|ایده‌ی عالی‌ای است.
+die Gelegenheit|die Gelegenheiten|فرصت|Das ist eine gute Gelegenheit.|فرصت خوبی است.
+der Hinweis|die Hinweise|راهنمایی، تذکر|Danke für den Hinweis!|ممنون از یادآوری!
+angenehm||خوشایند|Die Fahrt war sehr angenehm.|سفر خیلی دلپذیر بود.
+aufregend||هیجان‌انگیز|Wien ist aufregend.|وین هیجان‌انگیز است.
+kompliziert||پیچیده|Der Weg ist kompliziert.|مسیر پیچیده است.
+faul||تنبل|Heute bin ich faul.|امروز تنبل شده‌ام.
+bisher||تا حالا|Bisher war alles perfekt.|تا حالا همه‌چیز عالی بوده.
+übrigens||راستی|Übrigens, ich komme später.|راستی، من دیرتر می‌آیم.
+@g Indirekte Fragen|سؤال غیرمستقیم: مؤدبانه بپرس
+p وقتی سؤال را داخل جمله‌ی دیگری می‌گذاری، مؤدبانه‌تر می‌شود. فعل به **آخر** می‌رود. سؤال بله/خیر با {ob} (آیا) وصل می‌شود و بقیه با همان کلمه‌ی پرسشی.
+t مستقیم|غیرمستقیم
+r Wo ist der Bahnhof?|Wissen Sie, wo der Bahnhof ist?
+r Fährt der Bus zum Dom?|Können Sie mir sagen, ob der Bus zum Dom fährt?
+r Wann kommt der Zug?|Ich weiß nicht, wann der Zug kommt.
+e Weißt du, wann der Film anfängt?|می‌دانی فیلم کی شروع می‌شود؟
+x order|Wissen Sie, wo der Bahnhof ist?|می‌دانید ایستگاه کجاست؟
+x order|Ich weiß nicht, wann er kommt.|نمی‌دانم کی می‌آید.
+x order|Können Sie mir sagen, ob das Museum offen ist?|می‌توانید بگویید موزه باز است یا نه؟
+x gap|Ich möchte wissen, ___ der Zug pünktlich ist.|ob|wenn,dass,wann|می‌خواهم بدانم قطار سر وقت است یا نه.|سؤال بله/خیر: ob
+x gap|Weißt du, ___ das Ticket kostet?|was|dass,ob,wenn|می‌دانی بلیت چند است؟|پرسش با کلمه‌ی سؤال: was
+@g Zeit vor Ort|زمان قبل از مکان
+p در جمله‌ی آلمانی معمولاً اول می‌گویی {Wann?}، بعد {Warum/Wie?} و آخر {Wo/Wohin?}. به این ترتیب {TeKaMoLo} می‌گویند: Temporal, Kausal, Modal, Lokal.
+t 1|2|Wann|Wie|Wohin
+r Wir|fahren|morgen|mit dem Zug|nach Wien.
+r Ich|gehe|heute Abend|allein|ins Kino.
+x order|Wir fahren morgen mit dem Zug nach Wien.|فردا با قطار به وین می‌رویم.
+x order|Ich gehe heute Abend ins Kino.|امشب به سینما می‌روم.
+x pick|کدام ترتیب طبیعی‌تر است؟|Er fliegt im Mai nach Wien.|Er fliegt nach Wien im Mai.;Er im Mai fliegt nach Wien.|زمان قبل از مکان می‌آید.
+@g Ortsangaben: entlang, gegenüber, vorbei|آدرس دقیق دادن
+p بعضی حرف اضافه‌ها جای خاصی دارند: {entlang} **بعد** از اسم با آکوزاتیو، {an ... vorbei} با داتیو و {gegenüber von} با داتیو. {bis zu} یعنی «تا».
+t عبارت|مثال
+r entlang + Akk|die Donau entlang
+r an + Dat vorbei|am Museum vorbei
+r gegenüber von + Dat|gegenüber vom Dom
+r bis zu + Dat|bis zur Kreuzung
+n {rein / raus / rüber} شکل خودمانی {hinein / hinaus / hinüber} است: {Komm rein!} یعنی بیا تو!
+x gap|Gehen Sie den Fluss ___.|entlang|gegenüber,vorbei,bis|در امتداد رودخانه بروید.|بعد از اسم با آکوزاتیو: entlang
+x gap|Gehen Sie ___ Museum vorbei.|am|ans,das,zum|از کنار موزه رد شوید.|an + داتیو + vorbei: am
+x gap|Das Café ist gegenüber ___ Bahnhof.|vom|zum,am,beim|کافه روبه‌روی ایستگاه است.|gegenüber von + dem = vom
+x gap|Gehen Sie bis ___ Ampel.|zur|zum,zu,an|تا چراغ راهنما بروید.|die Ampel: zu der = zur
+@d از مونیخ به وین|سوزان و رضا برای آخر هفته برنامه می‌ریزند.
+f Susanne|Weißt du schon, wie wir nach Wien fahren?|می‌دونی چطور می‌ریم وین؟
+m Reza|Ich habe nachgeschaut. Der Zug braucht vier Stunden und kostet ab 30 Euro.|نگاه کردم. قطار چهار ساعته و از ۳۰ یورو شروع می‌شه.
+f Susanne|Super. Und hast du gefragt, ob wir bei Fabian übernachten können?|عالیه. پرسیدی می‌تونیم پیش فابیان بمونیم یا نه؟
+m Reza|Ja, er hat zwei Gästebetten. Er wohnt gegenüber vom Naschmarkt.|آره، دو تا تخت مهمان داره. روبه‌روی ناش‌مارکت می‌شینه.
+f Susanne|Perfekt! Dann können wir am Samstag auf den Flohmarkt gehen.|عالی! پس شنبه می‌تونیم بریم بازار دست‌دوم.
+m Reza|Und am Abend in die Oper! Stehplätze sind ganz billig.|شب هم اپرا! جای ایستاده خیلی ارزونه.
+f Susanne|Vier Stunden stehen? Ich weiß nicht, ob ich das schaffe.|چهار ساعت سرپا؟ نمی‌دونم از پسش برمیام یا نه.
+m Reza|Dann gehen wir lieber ins Kaffeehaus und essen Sachertorte.|پس ترجیحاً می‌ریم کافه و زاخرتورته می‌خوریم.
+q|آن‌ها چطور به وین می‌روند؟|mit dem Zug|mit dem Auto;mit dem Bus
+q|شب کجا می‌مانند؟|bei Fabian|im Hotel;in der Jugendherberge
+q|سوزان درباره‌ی اپرا چه نگرانی‌ای دارد؟|زیاد ایستادن|قیمت بلیت;ساعت شروع
+@a
+Küss die Hand!|دست‌بوسم!|سلام خیلی قدیمی وینی. امروز بیشتر شوخی است، ولی در کافه‌ها هنوز می‌شنوی.
+Ein Melange, bitte.|یه ملانژ لطفاً.|قهوه‌ی وینی با شیر. در وین فقط «Kaffee» سفارش نده، ده‌ها نوع دارند!
+Komm gut an!|به سلامت برسی!|به مسافر می‌گویند. جواب: Danke, ich melde mich!
+Ich steh im Stau.|تو ترافیک گیر کردم.|با stehen می‌آید، نه sein. برای قطار: Der Zug hat Verspätung.
+Bin gleich wieder da!|الان برمی‌گردم!|حذف ich در آغاز جمله در حرف زدن و پیامک خیلی رایج است.
+Der Weg ist das Ziel.|خود مسیر، مقصد است.|جمله‌ی محبوب مسافرها وقتی چیزی طبق برنامه پیش نمی‌رود.
+@s Vokal am Wortanfang|آلمانی‌ها قبل از مصوتِ اول کلمه یک توقف کوچک می‌کنند [ʔ]، مثل همزه‌ی فارسی. کلمه‌ها را به هم نچسبان: am Abend را «am، Abend» بگو، نه «amabend».
+die Oper|ˈoːpɐ|اپرا
+unterwegs|ʊntɐˈveːks|در راه
+überqueren|yːbɐˈkveːʁən|عبور کردن
+die Autobahn|ˈaʊ̯toˌbaːn|بزرگراه
+angenehm|ˈanɡəˌneːm|خوشایند
+die Idee|iˈdeː|ایده

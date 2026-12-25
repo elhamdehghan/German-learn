@@ -1,0 +1,135 @@
+@lesson 8|A1|Grüezi in der Schweiz|سلام از سوئیس|مسیر بپرس، سوار ترام شو و توی مهمونی تشکر و عذرخواهی کن|Bern
+@w رفت‌وآمد
+der Bahnhof|die Bahnhöfe|ایستگاه قطار|Wie komme ich zum Bahnhof?|چطور به ایستگاه بروم؟
+die Straßenbahn|die Straßenbahnen|ترام|Die Straßenbahn kommt alle zehn Minuten.|ترام هر ده دقیقه می‌آید.
+der Bus|die Busse|اتوبوس|Der Bus hält hier nicht.|اتوبوس اینجا نمی‌ایستد.
+der Zug|die Züge|قطار|Der Zug hat Verspätung.|قطار تأخیر دارد.
+das Fahrrad|die Fahrräder|دوچرخه|Ich fahre mit dem Fahrrad zur Arbeit.|با دوچرخه سر کار می‌روم.
+die Fahrkarte|die Fahrkarten|بلیت|Eine Fahrkarte nach Bern, bitte.|یک بلیت به برن لطفاً.
+der Automat|die Automaten|دستگاه خودکار|Der Automat nimmt keine Karten.|دستگاه کارت قبول نمی‌کند.
+die Haltestelle|die Haltestellen|ایستگاه اتوبوس یا ترام|Die Haltestelle ist gleich um die Ecke.|ایستگاه همین سر نبش است.
+einsteigen|er steigt ein, ist eingestiegen|سوار شدن|Bitte einsteigen!|لطفاً سوار شوید!
+aussteigen|er steigt aus, ist ausgestiegen|پیاده شدن|Wo müssen wir aussteigen?|کجا باید پیاده شویم؟
+umsteigen|er steigt um, ist umgestiegen|عوض کردن خط|Sie müssen in Olten umsteigen.|باید در اولتن خط عوض کنید.
+zu Fuß gehen|er geht zu Fuß, ist zu Fuß gegangen|پیاده رفتن|Wir gehen zu Fuß.|پیاده می‌رویم.
+@w مسیر
+rechts||راست|Gehen Sie hier rechts.|اینجا به راست بروید.
+links||چپ|Das Museum ist links.|موزه سمت چپ است.
+geradeaus||مستقیم|Gehen Sie immer geradeaus.|همین‌طور مستقیم بروید.
+die Kreuzung|die Kreuzungen|چهارراه|An der Kreuzung links, bitte.|سر چهارراه به چپ لطفاً.
+die Ecke|die Ecken|نبش، گوشه|Das Café ist an der Ecke.|کافه سر نبش است.
+der Platz|die Plätze|میدان، جا|Der Platz ist im Sommer voll.|میدان تابستان‌ها شلوغ است.
+der Weg|die Wege|راه، مسیر|Ist das der Weg zum See?|این راه به دریاچه می‌رود؟
+abbiegen|er biegt ab, ist abgebogen|پیچیدن|Biegen Sie nach der Brücke ab.|بعد از پل بپیچید.
+die Brücke|die Brücken|پل|Wir gehen über die Brücke.|از روی پل رد می‌شویم.
+der Eingang|die Eingänge|ورودی|Wo ist der Eingang?|ورودی کجاست؟
+weit||دور|Ist es weit von hier?|از اینجا دور است؟
+dort||آنجا|Dort ist die Haltestelle.|ایستگاه آنجاست.
+der Stadtplan|die Stadtpläne|نقشه‌ی شهر|Haben Sie einen Stadtplan?|نقشه‌ی شهر دارید؟
+@w دیدنی‌ها و هنر
+die Sehenswürdigkeit|die Sehenswürdigkeiten|جای دیدنی|Bern hat viele Sehenswürdigkeiten.|برن دیدنی‌های زیادی دارد.
+die Führung|die Führungen|تور راهنما|Die Führung ist kostenlos.|تور راهنما رایگان است.
+das Gebäude|die Gebäude|ساختمان|Das Gebäude ist 500 Jahre alt.|این ساختمان ۵۰۰ سال قدمت دارد.
+der Turm|die Türme|برج|Vom Turm sieht man die Alpen.|از بالای برج آلپ دیده می‌شود.
+die Kirche|die Kirchen|کلیسا|Die Kirche ist heute offen.|کلیسا امروز باز است.
+das Museum|die Museen|موزه|Das Museum hat montags zu.|موزه دوشنبه‌ها بسته است.
+das Bild|die Bilder|تصویر، تابلو|Das Bild gefällt mir.|از این تابلو خوشم می‌آید.
+die Malerei|(nur Singular)|نقاشی (هنر)|Sie interessiert sich für Malerei.|او به نقاشی علاقه دارد.
+besichtigen|er besichtigt, hat besichtigt|بازدید کردن|Morgen besichtigen wir das Schloss.|فردا از قصر بازدید می‌کنیم.
+berühmt||مشهور|Paul Klee war ein berühmter Maler.|پل کله نقاش مشهوری بود.
+gefallen|es gefällt mir, hat gefallen|مورد پسند بودن|Wie gefällt dir die Stadt?|از شهر خوشت می‌آید؟
+langweilig||حوصله‌سربر|Das war gar nicht langweilig.|اصلاً حوصله‌سربر نبود.
+@w مهمانی
+die Einladung|die Einladungen|دعوت|Danke für die Einladung!|ممنون از دعوتت!
+das Geschenk|die Geschenke|هدیه|Ich habe ein Geschenk für dich.|برایت هدیه دارم.
+die Blume|die Blumen|گل|Die Blumen sind für Sie.|گل‌ها برای شماست.
+grillen|er grillt, hat gegrillt|کباب کردن|Am Samstag grillen wir.|شنبه کباب داریم.
+schmecken|es schmeckt, hat geschmeckt|مزه دادن|Schmeckt es dir?|خوشمزه است؟
+heiraten|er heiratet, hat geheiratet|ازدواج کردن|Sie heiraten im Juni.|آن‌ها در ژوئن ازدواج می‌کنند.
+der Fehler|die Fehler|اشتباه|Das war mein Fehler.|اشتباه از من بود.
+die Stimmung|die Stimmungen|حال‌وهوا، جو|Die Stimmung war super.|جو عالی بود.
+lustig||بامزه|Der Film ist sehr lustig.|فیلم خیلی بامزه است.
+traurig||غمگین|Warum bist du traurig?|چرا ناراحتی؟
+peinlich||خجالت‌آور|Oh, das ist mir peinlich!|وای، خجالت کشیدم!
+etwas||چیزی، کمی|Möchtest du etwas trinken?|چیزی می‌نوشی؟
+nichts||هیچ‌چیز|Ich habe nichts verstanden.|هیچی نفهمیدم.
+alle||همه|Alle sind schon da.|همه رسیده‌اند.
+@g durch, für, um + Akkusativ|حرف اضافه‌های همیشه آکوزاتیو
+p بعد از {durch} (از میانِ)، {für} (برای)، {um} (دورِ)، {gegen} (مقابلِ) و {ohne} (بدونِ) همیشه **آکوزاتیو** می‌آید. پس فقط مذکر عوض می‌شود: {den / einen}.
+t حرف اضافه|مثال|معنی
+r durch|durch den Park|از میان پارک
+r für|für den Gast|برای مهمان
+r um ... herum|um das Haus herum|دور خانه
+r ohne|ohne meinen Bruder|بدون برادرم
+n ترفند حفظ کردن: {FUDGO}: für, um, durch, gegen, ohne.
+e Wir gehen durch die Altstadt.|از میان بافت قدیم رد می‌شویم.
+x gap|Das Geschenk ist für ___ Chef.|den|der,dem,die|هدیه برای رئیس است.|für + آکوزاتیو: den
+x gap|Gehen Sie durch ___ Park.|den|dem,der,das|از وسط پارک بروید.|durch + آکوزاتیو: den
+x gap|Ich fahre nie ohne ___ Helm.|meinen|meinem,mein,meine|هیچ‌وقت بدون کلاه ایمنی نمی‌رانم.|ohne + آکوزاتیو مذکر: meinen
+x type|Die Blumen sind für ___ Mutter. (die)|die|گل‌ها برای مادر است.|مؤنث در آکوزاتیو تغییر نمی‌کند.
+@g mit, zu, von, bei + Dativ|حرف اضافه‌های همیشه داتیو
+p بعد از {mit}، {zu}، {von}، {bei}، {aus}، {nach} و {seit} همیشه **داتیو** می‌آید: {dem} برای مذکر و خنثی، {der} برای مؤنث و {den} برای جمع.
+t حرف اضافه|مثال|معنی
+r mit|mit dem Bus|با اتوبوس
+r zu|zum Bahnhof / zur Post|به ایستگاه / به پست
+r von|vom Turm|از برج
+r bei|bei der Ärztin|پیش دکتر
+n کوتاه‌شده‌ها: {zu dem = zum}، {zu der = zur}، {von dem = vom}، {bei dem = beim}.
+e Ich fahre mit der Straßenbahn.|با ترام می‌روم.
+x gap|Wir fahren mit ___ Zug.|dem|den,der,das|با قطار می‌رویم.|mit + داتیو: dem
+x gap|Wie komme ich ___ Post?|zur|zum,zu,nach|چطور به اداره‌ی پست بروم؟|Post مؤنث: zu der = zur
+x gap|Ich war gestern ___ Arzt.|beim|bei,zum,vom|دیروز دکتر بودم.|bei dem = beim
+x type|Wie komme ich ___ Bahnhof? (zu + dem)|zum|چطور به ایستگاه بروم؟|zu dem = zum
+x order|Fahren Sie mit dem Bus zum Bahnhof.|با اتوبوس به ایستگاه بروید.
+@g in + Akkusativ oder Dativ|به کجا یا کجا؟ دو حالت in
+p حرف {in} دو حالت دارد. اگر حرکت به سمت مقصد باشد ({Wohin?}) **آکوزاتیو** و اگر مکان ثابت باشد ({Wo?}) **داتیو** می‌آید.
+t جنس|Wohin? + Akk|Wo? + Dat
+r der Park|in den Park|im Park
+r das Kino|ins Kino|im Kino
+r die Stadt|in die Stadt|in der Stadt
+n برای شهرها و کشورهای بدون آرتیکل {nach} می‌آید: {nach Bern}. ولی کشورهای با آرتیکل با {in}: {in die Schweiz}.
+e Ich gehe ins Museum.|به موزه می‌روم.
+e Ich bin im Museum.|در موزه هستم.
+x gap|Heute Abend gehen wir ___ Kino.|ins|im,in,zum|امشب می‌رویم سینما.|Wohin? آکوزاتیو: ins
+x gap|Die Kinder spielen ___ Park.|im|in den,ins,in|بچه‌ها در پارک بازی می‌کنند.|Wo? داتیو: im
+x gap|Im Sommer fahren wir ___ Schweiz.|in die|nach,in der,im|تابستان به سوئیس می‌رویم.|کشور با آرتیکل: in die Schweiz
+x type|Er fährt morgen ___ Zürich. (به شهر)|nach|فردا به زوریخ می‌رود.|شهر بدون آرتیکل: nach
+@g man, etwas, nichts, alle|ضمیرهای نامشخص
+p {man} یعنی «آدم، مردم» و همیشه سوم شخص مفرد است. {etwas} یعنی چیزی، {nichts} هیچ‌چیز، {alles} همه‌چیز و {alle} همه (آدم‌ها، با فعل جمع).
+t ضمیر|مثال|معنی
+r man|Hier spricht man Deutsch.|اینجا آلمانی حرف می‌زنند.
+r etwas|Ich sehe etwas.|چیزی می‌بینم.
+r nichts|Ich sehe nichts.|چیزی نمی‌بینم.
+r alle|Alle tanzen.|همه می‌رقصند.
+n برای آینده لازم نیست فعل خاصی بیاوری: {Morgen fahre ich nach Bern.} زمان حال + قید زمان کافی است.
+e In Bern sagt man „Merci“.|در برن می‌گویند «مِغسی».
+x gap|In der Schweiz ___ man „Grüezi“.|sagt|sagen,sage,sagst|در سوئیس می‌گویند «گروتسی».|man مثل er صرف می‌شود.
+x gap|Ich habe Hunger, aber im Kühlschrank ist ___.|nichts|etwas,alle,alles|گرسنه‌ام ولی در یخچال هیچی نیست.|هیچ‌چیز: nichts
+x gap|___ sind pünktlich gekommen.|Alle|Alles,Man,Etwas|همه سر وقت آمدند.|آدم‌ها با فعل جمع: alle
+x order|Was kann man hier machen?|اینجا چه کار می‌شود کرد؟
+@d راه موزه|یک گردشگر در برن مسیر می‌پرسد.
+m Tourist|Entschuldigung, wie komme ich zum Zentrum Paul Klee?|ببخشید، چطور به مرکز پل کله برم؟
+f Frau|Grüezi! Zu Fuß ist es weit. Nehmen Sie am besten den Bus Nummer 12.|گروتسی! پیاده دوره. بهتره اتوبوس شماره ۱۲ رو سوار بشید.
+m Tourist|Und wo ist die Haltestelle?|ایستگاهش کجاست؟
+f Frau|Gehen Sie hier geradeaus bis zur Kreuzung, dann links. Dort ist sie.|همین‌جا مستقیم برید تا چهارراه، بعد چپ. همون‌جاست.
+m Tourist|Muss ich umsteigen?|باید خط عوض کنم؟
+f Frau|Nein, fahren Sie bis zur Endstation. Das Museum ist gleich gegenüber.|نه، تا ایستگاه آخر برید. موزه درست روبه‌روشه.
+m Tourist|Vielen Dank für Ihre Hilfe!|خیلی ممنون از کمکتون!
+f Frau|Gern geschehen. Viel Spaß im Museum!|خواهش می‌کنم. توی موزه خوش بگذره!
+q|گردشگر با چه وسیله‌ای باید برود؟|Bus|Tram;Taxi
+q|ایستگاه اتوبوس کجاست؟|بعد از چهارراه، سمت چپ|بعد از چهارراه، سمت راست;روبه‌روی موزه
+q|باید خط عوض کند؟|نه|بله، یک بار;بله، دو بار
+@a
+Grüezi!|سلام!|سلام رسمی در سوئیس آلمانی‌زبان. خداحافظی هم Uf Wiederluege یا Ade است.
+Merci vielmal!|خیلی ممنون!|سوئیسی‌ها فرانسوی و آلمانی را قاطی می‌کنند. در آلمان بگو Vielen Dank.
+Das Velo|دوچرخه|کلمه‌ی سوئیسی برای Fahrrad. ترام هم در سوئیس خنثی است: das Tram.
+Kein Problem!|مشکلی نیست!|جواب رایج به عذرخواهی. شبیهش: Macht nichts! یا Schon gut!
+Ich bin schwarzgefahren.|بدون بلیت سوار شدم.|جریمه‌اش حدود ۶۰ یوروست. بلیت را قبل از سوار شدن فعال کن!
+Tut mir echt leid!|واقعاً شرمنده!|echt خودمانی‌تر از wirklich است و تأکید می‌سازد.
+@s ng und eu/äu|ng یک صدای تودماغی است و g آن شنیده نمی‌شود [ŋ]: singen. eu و äu هر دو «اوی» خوانده می‌شوند [ɔʏ̯]. پایان ig- مثل ich- نرم خوانده می‌شود [ɪç].
+die Führung|ˈfyːʁʊŋ|تور راهنما
+das Gebäude|ɡəˈbɔʏ̯də|ساختمان
+die Kreuzung|ˈkʁɔʏ̯tsʊŋ|چهارراه
+lustig|ˈlʊstɪç|بامزه
+der Eingang|ˈaɪ̯nˌɡaŋ|ورودی
+heute|ˈhɔʏ̯tə|امروز

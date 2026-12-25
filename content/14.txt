@@ -1,0 +1,118 @@
+@lesson 14|A2|Herbst in München|پاییز مونیخ|از هوا حرف بزن، لباس بخر و توی اکتبرفست گم نشو|München
+@w هوا
+das Wetter|(nur Singular)|هوا، آب‌وهوا|Wie wird das Wetter morgen?|فردا هوا چطور می‌شود؟
+der Wetterbericht|die Wetterberichte|گزارش هواشناسی|Laut Wetterbericht regnet es.|طبق هواشناسی باران می‌آید.
+das Gewitter|die Gewitter|رعدوبرق، توفان تندری|Heute Abend gibt es ein Gewitter.|امشب رعدوبرق داریم.
+der Nebel|die Nebel|مه|Im November ist oft Nebel.|نوامبر اغلب مه است.
+der Schnee|(nur Singular)|برف|Der Schnee liegt einen Meter hoch.|یک متر برف نشسته است.
+der Wind|die Winde|باد|Der Wind ist eiskalt.|باد خیلی سرد است.
+der Regen|(nur Singular)|باران|Bei Regen bleiben wir drinnen.|اگر باران باشد، داخل می‌مانیم.
+scheinen|sie scheint, hat geschienen|تابیدن|Endlich scheint die Sonne!|بالاخره آفتاب شد!
+sonnig||آفتابی|Morgen wird es sonnig.|فردا آفتابی می‌شود.
+bewölkt||ابری|Der Himmel ist bewölkt.|آسمان ابری است.
+windig||بادی|An der Küste ist es windig.|در ساحل هوا بادی است.
+kühl||خنک|Abends wird es kühl.|عصرها خنک می‌شود.
+heiß||داغ، خیلی گرم|Gestern war es richtig heiß.|دیروز واقعاً داغ بود.
+mild||ملایم|Der Winter war sehr mild.|زمستان خیلی ملایم بود.
+@w خرید لباس
+die Abteilung|die Abteilungen|بخش|Wo ist die Herrenabteilung?|بخش مردانه کجاست؟
+die Größe|die Größen|سایز، اندازه|Welche Größe haben Sie?|سایزتان چند است؟
+die Umkleidekabine|die Umkleidekabinen|اتاق پرو|Die Umkleidekabine ist frei.|اتاق پرو خالی است.
+der Kassenbon|die Kassenbons|رسید خرید|Haben Sie den Kassenbon noch?|رسید را هنوز دارید؟
+umtauschen|er tauscht um, hat umgetauscht|تعویض کردن|Kann ich die Hose umtauschen?|می‌توانم شلوار را عوض کنم؟
+aussuchen|er sucht aus, hat ausgesucht|انتخاب کردن|Such dir etwas aus!|یکی را برای خودت انتخاب کن!
+passen|es passt, hat gepasst|اندازه بودن، جور بودن|Der Mantel passt mir perfekt.|پالتو کاملاً اندازه‌ام است.
+das Sonderangebot|die Sonderangebote|تخفیف ویژه|Das ist ein Sonderangebot.|این پیشنهاد ویژه است.
+das Schnäppchen|die Schnäppchen|خرید ارزان و خوب|Das war ein echtes Schnäppchen!|واقعاً مفت خریدم!
+der Reißverschluss|die Reißverschlüsse|زیپ|Der Reißverschluss klemmt.|زیپ گیر کرده.
+der Knopf|die Knöpfe|دکمه|Am Hemd fehlt ein Knopf.|یک دکمه‌ی پیراهن افتاده.
+der Ärmel|die Ärmel|آستین|Die Ärmel sind zu kurz.|آستین‌ها کوتاه است.
+@w توصیف لباس
+bequem||راحت|Die Schuhe sind sehr bequem.|کفش‌ها خیلی راحت‌اند.
+hübsch||قشنگ|Das ist ein hübsches Kleid.|پیراهن قشنگی است.
+hässlich||زشت|Die Tapete ist hässlich.|کاغذدیواری زشت است.
+schick||شیک|Du siehst schick aus!|شیک شده‌ای!
+sportlich||اسپرت، ورزشی|Er trägt gern sportliche Sachen.|لباس اسپرت دوست دارد.
+gestreift||راه‌راه|Das T-Shirt ist gestreift.|تی‌شرت راه‌راه است.
+einfarbig||یک‌رنگ، ساده|Ich suche eine einfarbige Bluse.|دنبال بلوز ساده می‌گردم.
+wasserfest||ضدآب|Die Jacke ist wasserfest.|کاپشن ضدآب است.
+kaputt||خراب|Der Schirm ist kaputt.|چتر خراب است.
+der Geschmack|die Geschmäcker|سلیقه، مزه|Du hast einen guten Geschmack.|خوش‌سلیقه‌ای.
+reduziert||با تخفیف|Alle Mäntel sind reduziert.|همه‌ی پالتوها تخفیف خورده.
+aussehen|er sieht aus, hat ausgesehen|به نظر رسیدن|Du siehst müde aus.|خسته به نظر می‌آیی.
+@w اکتبرفست
+das Volksfest|die Volksfeste|جشن مردمی|Das Oktoberfest ist das größte Volksfest.|اکتبرفست بزرگ‌ترین جشن مردمی است.
+das Zelt|die Zelte|چادر|Im Zelt ist es laut.|داخل چادر پرسروصداست.
+die Wiese|die Wiesen|چمنزار|Die Kühe stehen auf der Wiese.|گاوها در چمنزارند.
+das Riesenrad|die Riesenräder|چرخ‌وفلک|Wir fahren mit dem Riesenrad.|سوار چرخ‌وفلک می‌شویم.
+das Pferd|die Pferde|اسب|Die Pferde ziehen den Wagen.|اسب‌ها گاری را می‌کشند.
+die Hochzeit|die Hochzeiten|عروسی|Die Hochzeit ist im Schloss.|عروسی در قصر است.
+der Prinz|die Prinzen|شاهزاده|Der Prinz heiratete 1810.|شاهزاده سال ۱۸۱۰ ازدواج کرد.
+die Erinnerung|die Erinnerungen|خاطره، یادآوری|Das ist eine schöne Erinnerung.|خاطره‌ی قشنگی است.
+übersetzen|er übersetzt, hat übersetzt|ترجمه کردن|Kannst du das übersetzen?|می‌توانی این را ترجمه کنی؟
+riesig||عظیم، خیلی بزرگ|Das Zelt ist riesig.|چادر عظیم است.
+froh||خوشحال|Ich bin froh, dass du da bist.|خوشحالم که اینجایی.
+verschieden||مختلف|Es gibt verschiedene Größen.|سایزهای مختلف هست.
+schließlich||بالاخره، در نهایت|Schließlich haben wir einen Platz gefunden.|بالاخره جا پیدا کردیم.
+@g welch-, dies-, der|کدام؟ این!
+p {welcher/welches/welche} برای پرسیدن «کدام» و {dieser/dieses/diese} برای «این» است. پسوندهایشان دقیقاً مثل آرتیکل معین است. در حرف زدن خود {der/die/das} با تکیه هم یعنی «این، آن».
+t |M|N|F|Plural
+r Nominativ|welcher / dieser|welches / dieses|welche / diese|welche / diese
+r Akkusativ|welchen / diesen|welches / dieses|welche / diese|welche / diese
+r Dativ|welchem / diesem|welchem / diesem|welcher / dieser|welchen / diesen
+e Welcher Mantel gefällt dir? Dieser hier!|از کدام پالتو خوشت می‌آید؟ این یکی!
+x gap|___ Hose nehmen Sie?|Welche|Welcher,Welches,Welchen|کدام شلوار را برمی‌دارید؟|die Hose: welche
+x gap|Ich nehme ___ Mantel hier.|diesen|dieser,dieses,diesem|این پالتو را برمی‌دارم.|مذکر آکوزاتیو: diesen
+x gap|Mit ___ Bus fahren wir?|welchem|welchen,welcher,welches|با کدام اتوبوس می‌رویم؟|mit + داتیو: welchem
+x type|___ Kleid ist sehr schick! (dies-)|Dieses|این پیراهن خیلی شیک است!|das Kleid: dieses
+x order|Welche Größe haben Sie?|سایزتان چند است؟
+@g jed-, all-, viel-, wenig-, kein-|هر، همه، خیلی، کم، هیچ
+p {jeder} (هر) فقط مفرد است و جمع آن {alle} (همه). {viele} و {wenige} با اسم جمع می‌آیند، ولی با اسم غیرقابل شمارش بدون پسوند: {viel Zeit, wenig Geld}.
+t کلمه|مثال
+r jed-|Jeder Gast bekommt ein Herz.
+r all-|Alle Gäste tanzen.
+r viel / viele|viel Regen / viele Leute
+r wenig / wenige|wenig Platz / wenige Plätze
+r kein-|Keiner weiß es.
+x gap|___ Tag trinke ich Tee.|Jeden|Jeder,Alle,Jedes|هر روز چای می‌خورم.|زمان در آکوزاتیو: jeden Tag
+x gap|Es gibt hier ___ Touristen.|viele|viel,jeder,vieles|اینجا گردشگرهای زیادی هست.|جمع: viele
+x gap|Ich habe leider ___ Zeit.|wenig|wenige,weniger,alle|متأسفانه وقت کمی دارم.|غیرقابل شمارش: wenig
+x gap|___ Kinder bekommen ein Eis.|Alle|Jede,Jedes,Viel|همه‌ی بچه‌ها بستنی می‌گیرند.|جمع: alle
+@g Diminutiv: -chen und -lein|کوچولوها: -chen و -lein
+p با {-chen} یا {-lein} هر چیزی کوچک و بامزه می‌شود. نتیجه همیشه **خنثی** ({das}) است و مصوت معمولاً اوملاوت می‌گیرد. شکل جمع تغییر نمی‌کند.
+t کلمه|کوچک‌شده
+r der Tisch|das Tischchen
+r die Katze|das Kätzchen
+r das Brot|das Brötchen
+r das Buch|das Büchlein
+n به همین خاطر است که {das Mädchen} (دختر) خنثی است! در بایرن به جایش {-erl} می‌گویند: {ein bisserl}.
+x gap|Das ist aber ein süßes ___!|Kätzchen|Katzchen,Kätzche,Katzelein|چه بچه‌گربه‌ی نازی!|Katze + chen با اوملاوت
+x pick|آرتیکل همه‌ی کلمه‌های با -chen چیست؟|das|die;der|کوچک‌شده‌ها همیشه خنثی‌اند.
+x gap|___ Mädchen heißt Mia.|Das|Die,Der,Den|اسم این دختر میاست.|-chen همیشه das
+@d خرید پالتو|آرش در مونیخ دنبال لباس گرم است.
+f Verkäuferin|Grüß Gott! Kann ich Ihnen helfen?|سلام! می‌تونم کمکتون کنم؟
+m Arash|Ja, ich suche eine warme Jacke. Sie soll wasserfest sein.|بله، دنبال یه کاپشن گرمم. باید ضدآب باشه.
+f Verkäuferin|Welche Größe haben Sie?|سایزتون چنده؟
+m Arash|Ich glaube, M. Welche Jacke können Sie mir empfehlen?|فکر کنم M. کدوم کاپشن رو پیشنهاد می‌دید؟
+f Verkäuferin|Diese hier in Dunkelblau. Sie ist heute reduziert.|این یکی سرمه‌ای. امروز تخفیف داره.
+m Arash|Schick! Wo kann ich sie anprobieren?|شیکه! کجا می‌تونم پروش کنم؟
+f Verkäuferin|Die Kabinen sind dort hinten. Und? Passt sie?|اتاق‌های پرو اون پشته. خب؟ اندازه‌ست؟
+m Arash|Die Ärmel sind ein bisschen zu lang. Haben Sie die auch in S?|آستین‌هاش یه کم بلنده. سایز S هم دارید؟
+f Verkäuferin|Einen Moment, ich schaue nach. Ja, hier bitte!|یه لحظه، نگاه می‌کنم. بله، بفرمایید!
+q|آرش دنبال چه چیزی است؟|eine Jacke|einen Mantel;ein Hemd
+q|مشکل کاپشن اول چیست؟|آستین‌ها بلند است|گران است;ضدآب نیست
+q|آرش در آخر چه سایزی می‌خواهد؟|S|M;L
+@a
+O’zapft is!|بشکه باز شد!|جمله‌ی آغاز اکتبرفست که شهردار می‌گوید. گویش بایرنی برای Es ist angezapft.
+Servus!|سلام! خداحافظ!|در بایرن و اتریش هم برای سلام و هم خداحافظی دوستانه.
+Ich schaue nur.|فقط نگاه می‌کنم.|وقتی فروشنده می‌پرسد Kann ich Ihnen helfen و کمک نمی‌خواهی.
+Das ist ein Schnäppchen!|مفته!|آلمانی‌ها عاشق خرید ارزان‌اند و با افتخار هم تعریفش می‌کنند.
+So ein Sauwetter!|چه هوای گندی!|Sau- پیشوند تأکید خودمانی است: saukalt یعنی خیلی سرد.
+Bei dem Wetter jagt man keinen Hund vor die Tür.|توی این هوا سگ رو هم بیرون نمی‌کنن.|شوخی رایج وقتی هوا خیلی بد است.
+@s ü, ö und ä im Kontrast|تفاوت u/ü، o/ö و a/ä را تمرین کن: schon (دیگر) و schön (زیبا) دو کلمه‌ی کاملاً متفاوت‌اند! زبان جلو، لب‌ها گرد.
+schon|ʃoːn|دیگر، تا حالا
+schön|ʃøːn|زیبا
+kühl|kyːl|خنک
+die Größe|ˈɡʁøːsə|سایز
+hässlich|ˈhɛslɪç|زشت
+das Kätzchen|ˈkɛtsçən|بچه‌گربه

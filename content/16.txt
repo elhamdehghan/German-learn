@@ -1,0 +1,120 @@
+@lesson 16|A2|Berufe! Aber welcher?|این همه شغل! ولی کدوم؟|از تحصیل و شغل آینده بگو، توصیه بده و مؤدبانه درخواست کن|Stuttgart
+@w مدرسه و آموزش
+die Ausbildung|die Ausbildungen|آموزش حرفه‌ای|Er macht eine Ausbildung als Koch.|او دوره‌ی آموزش آشپزی می‌گذراند.
+der Azubi|die Azubis|کارآموز رسمی|Der Azubi arbeitet drei Tage pro Woche.|کارآموز سه روز در هفته کار می‌کند.
+das Gymnasium|die Gymnasien|دبیرستان نظری|Sie geht aufs Gymnasium.|او به دبیرستان گیمنازیوم می‌رود.
+das Abitur|die Abiture|دیپلم (ورود به دانشگاه)|Nach dem Abitur will er reisen.|بعد از دیپلم می‌خواهد سفر کند.
+die Klasse|die Klassen|کلاس|Sie ist in der zehnten Klasse.|او کلاس دهم است.
+das Zeugnis|die Zeugnisse|کارنامه|Das Zeugnis war sehr gut.|کارنامه خیلی خوب بود.
+der Unterricht|(nur Singular)|تدریس، کلاس|Der Unterricht beginnt um acht.|کلاس ساعت هشت شروع می‌شود.
+die Prüfung|die Prüfungen|امتحان|Ich habe die Prüfung bestanden!|در امتحان قبول شدم!
+der Abschluss|die Abschlüsse|مدرک پایان تحصیل|Welchen Abschluss haben Sie?|چه مدرکی دارید؟
+das Ergebnis|die Ergebnisse|نتیجه|Das Ergebnis kommt morgen.|نتیجه فردا می‌آید.
+der Studienplatz|die Studienplätze|ظرفیت پذیرش دانشگاه|Sie hat einen Studienplatz bekommen.|او پذیرش دانشگاه گرفت.
+zuhören|er hört zu, hat zugehört|گوش دادن|Bitte hören Sie gut zu.|لطفاً خوب گوش کنید.
+@w شغل و آینده
+das Praktikum|die Praktika|کارآموزی|Ich mache ein Praktikum bei einer Bank.|در یک بانک کارآموزی می‌کنم.
+die Karriere|die Karrieren|پیشرفت شغلی|Karriere ist ihr wichtig.|پیشرفت شغلی برایش مهم است.
+der Traumberuf|die Traumberufe|شغل رویایی|Pilot war mein Traumberuf.|خلبانی شغل رویایی‌ام بود.
+arbeitslos||بیکار|Er ist seit März arbeitslos.|از مارس بیکار است.
+das Einkommen|die Einkommen|درآمد|Das Einkommen ist sicher.|درآمد مطمئن است.
+der Handwerker|die Handwerker|صنعتگر، استادکار|Der Handwerker kommt um neun.|استادکار ساعت نه می‌آید.
+der Krankenpfleger|die Krankenpfleger|پرستار مرد|Der Krankenpfleger ist sehr geduldig.|پرستار خیلی صبور است.
+das Krankenhaus|die Krankenhäuser|بیمارستان|Sie arbeitet im Krankenhaus.|او در بیمارستان کار می‌کند.
+die Beratung|die Beratungen|مشاوره|Die Beratung ist kostenlos.|مشاوره رایگان است.
+die Chance|die Chancen|شانس، فرصت|Das ist deine Chance!|این فرصت توست!
+die Zukunft|(nur Singular)|آینده|Was sind deine Pläne für die Zukunft?|برنامه‌هایت برای آینده چیست؟
+jobben|er jobbt, hat gejobbt|کار دانشجویی کردن|Im Sommer jobbe ich im Café.|تابستان در کافه کار می‌کنم.
+@w فعل‌های مهم
+sich entscheiden|er entscheidet sich, hat sich entschieden|تصمیم گرفتن|Ich kann mich nicht entscheiden.|نمی‌توانم تصمیم بگیرم.
+empfehlen|er empfiehlt, hat empfohlen|توصیه کردن|Was empfehlen Sie mir?|چه پیشنهادی برایم دارید؟
+planen|er plant, hat geplant|برنامه‌ریزی کردن|Wir planen eine Reise.|داریم سفری را برنامه‌ریزی می‌کنیم.
+prüfen|er prüft, hat geprüft|بررسی کردن|Ich prüfe das sofort.|فوراً بررسی‌اش می‌کنم.
+erwarten|er erwartet, hat erwartet|انتظار داشتن|Was erwartest du von mir?|از من چه انتظاری داری؟
+beachten|er beachtet, hat beachtet|توجه کردن، رعایت کردن|Bitte beachten Sie die Regeln.|لطفاً قوانین را رعایت کنید.
+bearbeiten|er bearbeitet, hat bearbeitet|رسیدگی کردن، ویرایش کردن|Wir bearbeiten Ihren Antrag.|به درخواستتان رسیدگی می‌کنیم.
+enttäuschen|er enttäuscht, hat enttäuscht|ناامید کردن|Ich will dich nicht enttäuschen.|نمی‌خواهم ناامیدت کنم.
+vorbeikommen|er kommt vorbei, ist vorbeigekommen|سر زدن|Komm doch mal vorbei!|یک سر بیا!
+sich bewegen|er bewegt sich, hat sich bewegt|حرکت کردن، تحرک داشتن|Du musst dich mehr bewegen.|باید بیشتر تحرک داشته باشی.
+erstellen|er erstellt, hat erstellt|تهیه کردن، ساختن|Ich erstelle einen Plan.|یک برنامه تهیه می‌کنم.
+führen|er führt, hat geführt|هدایت کردن، اداره کردن|Sie führt ein kleines Hotel.|او هتل کوچکی را اداره می‌کند.
+@w صفت‌ها و کلمه‌های دیگر
+geduldig||صبور|Ein Lehrer muss geduldig sein.|معلم باید صبور باشد.
+gestresst||پراسترس|Vor Prüfungen bin ich gestresst.|قبل از امتحان استرس دارم.
+zuständig||مسئول|Wer ist dafür zuständig?|مسئول این کار کیست؟
+abhängig||وابسته|Das ist vom Wetter abhängig.|بستگی به هوا دارد.
+eigen||شخصی، خود|Sie hat ein eigenes Zimmer.|او اتاق خودش را دارد.
+schwer||سخت، سنگین|Die Prüfung war schwer.|امتحان سخت بود.
+leicht||آسان، سبک|Deutsch ist nicht leicht, aber schön.|آلمانی آسان نیست، ولی قشنگ است.
+sinnvoll||معقول، مفید|Das ist ein sinnvoller Vorschlag.|پیشنهاد معقولی است.
+dankbar||سپاسگزار|Ich bin dir sehr dankbar.|خیلی ازت ممنونم.
+neulich||چند وقت پیش|Neulich habe ich Tim getroffen.|چند وقت پیش تیم را دیدم.
+eigentlich||در واقع|Eigentlich wollte ich Arzt werden.|راستش می‌خواستم دکتر شوم.
+die Gesellschaft|die Gesellschaften|جامعه|Bildung ist wichtig für die Gesellschaft.|آموزش برای جامعه مهم است.
+@g Konjunktiv II|کنیونکتیو دو: مؤدب، آرزو، توصیه
+p با {Konjunktiv II} مؤدب‌تر می‌شوی و از آرزوهایت می‌گویی: {ich hätte} (می‌داشتم)، {ich wäre} (می‌بودم)، {ich könnte} (می‌توانستم) و برای بقیه‌ی فعل‌ها {würde + مصدر}.
+t |haben|sein|können|werden
+r ich|hätte|wäre|könnte|würde
+r du|hättest|wärst|könntest|würdest
+r er/sie/es|hätte|wäre|könnte|würde
+r wir|hätten|wären|könnten|würden
+r ihr|hättet|wärt|könntet|würdet
+r sie/Sie|hätten|wären|könnten|würden
+n توصیه: {Du solltest ...} یا {An deiner Stelle würde ich ...} یعنی «اگر جای تو بودم...».
+e Könnten Sie mir bitte helfen?|می‌شود لطفاً کمکم کنید؟
+e Ich würde gern in Berlin wohnen.|دلم می‌خواهد در برلین زندگی کنم.
+x gap|___ Sie mir bitte helfen?|Könnten|Kannst,Konnten,Könntet|می‌شود لطفاً کمکم کنید؟|درخواست مؤدبانه: Könnten Sie
+x gap|Ich ___ gern eine Tasse Kaffee.|hätte|hatte,würde,wäre|یک فنجان قهوه می‌خواستم.|سفارش مؤدبانه: ich hätte gern
+x gap|Ich ___ gern Medizin studieren.|würde|wurde,hätte,wäre|دلم می‌خواهد پزشکی بخوانم.|würde + مصدر
+x type|Du ___ mehr schlafen. (sollen, توصیه)|solltest|بهتر است بیشتر بخوابی.|توصیه: solltest
+x order|An deiner Stelle würde ich fragen.|اگر جای تو بودم می‌پرسیدم.
+x order|Könnten Sie das bitte wiederholen?|می‌شود لطفاً تکرارش کنید؟
+@g Relativsätze|جمله‌ی موصولی: کسی که ...
+p برای توضیح یک اسم، جمله‌ی موصولی می‌آید. ضمیر موصولی جنسش را از **اسم قبلی** و حالتش را از **نقشش در جمله‌ی خودش** می‌گیرد. فعل آخر می‌آید.
+t |M|N|F|Plural
+r Nominativ|der|das|die|die
+r Akkusativ|den|das|die|die
+r Dativ|dem|dem|der|denen
+e Das ist der Mann, der mir geholfen hat.|این همان مردی است که کمکم کرد.
+e Der Job, den ich möchte, ist in Ulm.|کاری که می‌خواهم در اولم است.
+x gap|Das ist die Frau, ___ hier arbeitet.|die|der,den,das|این خانمی است که اینجا کار می‌کند.|مؤنث و فاعل: die
+x gap|Der Film, ___ wir gesehen haben, war toll.|den|der,dem,das|فیلمی که دیدیم عالی بود.|مذکر و مفعول: den
+x gap|Der Kollege, ___ ich helfe, ist neu.|dem|den,der,denen|همکاری که کمکش می‌کنم تازه‌وارد است.|helfen + داتیو: dem
+x gap|Die Leute, mit ___ ich arbeite, sind nett.|denen|die,den,der|آدم‌هایی که باهاشان کار می‌کنم مهربان‌اند.|جمع داتیو: denen
+x order|Ich suche einen Job, der Spaß macht.|دنبال کاری می‌گردم که لذت‌بخش باشد.
+@g Genitiv|گنیتیو: مالِ ...
+p گنیتیو مالکیت را نشان می‌دهد: «دفترِ رئیس». مذکر و خنثی {des} و پسوند {-(e)s} روی اسم، مؤنث و جمع {der}. در حرف زدن خیلی وقت‌ها {von + Dativ} جایش را می‌گیرد.
+t |M|N|F|Plural
+r bestimmt|des Vaters|des Kindes|der Mutter|der Kinder
+r unbestimmt|eines Vaters|eines Kindes|einer Mutter|meiner Kinder
+n برای اسم آدم‌ها فقط {-s} بدون آپاستروف: {Annas Auto}، نه Anna’s.
+x gap|Das ist das Büro ___ Chefs.|des|der,dem,den|این دفتر رئیس است.|مذکر گنیتیو: des
+x gap|Die Farbe ___ Tasche ist schön.|der|des,die,dem|رنگ کیف قشنگ است.|مؤنث گنیتیو: der
+x pick|«ماشین آنا» کدام است؟|Annas Auto|Anna’s Auto;Auto Anna|بدون آپاستروف: Annas
+x type|Das Ende ___ Films war traurig. (der Film)|des|پایان فیلم غم‌انگیز بود.|مذکر: des Films
+@d مشاوره شغلی|سینا با مشاور شغلی حرف می‌زند.
+f Beraterin|Was macht Ihnen denn Spaß, Sina?|سینا، از چه کاری لذت می‌برید؟
+m Sina|Ich arbeite gern mit Menschen. Aber ich würde auch gern etwas mit den Händen machen.|کار با آدم‌ها رو دوست دارم. ولی دلم می‌خواد کار دستی هم بکنم.
+f Beraterin|Haben Sie schon einmal an Physiotherapie gedacht?|تا حالا به فیزیوتراپی فکر کردید؟
+m Sina|Ist das ein Beruf, den man an der Uni lernt?|شغلیه که توی دانشگاه یاد می‌گیرن؟
+f Beraterin|Nein, das ist meistens eine Ausbildung. Sie dauert drei Jahre.|نه، بیشتر یه دوره‌ی آموزش حرفه‌ایه. سه سال طول می‌کشه.
+m Sina|Das klingt interessant. Was würden Sie mir empfehlen?|جالب به نظر میاد. شما چی توصیه می‌کنید؟
+f Beraterin|An Ihrer Stelle würde ich zuerst ein Praktikum machen.|اگه جای شما بودم، اول یه کارآموزی می‌رفتم.
+m Sina|Gute Idee! Könnten Sie mir ein paar Adressen geben?|فکر خوبیه! می‌شه چند تا آدرس بهم بدید؟
+q|سینا چه چیزی را دوست دارد؟|کار با آدم‌ها|کار با کامپیوتر;کار با حیوانات
+q|دوره‌ی فیزیوتراپی چند سال است؟|drei Jahre|zwei Jahre;ein Jahr
+q|مشاور اول چه پیشنهادی می‌دهد؟|ein Praktikum|ein Studium;eine Prüfung
+@a
+Sehr geehrte Damen und Herren,|با سلام و احترام،|شروع ایمیل رسمی وقتی اسم گیرنده را نمی‌دانی. پایان: Mit freundlichen Grüßen.
+Ich hab die Prüfung verhauen.|امتحانو خراب کردم.|خودمانی. رسمی: Ich habe die Prüfung nicht bestanden.
+Toi, toi, toi!|موفق باشی! بزن به تخته!|قبل از امتحان یا اجرا می‌گویند و سه بار روی چوب می‌زنند.
+Übung macht den Meister.|کار نیکو کردن از پر کردن است.|دلداری همیشگی معلم‌ها، و کاملاً هم درست است!
+Das kommt drauf an.|بستگی داره.|محبوب‌ترین جواب آلمانی‌ها به هر سؤالی.
+Lust auf Kaffee?|پایه‌ی قهوه هستی؟|کوتاه‌شده‌ی Hast du Lust auf einen Kaffee?
+@s Fremdwörter|کلمه‌های خارجی تلفظ خودشان را دارند: Chance مثل فرانسوی، با صدای تودماغی [ˈʃɑ̃ːsə]، Job مثل انگلیسی [dʒɔp]. پسوند -tion را «تسیون» بخوان [tsi̯oːn].
+die Chance|ˈʃɑ̃ːsə|شانس
+das Praktikum|ˈpʁaktikʊm|کارآموزی
+der Job|dʒɔp|کار
+das Zeugnis|ˈtsɔʏ̯knɪs|کارنامه
+der Beruf|bəˈʁuːf|شغل
+die Präsentation|pʁɛzɛntaˈtsi̯oːn|ارائه
