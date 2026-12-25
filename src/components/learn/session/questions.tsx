@@ -21,15 +21,15 @@ export type Reply = { ok: boolean | null; note?: string }
 type Of<T extends Exercise["t"]> = Extract<Exercise, { t: T }>
 type Props<T extends Exercise["t"]> = { item: Of<T>; reply: Reply | null; onReply: (reply: Reply) => void }
 
-type Mark = "right" | "wrong" | "chosen" | undefined
+type Mark = "correct" | "wrong" | "chosen" | undefined
 
 const markClass: Record<NonNullable<Mark>, string> = {
-  right: "border-success bg-success-subtle text-success-subtle-foreground hover:bg-success-subtle dark:border-success dark:bg-success-subtle",
+  correct: "border-success bg-success-subtle text-success-subtle-foreground hover:bg-success-subtle dark:border-success dark:bg-success-subtle",
   wrong: "animate-shake border-destructive bg-destructive-subtle text-destructive-subtle-foreground hover:bg-destructive-subtle dark:border-destructive dark:bg-destructive-subtle",
   chosen: "border-primary bg-primary-subtle text-primary-subtle-foreground hover:bg-primary-subtle dark:border-primary dark:bg-primary-subtle",
 }
 
-/** Answer tile. Colour always comes with an icon, so right and wrong don't rely on it alone. */
+/** Answer tile. Colour always comes with an icon, so correct and wrong don't rely on it alone. */
 function Tile({ mark, className, children, ...props }: { mark?: Mark } & React.ComponentProps<typeof Button>) {
   return (
     <Button
@@ -39,7 +39,7 @@ function Tile({ mark, className, children, ...props }: { mark?: Mark } & React.C
       {...props}
     >
       {children}
-      {mark === "right" && <CheckIcon className="size-5" aria-label="درست" />}
+      {mark === "correct" && <CheckIcon className="size-5" aria-label="درست" />}
       {mark === "wrong" && <XIcon className="size-5" aria-label="غلط" />}
     </Button>
   )
@@ -76,7 +76,7 @@ export function ChoiceQuestion({ item, reply, onReply }: Props<"choice">) {
   useDigits(item.options.length, !reply, (i) => answer(item.options[i].text))
   const gap = item.prompt?.includes("___")
   const mark = (text: string): Mark =>
-    picked === null ? undefined : text === item.answer ? "right" : text === picked ? "wrong" : undefined
+    picked === null ? undefined : text === item.answer ? "correct" : text === picked ? "wrong" : undefined
   return (
     <Screen>
       <Ask><Rich>{item.ask}</Rich></Ask>
@@ -147,7 +147,7 @@ export function ArticleQuestion({ item, reply, onReply }: Props<"article">) {
         {ARTICLES.map(({ art, gender }) => (
           <Tile
             key={art}
-            mark={!picked ? undefined : art === item.answer ? "right" : art === picked ? "wrong" : undefined}
+            mark={!picked ? undefined : art === item.answer ? "correct" : art === picked ? "wrong" : undefined}
             className={cn("flex-col gap-1 border-transparent dark:border-transparent", !picked && articleTone[art])}
             onClick={() => answer(art)}
           >
@@ -216,7 +216,6 @@ export function TypeQuestion({ item, reply, onReply }: Props<"type">) {
             autoCorrect="off"
             spellCheck={false}
             enterKeyHint="done"
-            normalizeArabic={false}
             readOnly={Boolean(reply)}
             aria-invalid={reply?.ok === false || undefined}
             value={value}
@@ -328,7 +327,7 @@ export function MatchQuestion({ item, onReply }: Props<"match">) {
     }
   }
   const mark = (side: "de" | "fa", i: number): Mark =>
-    done.includes(i) ? "right" : miss?.[side] === i ? "wrong" : picked?.side === side && picked.i === i ? "chosen" : undefined
+    done.includes(i) ? "correct" : miss?.[side] === i ? "wrong" : picked?.side === side && picked.i === i ? "chosen" : undefined
 
   return (
     <Screen>

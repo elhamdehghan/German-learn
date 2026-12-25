@@ -20,7 +20,7 @@ export function useDictionary() {
   const [words, setWords] = useState<DictionaryWord[] | null>(null)
   useEffect(() => {
     let alive = true
-    void loadDictionary().then((list) => alive && setWords(list))
+    loadDictionary().then((list) => alive && setWords(list)).catch(() => {})
     return () => {
       alive = false
     }

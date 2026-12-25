@@ -3,7 +3,7 @@ import type { ReactNode } from "react"
 /** Three or four figures side by side; Dig's StatStrip stacks them on a phone, which is too tall here. */
 export function Stats({ items, label }: { items: { label: string; value: string; icon: ReactNode }[]; label: string }) {
   return (
-    <dl aria-label={label} className="grid auto-cols-fr grid-flow-col divide-x divide-border-subtle rounded-xl border border-border bg-card py-4 rtl:divide-x-reverse">
+    <dl aria-label={label} className="grid auto-cols-fr grid-flow-col divide-x divide-border-subtle rounded-xl border border-border bg-card py-4">
       {items.map((item) => (
         <div key={item.label} className="flex flex-col items-center gap-1 px-2 text-center">
           <dt className="order-2 text-xs text-muted-foreground">{item.label}</dt>

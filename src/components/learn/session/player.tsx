@@ -167,10 +167,10 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
             </AlertDialogHeader>
             <ControlSizeProvider size="xl" asChild>
               <AlertDialogFooter>
-              <AlertDialogCancel>ادامه می‌دم</AlertDialogCancel>
-              <AlertDialogAction onClick={onExit}>خروج از تمرین</AlertDialogAction>
-            </AlertDialogFooter>
-              </ControlSizeProvider>
+                <AlertDialogCancel>ادامه می‌دم</AlertDialogCancel>
+                <AlertDialogAction onClick={onExit}>خروج از تمرین</AlertDialogAction>
+              </AlertDialogFooter>
+            </ControlSizeProvider>
           </AlertDialogContent>
         </AlertDialog>
       </div>

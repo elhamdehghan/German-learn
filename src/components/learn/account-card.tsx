@@ -84,10 +84,10 @@ export function AccountCard() {
             </AlertDialogHeader>
             <ControlSizeProvider size="xl" asChild>
               <AlertDialogFooter>
-              <AlertDialogCancel>نگهش دار</AlertDialogCancel>
-              <AlertDialogAction onClick={() => void deleteAccount().then((ok) => setProblem(ok ? null : "network"))}>حذف حساب</AlertDialogAction>
-            </AlertDialogFooter>
-              </ControlSizeProvider>
+                <AlertDialogCancel>نگهش دار</AlertDialogCancel>
+                <AlertDialogAction onClick={() => void deleteAccount().then((ok) => setProblem(ok ? null : "network"))}>حذف حساب</AlertDialogAction>
+              </AlertDialogFooter>
+            </ControlSizeProvider>
           </AlertDialogContent>
         </AlertDialog>
       </section>
@@ -104,18 +104,20 @@ export function AccountCard() {
             : "پیشرفت این دستگاه با حسابت یکی می‌شود و چیزی از دست نمی‌رود."}
         </p>
       </div>
-      <form className="flex flex-col gap-4" onSubmit={(event) => void submit(event)}>
-        <TextField label="ایمیل" type="email" name="email" autoComplete="email" required value={email} onValueChange={setEmail} />
-        <PasswordField
-          label="رمز عبور"
-          name="password"
-          autoComplete={mode === "up" ? "new-password" : "current-password"}
-          required
-          description={mode === "up" ? "دست‌کم ۸ نویسه. جایی یادداشتش کن، چون فعلاً بازیابی رمز با ایمیل نداریم." : undefined}
-          value={password}
-          onValueChange={setPassword}
-        />
-        {problem && <Alert color="destructive"><AlertDescription>{PROBLEM[problem]}</AlertDescription></Alert>}
+      <form className="flex flex-col gap-8" onSubmit={(event) => void submit(event)}>
+        <div className="flex flex-col gap-4">
+          <TextField label="ایمیل" type="email" name="email" autoComplete="email" required value={email} onValueChange={setEmail} />
+          <PasswordField
+            label="رمز عبور"
+            name="password"
+            autoComplete={mode === "up" ? "new-password" : "current-password"}
+            required
+            description={mode === "up" ? "دست‌کم ۸ نویسه. جایی یادداشتش کن، چون فعلاً بازیابی رمز با ایمیل نداریم." : undefined}
+            value={password}
+            onValueChange={setPassword}
+          />
+          {problem && <Alert color="destructive"><AlertDescription>{PROBLEM[problem]}</AlertDescription></Alert>}
+        </div>
         <Button type="submit" color="primary" fullWidth loading={busy}>{mode === "up" ? "ساخت حساب" : "ورود"}</Button>
       </form>
       <Button
