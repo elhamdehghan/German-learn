@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 
-import { CheckCircleIcon, CircleXIcon, InfoIcon, XIcon } from "@/components/icons"
+import { CheckCircleIcon, ChevronStartIcon, CircleXIcon, InfoIcon, XIcon } from "@/components/icons"
 import { AudioButton } from "@/components/learn/audio-button"
 import { Auto, Rich } from "@/components/learn/text"
 import {
@@ -60,13 +60,17 @@ const PRAISE = ["آفرین!", "عالی بود!", "درسته!", "همینه!",
 
 export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
   const [queue, setQueue] = useState(() => items.map((_, i) => i))
+  // The screen on show, and the furthest one opened so far; "back" only moves the first.
   const [position, setPosition] = useState(0)
-  const [reply, setReply] = useState<Reply | null>(null)
+  const [reached, setReached] = useState(0)
+  // By position, so an answered question comes back with its answer and can't be answered again.
+  const [replies, setReplies] = useState<Record<number, Reply>>({})
   const [leaving, setLeaving] = useState(false)
   // First answer per question; repeats don't change the score.
   const first = useRef(new Map<number, boolean | null>())
   const index = queue[position]
   const item = items[index]
+  const reply = replies[position] ?? null
   const repeat = position >= items.length
 
   useEffect(() => {
@@ -99,7 +103,7 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
   function onReply(next: Reply) {
     if (reply) return
     if (!first.current.has(index)) first.current.set(index, next.ok)
-    setReply(next)
+    setReplies((all) => ({ ...all, [position]: next }))
     if (next.ok === false) {
       if (!test) setQueue((q) => (q.filter((i) => i === index).length > RETURNS ? q : [...q, index]))
       chime("bad")
@@ -113,11 +117,16 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
   function next() {
     stop()
     if (position + 1 < queue.length) {
-      setReply(null)
       setPosition(position + 1)
+      setReached(Math.max(reached, position + 1))
       return
     }
     onDone(score(items, first.current))
+  }
+
+  function back() {
+    stop()
+    setPosition(position - 1)
   }
 
   const shared = { reply, onReply }
@@ -128,9 +137,9 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
     <ControlSizeProvider size="xl" asChild>
       <div className="flex min-h-dvh flex-col bg-background">
         <header className="sticky top-0 z-10 bg-background pt-[env(safe-area-inset-top)]">
-          <div className="mx-auto flex h-14 w-full max-w-xl items-center gap-3 px-2 pe-4">
-            <Button size="icon-lg" variant="ghost" aria-label="بستن تمرین" onClick={() => (position > 0 ? setLeaving(true) : onExit())}>
-              <XIcon className="size-6" />
+          <div className="mx-auto flex h-14 w-full max-w-xl items-center gap-3 px-2">
+            <Button size="icon-lg" variant="ghost" aria-label="برگشت به صفحهٔ قبل" disabled={position === 0} onClick={back}>
+              <ChevronStartIcon className="size-6" />
             </Button>
             <Progress
               aria-label="پیشرفت تمرین"
@@ -140,6 +149,9 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
               value={position + (reply ? 1 : 0)}
               max={queue.length}
             />
+            <Button size="icon-lg" variant="ghost" aria-label="بستن تمرین" onClick={() => (reached > 0 ? setLeaving(true) : onExit())}>
+              <XIcon className="size-6" />
+            </Button>
           </div>
         </header>
         <div key={key} className="flex flex-1 animate-screen flex-col">
@@ -149,7 +161,7 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
           {item.t === "word" && <WordScreen word={item.word} onNext={next} />}
           {item.t === "phrase" && <PhraseScreen phrase={item.phrase} onNext={next} />}
           {item.t === "explain" && <ExplainScreen grammar={item.grammar} onNext={next} />}
-          {item.t === "dialog" && <DialogScreen dialog={item.dialog} onNext={next} />}
+          {item.t === "dialog" && <DialogScreen dialog={item.dialog} seen={position < reached} onNext={next} />}
           {item.t === "sound" && <SoundScreen sound={item.sound} onNext={next} />}
           {item.t === "choice" && <ChoiceQuestion item={item} {...shared} />}
           {item.t === "article" && <ArticleQuestion item={item} {...shared} />}

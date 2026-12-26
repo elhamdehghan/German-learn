@@ -152,9 +152,10 @@ export function SoundList({ sound }: { sound: Sound }) {
   )
 }
 
-export function DialogScreen({ dialog, onNext }: { dialog: Dialog; onNext: () => void }) {
+/** `seen`: opened again with "back", so the whole conversation is there at once. */
+export function DialogScreen({ dialog, seen, onNext }: { dialog: Dialog; seen: boolean; onNext: () => void }) {
   const { lines } = dialog
-  const [shown, setShown] = useState(0)
+  const [shown, setShown] = useState(seen ? lines.length : 0)
   const [speaking, setSpeaking] = useState<number | null>(null)
   const [translated, setTranslated] = useState(false)
   const run = useRef(0)

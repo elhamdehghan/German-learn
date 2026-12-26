@@ -16,8 +16,9 @@ import { cn } from "@/lib/utils"
 import { Ask, Footer, Screen } from "./frame"
 import { useAutoPlay } from "./teaching"
 
-/** `null` means it doesn't count: skipped speaking, or a match with slips. */
-export type Reply = { ok: boolean | null; note?: string }
+/** `null` means it doesn't count: skipped speaking, or a match with slips.
+ * `given` and `line` hold the answer itself, to show it again when the learner goes back. */
+export type Reply = { ok: boolean | null; note?: string; given?: string; line?: number[] }
 type Of<T extends Exercise["t"]> = Extract<Exercise, { t: T }>
 type Props<T extends Exercise["t"]> = { item: Of<T>; reply: Reply | null; onReply: (reply: Reply) => void }
 
@@ -66,12 +67,12 @@ function useDigits(count: number, enabled: boolean, pick: (index: number) => voi
 }
 
 export function ChoiceQuestion({ item, reply, onReply }: Props<"choice">) {
-  const [picked, setPicked] = useState<string | null>(null)
+  const [picked, setPicked] = useState<string | null>(reply?.given ?? null)
   useAutoPlay(item.audio)
   const answer = (text: string) => {
     if (picked !== null) return
     setPicked(text)
-    onReply({ ok: text === item.answer })
+    onReply({ ok: text === item.answer, given: text })
   }
   useDigits(item.options.length, !reply, (i) => answer(item.options[i].text))
   const gap = item.prompt?.includes("___")
@@ -124,11 +125,11 @@ const ARTICLES: { art: Article; gender: string }[] = [
 ]
 
 export function ArticleQuestion({ item, reply, onReply }: Props<"article">) {
-  const [picked, setPicked] = useState<Article | null>(null)
+  const [picked, setPicked] = useState<Article | null>((reply?.given as Article | undefined) ?? null)
   const answer = (art: Article) => {
     if (picked) return
     setPicked(art)
-    onReply({ ok: art === item.answer })
+    onReply({ ok: art === item.answer, given: art })
   }
   useDigits(3, !reply, (i) => answer(ARTICLES[i].art))
   return (
@@ -161,7 +162,7 @@ export function ArticleQuestion({ item, reply, onReply }: Props<"article">) {
 }
 
 export function TypeQuestion({ item, reply, onReply }: Props<"type">) {
-  const [value, setValue] = useState("")
+  const [value, setValue] = useState(reply?.given ?? "")
   const input = useRef<HTMLInputElement>(null)
   useAutoPlay(item.audio)
   const gap = item.prompt?.includes("___")
@@ -170,7 +171,7 @@ export function TypeQuestion({ item, reply, onReply }: Props<"type">) {
   const submit = () => {
     if (reply || !value.trim()) return
     input.current?.blur()
-    onReply(checkTyped(value, item.answer, lenient))
+    onReply({ ...checkTyped(value, item.answer, lenient), given: value })
   }
   const insert = (letter: string) => {
     const field = input.current
@@ -251,10 +252,10 @@ export function TypeQuestion({ item, reply, onReply }: Props<"type">) {
 }
 
 export function OrderQuestion({ item, reply, onReply }: Props<"order">) {
-  const [line, setLine] = useState<number[]>([])
+  const [line, setLine] = useState<number[]>(reply?.line ?? [])
   const submit = () => {
     if (reply || line.length === 0) return
-    onReply({ ok: line.map((i) => item.tokens[i]).join(" ") === item.answer })
+    onReply({ ok: line.map((i) => item.tokens[i]).join(" ") === item.answer, line })
   }
   const chip = "h-auto min-h-11 rounded-lg px-4 py-2 text-lg"
   return (
@@ -302,12 +303,12 @@ export function OrderQuestion({ item, reply, onReply }: Props<"order">) {
   )
 }
 
-export function MatchQuestion({ item, onReply }: Props<"match">) {
+export function MatchQuestion({ item, reply, onReply }: Props<"match">) {
   const { pairs } = item
   // A fixed, simple mix of the right-hand column that never lines up with the left one.
   const right = pairs.map((_, i) => (i * 2 + 1) % (pairs.length % 2 ? pairs.length : pairs.length + 1)).filter((i) => i < pairs.length)
   const [picked, setPicked] = useState<{ side: "de" | "fa"; i: number } | null>(null)
-  const [done, setDone] = useState<number[]>([])
+  const [done, setDone] = useState<number[]>(reply ? pairs.map((_, i) => i) : [])
   const [miss, setMiss] = useState<{ de: number; fa: number } | null>(null)
   const slips = useRef(0)
 
@@ -358,6 +359,14 @@ export function SpeakQuestion({ item, reply, onReply }: Props<"speak">) {
   const [recording, setRecording] = useState<string | null>(null)
   const tries = useRef(0)
   const stopper = useRef<(() => void) | null>(null)
+  // The microphone can still answer after the learner has left this screen.
+  const gone = useRef(false)
+  useEffect(() => {
+    gone.current = false
+    return () => {
+      gone.current = true
+    }
+  }, [])
   useAutoPlay(item.audio)
   useEffect(
     () => () => {
@@ -390,14 +399,18 @@ export function SpeakQuestion({ item, reply, onReply }: Props<"speak">) {
       stopper.current = end
       setPhase("listening")
       const heard = await result
+      if (gone.current) return
       setPhase("idle")
       return judge(heard)
     }
     const session = await record()
+    if (gone.current) return session?.stop()
     if (!session) return judge({ kind: "blocked" })
     stopper.current = session.stop
     setPhase("listening")
-    setRecording(await session.result)
+    const url = await session.result
+    if (gone.current) return URL.revokeObjectURL(url)
+    setRecording(url)
     setPhase("compare")
   }
 
