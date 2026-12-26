@@ -12,15 +12,18 @@ const problems = []
 const audio = new Map()
 const PERSIAN = /[\u0600-\u06FF]/
 
-function clip(text, voice = "m") {
+// One voice for the whole app. Change the name when the voice changes, so no cached clip survives.
+const VOICE = "de-male-2"
+
+function clip(text) {
   const say = text
     .replace(/\s*\([^)]*\)/g, "")
     .replace(/…|\.\.\./g, "")
     .replace(/\s+([.,!?])/g, "$1")
     .trim()
   if (PERSIAN.test(say)) return undefined
-  const id = createHash("sha1").update(`${voice}|${say}`).digest("hex").slice(0, 10)
-  audio.set(id, { id, voice, text: say })
+  const id = createHash("sha1").update(`${VOICE}|${say}`).digest("hex").slice(0, 10)
+  audio.set(id, { id, text: say })
   return id
 }
 
@@ -68,7 +71,6 @@ function parse(file) {
       const article = /^(der|die|das) (.+)$/.exec(de)
       if (!fa || !ex || !exFa) fail("empty field")
       if (PERSIAN.test(de) || PERSIAN.test(ex)) fail("Persian text in a German field")
-      const voice = group.items.length % 3 === 2 ? "f" : "m"
       const word = {
         id: `${lesson.n}.${de}`,
         de,
@@ -77,10 +79,10 @@ function parse(file) {
         fa,
         ex,
         exFa,
-        a: clip(de, voice),
-        ea: clip(ex, voice === "m" ? "f" : "m"),
+        a: clip(de),
+        ea: clip(ex),
       }
-      if (forms && !forms.startsWith("(")) word.fa2 = clip(forms, voice)
+      if (forms && !forms.startsWith("(")) word.fa2 = clip(forms)
       if (lesson.words.some((g) => g.items.some((w) => w.de === de))) fail("duplicate word")
       group.items.push(word)
     } else if (mode === "@g") {
@@ -97,23 +99,22 @@ function parse(file) {
         last.rows.push(cells)
       } else if (kind === "e") {
         const [de, fa] = need(rest.split("|"), 2)
-        grammar.blocks.push({ t: "e", de, fa, a: clip(de, grammar.blocks.length % 2 ? "f" : "m") })
+        grammar.blocks.push({ t: "e", de, fa, a: clip(de) })
       } else if (kind === "x") {
         const [type, ...f] = rest.split("|")
-        const voice = grammar.exercises.length % 2 ? "f" : "m"
         if (type === "gap") {
           const [q, answer, wrong, fa, why] = need(f, 5)
           const options = wrong.split(",").map((s) => s.trim())
           if (!q.includes("___")) fail("no gap")
           if (new Set([answer, ...options]).size !== 4) fail("needs 4 different options")
-          grammar.exercises.push({ t: "gap", q, answer, options, fa, why, a: clip(q.replace("___", answer), voice) })
+          grammar.exercises.push({ t: "gap", q, answer, options, fa, why, a: clip(q.replace("___", answer)) })
         } else if (type === "type") {
           const [q, answer, fa, why] = need(f, 4)
           if (!q.includes("___")) fail("no gap")
-          grammar.exercises.push({ t: "type", q, answer, fa, why, a: clip(q.replace("___", answer), voice) })
+          grammar.exercises.push({ t: "type", q, answer, fa, why, a: clip(q.replace("___", answer)) })
         } else if (type === "order") {
           const [de, fa] = need(f, 2)
-          grammar.exercises.push({ t: "order", de, fa, a: clip(de, voice) })
+          grammar.exercises.push({ t: "order", de, fa, a: clip(de) })
         } else if (type === "pick") {
           const [q, answer, wrong, why] = need(f, 4)
           const options = wrong.split(";").map((s) => s.trim())
@@ -131,14 +132,14 @@ function parse(file) {
         const match = /^([fm]) (.+)$/.exec(line)
         if (!match) return fail("unknown dialog line")
         const [name, de, fa] = need(match[2].split("|"), 3)
-        lesson.dialog.lines.push({ v: match[1], name, de, fa, a: clip(de, match[1]) })
+        lesson.dialog.lines.push({ v: match[1], name, de, fa, a: clip(de) })
       }
     } else if (mode === "@a") {
       const [de, fa, note] = need(line.split("|"), 3)
-      lesson.alltag.push({ de, fa, note, a: clip(de, lesson.alltag.length % 2 ? "f" : "m") })
+      lesson.alltag.push({ de, fa, note, a: clip(de) })
     } else if (mode === "@s") {
       const [de, ipa, fa] = need(line.split("|"), 3)
-      lesson.sound.items.push({ de, ipa, fa, a: clip(de, "m"), a2: clip(de, "f") })
+      lesson.sound.items.push({ de, ipa, fa, a: clip(de) })
     }
   })
   if (lesson.words.length !== 4) problems.push(`${file} has ${lesson.words.length} word groups`)

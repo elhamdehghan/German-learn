@@ -144,8 +144,7 @@ export function SoundList({ sound }: { sound: Sound }) {
             </span>
             <span className="text-sm text-muted-foreground">{item.fa}</span>
           </span>
-          <AudioButton clip={item.a} label="پخش با صدای اول" />
-          <AudioButton clip={item.a2} label="پخش با صدای دوم" />
+          <AudioButton clip={item.a} />
         </li>
       ))}
     </ul>
@@ -209,7 +208,7 @@ export function DialogScreen({ dialog, onNext }: { dialog: Dialog; onNext: () =>
               ))}
             </p>
             <p className="leading-relaxed text-muted-foreground">
-              {formatNumber(lines.length)} جمله با سرعت طبیعی. بار اول فقط گوش کن؛ ترجمه را بعداً روشن می‌کنی.
+              {formatNumber(lines.length)} جمله، شمرده و واضح. بار اول فقط گوش کن؛ ترجمه را بعداً روشن می‌کنی.
             </p>
           </Card>
         )}

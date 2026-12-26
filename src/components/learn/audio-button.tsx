@@ -42,7 +42,7 @@ export function ListenPad({ clip }: { clip: string }) {
         <SpeakerIcon className={cn("size-7", active && "animate-pulse")} />
         پخش
       </Button>
-      <Button variant="flat" color="primary" size="xl" onClick={() => void play(clip, 0.65)}>
+      <Button variant="flat" color="primary" size="xl" onClick={() => void play(clip, 0.75)}>
         آهسته
       </Button>
     </div>

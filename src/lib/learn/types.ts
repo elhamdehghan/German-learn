@@ -39,7 +39,7 @@ export type Dialog = {
   questions: { q: string; answer: string; options: string[] }[]
 }
 export type Phrase = { de: string; fa: string; note: string; a: string }
-export type SoundItem = { de: string; ipa: string; fa: string; a: string; a2: string }
+export type SoundItem = { de: string; ipa: string; fa: string; a: string }
 export type Sound = { title: string; tip: string; items: SoundItem[] }
 
 export type Lesson = {

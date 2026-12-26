@@ -342,10 +342,10 @@ function alltagSession(lesson: Lesson, rng: Rng): Item[] {
 
 function soundSession(lesson: Lesson, rng: Rng): Item[] {
   const { sound } = lesson
-  const hear = (item: SoundItem, clip: string): Made => ({
+  const hear = (item: SoundItem): Made => ({
     t: "choice",
     ask: "کدوم رو شنیدی؟",
-    audio: clip,
+    audio: item.a,
     options: shuffle([item, ...sample(sound.items.filter((s) => s.de !== item.de), 3, rng)], rng).map((s) => ({
       text: s.de,
       ipa: s.ipa,
@@ -356,14 +356,14 @@ function soundSession(lesson: Lesson, rng: Rng): Item[] {
   const items = shuffle(sound.items, rng)
   return [
     { t: "sound", sound },
-    ...items.slice(0, 3).map((s) => hear(s, s.a)),
+    ...items.slice(0, 3).map(hear),
     ...items.slice(0, 3).map((s) => speakLine(s.de, s.fa, s.a, undefined, s.ipa)),
-    ...items.slice(3).map((s) => hear(s, s.a2)),
+    ...items.slice(3).map(hear),
     ...items.slice(0, 4).map(
       (s): Made => ({
         t: "type",
         ask: "هرچی می‌شنوی بنویس",
-        audio: s.a2,
+        audio: s.a,
         answer: s.de,
         solution: `{${s.de}}: ${s.fa}`,
       }),
@@ -442,7 +442,7 @@ export function clipsOf(item: Item): string[] {
     case "dialog":
       return item.dialog.lines.map((l) => l.a)
     case "sound":
-      return item.sound.items.flatMap((s) => [s.a, s.a2])
+      return item.sound.items.map((s) => s.a)
     case "explain":
       return item.grammar.blocks.flatMap((b) => (b.t === "e" ? [b.a] : []))
     case "match":

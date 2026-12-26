@@ -1,7 +1,7 @@
 // Keeps the app usable in a tunnel: visited lessons, their code and their voices work offline.
 const PAGES = "pages-v1"
 const ASSETS = "assets-v1"
-const AUDIO = "audio-v1"
+const AUDIO = "audio-v2"
 const AUDIO_LIMIT = 1500
 const ASSET_LIMIT = 400
 
