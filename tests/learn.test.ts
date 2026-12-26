@@ -72,13 +72,28 @@ describe("course", () => {
     }
   })
 
-  it("groups lesson 1 into four sections and an exam", async () => {
+  it("groups lesson 1 into five sections and an exam", async () => {
     const steps = stepsOf(outline[0])
-    expect(steps.map((s) => s.key)).toEqual(["hallo", "kurs", "grammatik", "formular", "x"])
+    expect(steps.map((s) => s.key)).toEqual(["hallo", "kurs", "zahlen", "grammatik", "formular", "x"])
     const lesson = await loadLesson(1)
-    const form = buildStep(lesson, steps[3], seeded(1)).at(-1)
+    const form = buildStep(lesson, steps[4], seeded(1)).at(-1)
     expect(form?.t).toBe("form")
     if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+  })
+
+  it("practises every size of number each time, against other numbers", async () => {
+    const lesson = await loadLesson(1)
+    const step = stepsOf(outline[0])[2]
+    for (let seed = 1; seed <= 20; seed++) {
+      const items = buildStep(lesson, step, seeded(seed))
+      const topics = new Set(items.flatMap((item) => ("topic" in item && item.topic ? [item.topic] : [])))
+      expect(topics).toEqual(new Set(lesson.grammar.slice(3).map((g) => g.fa)))
+      for (const item of items) {
+        if (item.t !== "choice" || !item.wordId || item.wordId === "1.die Zahl") continue
+        const numbers = lesson.words.slice(4).flatMap((g) => g.items.flatMap((w) => [w.de, w.fa]))
+        for (const option of item.options) expect(numbers).toContain(option.text)
+      }
+    }
   })
 
   it("asks new words of a section before known ones", async () => {
@@ -197,6 +212,9 @@ describe("answers", () => {
     ["die Mutter", "die Mütter", false],
     ["der Kühlschrnk", "der Kühlschrank", true],
     ["ich möchte!", "Ich möchte", true],
+    ["einhundert", "hundert", true],
+    ["eintausend", "tausend", true],
+    ["einzehn", "zehn", false],
     ["", "ja", false],
     ["schon", "schön", false],
   ])("%s for %s is %s", (given, answer, ok) => {

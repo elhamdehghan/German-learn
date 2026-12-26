@@ -30,7 +30,8 @@ const sample = <T>(list: readonly T[], count: number, rng: Rng) => shuffle(list,
 /** Three wrong options: same kind of word first, never one with the same meaning or spelling. */
 function rivals(word: Word, pool: readonly Word[], field: "de" | "fa", rng: Rng): string[] {
   const seen = new Set([word[field]])
-  const kind = (w: Word) => (w.art ? "noun" : /^(sich )?[a-zäöüß ]+en$|^er /.test(w.de) ? "verb" : "other")
+  // A number carries its digits in the translation; next to other words it would give itself away.
+  const kind = (w: Word) => (/\([۰-۹٬]+\)$/.test(w.fa) ? "number" : w.art ? "noun" : /^(sich )?[a-zäöüß ]+en$|^er /.test(w.de) ? "verb" : "other")
   const usable = shuffle(pool, rng).filter((w) => w.id !== word.id && w.fa !== word.fa && w.de !== word.de)
   usable.sort((a, b) => Number(kind(b) === kind(word)) - Number(kind(a) === kind(word)))
   const out: string[] = []
@@ -243,6 +244,17 @@ export function grammarItem(x: GrammarExercise, rng: Rng, topic?: string): Made 
         answer: x.answer,
         why: x.why,
       }
+    case "hear":
+      return {
+        t: "choice",
+        topic,
+        ask: "گوش کن. کدوم عدد رو شنیدی؟",
+        audio: x.a,
+        options: shuffle([x.answer, ...x.options], rng).map((text) => ({ text })),
+        answer: x.answer,
+        solution: `{${x.de}}: {${x.answer}}`,
+        why: x.why,
+      }
     case "order": {
       const made = order(x.de, x.fa, x.a, rng)
       return made && { ...made, topic }
@@ -435,6 +447,8 @@ type Known = Record<string, WordState>
 
 const SECTION_WORDS = 8
 const SECTION_GRAMMAR = 18
+/** Next to words, so the practice doesn't get too long. */
+const SECTION_GRAMMAR_MIXED = 12
 
 /** The words that need practice most: never asked first, then the weakest. */
 function neediest(words: readonly Word[], known: Known, rng: Rng): Word[] {
@@ -449,14 +463,6 @@ function sectionSession(lesson: Lesson, parts: readonly string[], rng: Rng, know
   const words = lesson.words.filter((_, i) => has(`w${i}`)).flatMap((g) => g.items)
   const items: Item[] = []
 
-  if (topics.length) {
-    const each = Math.ceil(SECTION_GRAMMAR / topics.length)
-    items.push(
-      ...topics
-        .flatMap((topic) => sample(topic.exercises.map((x) => grammarItem(x, rng, topic.fa)).filter(present), each, rng))
-        .sort((a, b) => effort(a) - effort(b)),
-    )
-  }
   // The conversation comes first: its questions need the ear, not the memory.
   if (has("d")) items.push(...dialogSession(lesson, rng))
   if (words.length) {
@@ -469,6 +475,15 @@ function sectionSession(lesson: Lesson, parts: readonly string[], rng: Rng, know
       const [written, spoken] = chosen.filter((w) => !sentences.some((s) => s.wordId === w.id))
       items.push(...sentences, typeWord(written), speakLine(spoken.ex, spoken.exFa, spoken.ea, spoken.id))
     }
+  }
+  // Rules come after the words they are built from.
+  if (topics.length) {
+    const each = Math.ceil((words.length ? SECTION_GRAMMAR_MIXED : SECTION_GRAMMAR) / topics.length)
+    items.push(
+      ...topics
+        .flatMap((topic) => sample(topic.exercises.map((x) => grammarItem(x, rng, topic.fa)).filter(present), each, rng))
+        .sort((a, b) => effort(a) - effort(b)),
+    )
   }
   if (has("a")) {
     const all = lesson.alltag

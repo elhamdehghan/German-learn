@@ -12,6 +12,9 @@ mkdirSync(outDir, { recursive: true })
 const problems = []
 const audio = new Map()
 const PERSIAN = /[\u0600-\u06FF]/
+// Numbers said on their own use Thorsten: Kerstin's "zwei", "acht" or "fünf" can't be told apart without a sentence.
+const NUMBER_WORD = /\([۰-۹٬]+\)$/
+const NUMBER_GAP = /\(\{?\d[\d.]*\d\}?\)$/
 
 function clip(text, voice = "m") {
   const say = text
@@ -27,7 +30,8 @@ function clip(text, voice = "m") {
 
 function makeWord(n, index, [de, forms, fa, ex = "", exFa = ""]) {
   const article = /^(der|die|das) (.+)$/.exec(de)
-  const voice = index % 3 === 2 ? "f" : "m"
+  const number = NUMBER_WORD.test(fa)
+  const voice = !number && index % 3 === 2 ? "f" : "m"
   const word = {
     id: `${n}.${de}`,
     de,
@@ -37,7 +41,7 @@ function makeWord(n, index, [de, forms, fa, ex = "", exFa = ""]) {
     ex,
     exFa,
     a: clip(de, voice),
-    ea: ex ? clip(ex, voice === "m" ? "f" : "m") : "",
+    ea: ex ? clip(ex, (number ? index % 3 !== 2 : voice === "m") ? "f" : "m") : "",
   }
   if (forms && !forms.startsWith("(")) word.fa2 = clip(forms, voice)
   return word
@@ -79,7 +83,7 @@ function parse(file) {
         lesson.sound = { title, tip, items: [] }
       } else if (tag === "@section") {
         const [key, kind, title, goal, list] = need(parts, 5)
-        if (!["alltag", "dialog", "grammar", "form"].includes(kind)) fail("unknown kind of section")
+        if (!["words", "alltag", "dialog", "grammar", "form"].includes(kind)) fail("unknown kind of section")
         lesson.sections ??= []
         lesson.sections.push({ key, kind, title, goal, parts: list.split(",") })
       } else if (tag === "@f") {
@@ -114,7 +118,8 @@ function parse(file) {
         grammar.blocks.push({ t: "e", de, fa, a: clip(de, grammar.blocks.length % 2 ? "f" : "m") })
       } else if (kind === "x") {
         const [type, ...f] = rest.split("|")
-        const voice = grammar.exercises.length % 2 ? "f" : "m"
+        const number = type === "hear" || NUMBER_GAP.test(f[0])
+        const voice = !number && grammar.exercises.length % 2 ? "f" : "m"
         if (type === "gap") {
           const [q, answer, wrong, fa, why] = need(f, 5)
           const options = wrong.split(",").map((s) => s.trim())
@@ -133,6 +138,11 @@ function parse(file) {
           const options = wrong.split(";").map((s) => s.trim())
           if (options.includes(answer)) fail("answer repeated in options")
           grammar.exercises.push({ t: "pick", q, answer, options, why })
+        } else if (type === "hear") {
+          const [de, answer, wrong, why] = need(f, 4)
+          const options = wrong.split(";").map((s) => s.trim())
+          if (new Set([answer, ...options]).size !== 4) fail("needs 4 different options")
+          grammar.exercises.push({ t: "hear", de, answer, options, why, a: clip(de, voice) })
         } else fail("unknown exercise")
       } else fail("unknown grammar line")
     } else if (mode === "@d") {
@@ -171,7 +181,8 @@ function parse(file) {
       } else fail("unknown form line")
     }
   })
-  if (lesson.words.length !== 4) problems.push(`${file} has ${lesson.words.length} word groups`)
+  // Without sections the order of the stops counts on four groups.
+  if (lesson.words.length < 4 || (lesson.words.length > 4 && !lesson.sections)) problems.push(`${file} has ${lesson.words.length} word groups`)
   if (lesson.form && (lesson.form.people.length < 2 || lesson.form.people.some((p) => !p.values.length))) {
     problems.push(`${file} needs a sample form and one to fill in`)
   }
