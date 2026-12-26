@@ -16,7 +16,7 @@ export type Settings = { goal: number; sound: boolean; speak: boolean; at: numbe
 export type Progress = {
   v: 1
   done: Record<string, { at: number; acc: number }>
-  /** Lessons passed over with a skip test. */
+  /** Lessons left behind without passing their exam. */
   skipped: Record<string, number>
   words: Record<string, WordState>
   days: Record<string, DayState>
@@ -89,36 +89,22 @@ export function applySession(progress: Progress, result: SessionResult): Progres
   }
 }
 
-/** Passing the skip test for lesson n opens it and everything before it. */
-export function applySkip(progress: Progress, n: number, now: number): Progress {
-  const skipped = { ...progress.skipped }
-  for (const lesson of outline) if (lesson.n < n) skipped[lesson.n] ??= now
-  return { ...progress, skipped }
+/** Leaves lesson n behind without its exam, so the train moves on. A passed exam stays passed. */
+export function skipExam(progress: Progress, n: number, now: number): Progress {
+  if (isLessonDone(progress, n)) return progress
+  return { ...progress, skipped: { ...progress.skipped, [n]: now } }
 }
 
 /** Work from before a lesson had sections still counts: a section is done when all its parts were. */
 export function isStepDone(p: Progress, id: string): boolean {
   const n = id.split(".")[0]
-  if (p.done[id] || p.skipped[n]) return true
+  if (p.done[id]) return true
   return findStep(id)?.parts?.every((part) => p.done[`${n}.${part}`]) ?? false
 }
 export const isLessonDone = (p: Progress, n: number) => Boolean(p.skipped[n] || p.done[`${n}.x`])
 
-/** The first lesson is open; every other one opens when the lesson before it is done. */
-export function isLessonOpen(p: Progress, n: number): boolean {
-  const index = outline.findIndex((lesson) => lesson.n === n)
-  return index === 0 || (index > 0 && isLessonDone(p, outline[index - 1].n))
-}
-
-/** The stop the train waits at: the first one still to do. A passed exam leaves the whole lesson behind. */
+/** The stop the train waits at: the first one still to do. A passed or skipped exam leaves the whole lesson behind. */
 export const currentStep = (p: Progress) => course.find((step) => !isLessonDone(p, step.lesson) && !isStepDone(p, step.id))
-
-/** Inside an open lesson every stop is open, in any order. */
-export function isStepOpen(p: Progress, id: string): boolean {
-  if (isStepDone(p, id)) return true
-  const step = course.find((s) => s.id === id)
-  return step !== undefined && isLessonOpen(p, step.lesson)
-}
 
 export function lessonProgress(p: Progress, n: number): { done: number; total: number } {
   const lesson = outline.find((l) => l.n === n)
