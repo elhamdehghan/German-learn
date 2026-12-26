@@ -20,14 +20,14 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
                 <p><Rich>{block.text}</Rich></p>
               </aside>
             )
-          case "t": {
-            const german = block.head.every((cell) => !/[\u0600-\u06FF]/.test(cell))
+          case "t":
+            // Every table is about German, so its columns run left to right, also with Persian in it.
             return (
-              <div key={i} dir={german ? "ltr" : "rtl"} className="overflow-hidden rounded-xl border border-border bg-card">
+              <div key={i} dir="ltr" className="overflow-hidden rounded-xl border border-border bg-card">
                 <Table>
                   <TableHeader>
                     <TableRow>
-                      {block.head.map((cell, c) => <TableHead key={c}><Auto>{cell}</Auto></TableHead>)}
+                      {block.head.map((cell, c) => <TableHead key={c}><span dir="auto"><Auto>{cell}</Auto></span></TableHead>)}
                     </TableRow>
                   </TableHeader>
                   <TableBody>
@@ -35,7 +35,7 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
                       <TableRow key={r}>
                         {row.map((cell, c) => (
                           <TableCell key={c} className={c === 0 ? "text-muted-foreground" : "font-medium"}>
-                            <Auto>{cell}</Auto>
+                            <span dir="auto"><Auto>{cell}</Auto></span>
                           </TableCell>
                         ))}
                       </TableRow>
@@ -44,7 +44,6 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
                 </Table>
               </div>
             )
-          }
           case "e":
             return (
               <div key={i} className="flex items-center gap-3 border-s-2 border-primary ps-4">
