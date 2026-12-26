@@ -99,13 +99,20 @@ export function applySkip(progress: Progress, n: number, now: number): Progress 
 export const isStepDone = (p: Progress, id: string) => Boolean(p.done[id] || p.skipped[id.split(".")[0]])
 export const isLessonDone = (p: Progress, n: number) => Boolean(p.skipped[n] || p.done[`${n}.x`])
 
-/** The stop the train waits at: the first one that isn't done. */
-export const currentStep = (p: Progress) => course.find((step) => !isStepDone(p, step.id))
+/** The first lesson is open; every other one opens when the lesson before it is done. */
+export function isLessonOpen(p: Progress, n: number): boolean {
+  const index = outline.findIndex((lesson) => lesson.n === n)
+  return index === 0 || (index > 0 && isLessonDone(p, outline[index - 1].n))
+}
 
+/** The stop the train waits at: the first one still to do. A passed exam leaves the whole lesson behind. */
+export const currentStep = (p: Progress) => course.find((step) => !isLessonDone(p, step.lesson) && !isStepDone(p, step.id))
+
+/** Inside an open lesson every stop is open, in any order. */
 export function isStepOpen(p: Progress, id: string): boolean {
   if (isStepDone(p, id)) return true
-  const index = course.findIndex((step) => step.id === id)
-  return index === 0 || (index > 0 && isStepDone(p, course[index - 1].id))
+  const step = course.find((s) => s.id === id)
+  return step !== undefined && isLessonOpen(p, step.lesson)
 }
 
 export function lessonProgress(p: Progress, n: number): { done: number; total: number } {

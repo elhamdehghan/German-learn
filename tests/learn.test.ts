@@ -115,20 +115,28 @@ describe("progress", () => {
   const finish = (p = emptyProgress(), over = {}) =>
     applySession(p, { stepId: "1.w0", accuracy: 0.9, xp: 15, words: {}, now: NOW, device: "a", ...over })
 
-  it("opens stops one after the other", () => {
+  it("opens every stop of a lesson at once", () => {
     let p = emptyProgress()
-    expect(isStepOpen(p, "1.w0")).toBe(true)
-    expect(isStepOpen(p, "1.g0")).toBe(false)
-    p = finish(p)
-    expect(isStepOpen(p, "1.g0")).toBe(true)
-    expect(currentStep(p)?.id).toBe("1.g0")
+    for (const step of stepsOf(outline[0])) expect(isStepOpen(p, step.id)).toBe(true)
+    expect(isStepOpen(p, "2.w0")).toBe(false)
+    expect(isStepOpen(p, "1.nope")).toBe(false)
+    p = finish(p, { stepId: "1.g0" })
+    expect(currentStep(p)?.id).toBe("1.w0")
+  })
+
+  it("opens the next lesson with the exam, even with stops left out", () => {
+    const p = finish(emptyProgress(), { stepId: "1.x" })
+    for (const step of stepsOf(outline[1])) expect(isStepOpen(p, step.id)).toBe(true)
+    expect(isStepOpen(p, "3.w0")).toBe(false)
+    expect(currentStep(p)?.id).toBe("2.w0")
   })
 
   it("opens a lesson with a skip test", () => {
     const p = applySkip(emptyProgress(), 5, NOW)
     expect(currentStep(p)?.id).toBe("5.w0")
     expect(isStepOpen(p, "2.d")).toBe(true)
-    expect(isStepOpen(p, "5.g0")).toBe(false)
+    expect(isStepOpen(p, "5.g0")).toBe(true)
+    expect(isStepOpen(p, "6.w0")).toBe(false)
   })
 
   it("spaces words out and brings missed ones back the same day", () => {

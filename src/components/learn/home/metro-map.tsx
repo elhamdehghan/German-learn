@@ -18,7 +18,7 @@ import {
   DrawerTitle,
 } from "@/components/ui/drawer"
 import { outline, stepsOf } from "@/lib/learn/course"
-import { currentStep, isLessonDone, isStepDone, isStepOpen, lessonProgress, type Progress } from "@/lib/learn/progress"
+import { currentStep, isLessonDone, isLessonOpen, isStepDone, lessonProgress, type Progress } from "@/lib/learn/progress"
 import type { LessonOutline } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
 import { cn } from "@/lib/utils"
@@ -51,7 +51,7 @@ export function MetroMap({ progress }: { progress: Progress }) {
                 lesson={lesson}
                 line={line}
                 progress={progress}
-                current={here?.lesson === lesson.n}
+                nextStep={here?.lesson === lesson.n ? here.id : undefined}
                 expanded={open === lesson.n}
                 last={i === list.length - 1}
                 onToggle={() => setOpen(open === lesson.n ? null : lesson.n)}
@@ -93,17 +93,19 @@ type StationProps = {
   lesson: LessonOutline
   line: "U1" | "U2"
   progress: Progress
-  current: boolean
+  /** Id of the stop the train waits at, when it is in this lesson. */
+  nextStep?: string
   expanded: boolean
   last: boolean
   onToggle: () => void
   onLocked: () => void
 }
 
-function Station({ lesson, line, progress, current, expanded, last, onToggle, onLocked }: StationProps) {
+function Station({ lesson, line, progress, nextStep, expanded, last, onToggle, onLocked }: StationProps) {
   const steps = stepsOf(lesson)
   const done = isLessonDone(progress, lesson.n)
-  const reachable = done || current
+  const current = nextStep !== undefined
+  const reachable = done || isLessonOpen(progress, lesson.n)
   const { done: finished, total } = lessonProgress(progress, lesson.n)
   const track = line === "U1" ? "bg-primary" : "bg-violet"
   const edge = line === "U1" ? "border-primary" : "border-violet"
@@ -150,13 +152,12 @@ function Station({ lesson, line, progress, current, expanded, last, onToggle, on
         <ol id={panel} className="relative flex animate-screen flex-col pb-4">
           {steps.map((step) => {
             const stepDone = isStepDone(progress, step.id)
-            const isOpen = isStepOpen(progress, step.id)
-            const next = isOpen && !stepDone
+            const next = step.id === nextStep
             const accuracy = progress.done[step.id]?.acc
             const row = (
               <>
                 <span aria-hidden className="flex w-10 shrink-0 justify-center">
-                  <span className={cn("size-3 rounded-full border-2 bg-background", isOpen ? edge : "border-muted", stepDone && track)} />
+                  <span className={cn("size-3 rounded-full border-2 bg-background", edge, stepDone && track)} />
                 </span>
                 <span
                   className={cn(
@@ -167,7 +168,7 @@ function Station({ lesson, line, progress, current, expanded, last, onToggle, on
                   <StepIcon kind={step.kind} className="size-5" />
                 </span>
                 <span className="flex min-w-0 flex-1 flex-col">
-                  <span className={cn("text-sm leading-relaxed font-medium", !isOpen && "text-muted-foreground")}><Rich>{step.title}</Rich></span>
+                  <span className="text-sm leading-relaxed font-medium"><Rich>{step.title}</Rich></span>
                   <span className="text-xs font-normal text-muted-foreground">
                     {KIND_LABEL[step.kind]}
                     {accuracy !== undefined && <> · دقت {formatNumber(Math.round(accuracy * 100))}٪</>}
@@ -175,19 +176,14 @@ function Station({ lesson, line, progress, current, expanded, last, onToggle, on
                   </span>
                 </span>
                 {stepDone && <CheckIcon className="size-5 text-success-subtle-foreground" aria-label="تمام شده" />}
-                {!isOpen && <LockIcon className="size-4 text-muted-foreground" aria-label="بسته" />}
               </>
             )
             const shape = "h-auto min-h-14 w-full justify-start gap-4 rounded-xl px-0 py-2 pe-3 text-start whitespace-normal has-[>svg]:ps-0 has-[>svg]:pe-3"
             return (
               <li key={step.id}>
-                {isOpen ? (
-                  <Button asChild variant="ghost" color="default" className={cn(shape, "hover:bg-muted", next && "bg-primary-subtle", next && line === "U2" && "bg-violet-subtle")}>
-                    <Link href={`/lernen/${lesson.n}/${step.key}`}>{row}</Link>
-                  </Button>
-                ) : (
-                  <div className={cn("flex items-center", shape)}>{row}</div>
-                )}
+                <Button asChild variant="ghost" color="default" className={cn(shape, "hover:bg-muted", next && "bg-primary-subtle", next && line === "U2" && "bg-violet-subtle")}>
+                  <Link href={`/lernen/${lesson.n}/${step.key}`}>{row}</Link>
+                </Button>
               </li>
             )
           })}

@@ -36,7 +36,7 @@ export function StepSession({ id }: { id: string }) {
 
   if (!progress) return <SessionLoading />
   if (!done && !isStepOpen(progress, id)) {
-    return <SessionNotice title="این ایستگاه هنوز بسته است" text="اول ایستگاه‌های قبلی را تمام کن، یا از نقشه آزمون پرش بده." />
+    return <SessionNotice title="این درس هنوز بسته است" text="اول آزمون درس قبل را قبول شو، یا از نقشه آزمون پرش بده." />
   }
   if (session.failed) {
     return <SessionNotice title="درس بارگذاری نشد" text="اینترنت را بررسی کن و دوباره وارد این درس شو." />
