@@ -1,4 +1,8 @@
 @lesson 15|A2|Eine Reise nach Wien|سفر به وین|سفر برنامه‌ریزی کن، بلیت بخر و مؤدبانه سؤال بپرس|Wien
+@section alltag|alltag|برنامه و حرف‌های سفر|تصمیم می‌گیری، نظر می‌دهی و جمله‌های بین راه را یاد می‌گیری.|w3,a,s
+@section dialog|dialog|از مونیخ به وین|سفر را برنامه‌ریزی می‌کنی و جاهای دیدنی شهر را انتخاب می‌کنی.|d,w0,w2
+@section grammatik|grammar|گرامر|با سه قانون مؤدبانه می‌پرسی و آدرس می‌دهی: سؤال غیرمستقیم، ترتیب زمان و مکان، و مسیر.|g0,g1,g2
+@section formular|form|فرم خرید بلیت|بلیت و مسیر را می‌فهمی و فرم خرید بلیت قطار را کامل پر می‌کنی.|f,w1
 @w سفر و جاده
 die Reise|die Reisen|سفر|Die Reise dauert fünf Stunden.|سفر پنج ساعت طول می‌کشد.
 die Fahrt|die Fahrten|مسیر، سفر با وسیله|Gute Fahrt!|سفر بی‌خطر!
@@ -110,3 +114,20 @@ unterwegs|ʊntɐˈveːks|در راه
 die Autobahn|ˈaʊ̯toˌbaːn|بزرگراه
 angenehm|ˈanɡəˌneːm|خوشایند
 die Idee|iˈdeː|ایده
+@f Fahrkarte bestellen|سفارش بلیت قطار
+l Name|نام|text
+l Von|مبدأ|text
+l Nach|مقصد|text
+l Datum|تاریخ|text
+l Abfahrt|ساعت حرکت|text
+l Personen|تعداد نفرات|number
+l Klasse|درجه|number
+l Sitzplatz|جای نشستن|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, ich heiße Susanne Graf. Ich möchte am 12. Juni von München nach Wien fahren. Der Zug um 8:15 Uhr passt gut. Wir sind 2 Personen und fahren in der 2. Klasse. Ich sitze gern am Fenster. Meine Telefonnummer ist 0171 3920051, meine E-Mail-Adresse ist susanne@example.com.|روز بخیر، اسم من سوزان گراف است. می‌خواهم ۱۲ ژوئن از مونیخ به وین بروم. قطار ساعت ۸:۱۵ خوب است. دو نفریم و با درجه‌ی ۲ سفر می‌کنیم. دوست دارم کنار پنجره بنشینم. شماره تلفنم {0171 3920051} و ایمیلم {susanne@example.com} است.
+v Susanne Graf|München|Wien|12. Juni|8:15 Uhr|2|2|Fenster|0171 3920051|susanne@example.com
+p Hallo, mein Name ist Peyman Rad. Können Sie mir sagen, ob es am 3. Mai noch Fahrkarten nach Hamburg gibt? Ich wohne in Köln und fahre dort ab. Ich reise allein, also 1 Person. Früh am Morgen möchte ich nicht fahren, aber um 13:30 Uhr ist es perfekt. Ich muss im Zug arbeiten, deshalb nehme ich die 1. Klasse und einen Sitzplatz am Tisch. Mein Handy: 0171 3920053. Meine E-Mail-Adresse: peyman@example.com.|سلام، نام من پیمان راد است. می‌توانید به من بگویید برای ۳ مه هنوز بلیت هامبورگ هست؟ در کلن زندگی می‌کنم و از همان‌جا راه می‌افتم. تنها سفر می‌کنم، یعنی یک نفر. صبح زود نمی‌خواهم بروم، ولی ساعت ۱۳:۳۰ عالی است. باید در قطار کار کنم، برای همین درجه‌ی ۱ و جایی کنار میز می‌گیرم. موبایلم {0171 3920053} و ایمیلم {peyman@example.com} است.
+v Peyman Rad|Köln|Hamburg|3. Mai|13:30 Uhr|1|1|Tisch|0171 3920053|peyman@example.com
+p Guten Tag, hier ist Katrin Bauer. Wir haben beschlossen, dass wir unsere Oma in Leipzig besuchen. Wir, das sind mein Mann, unsere drei Kinder und ich, also 5 Personen. Wir wohnen in Berlin und fahren am 24. Dezember. Wissen Sie, ob das Ticket für die 2. Klasse auch im Schnellzug gilt? Die Abfahrt ist um 9:40 Uhr. Die Kinder laufen viel herum, deshalb sitzen wir am besten am Gang. Meine E-Mail-Adresse ist katrin@example.com und meine Telefonnummer ist 0171 3920054.|روز بخیر، من کاترین باور هستم. تصمیم گرفته‌ایم به دیدن مادربزرگمان در لایپزیگ برویم. ما یعنی شوهرم، سه بچه‌مان و خودم، پس ۵ نفر. در برلین زندگی می‌کنیم و ۲۴ دسامبر می‌رویم. می‌دانید بلیت درجه‌ی ۲ در قطار سریع هم معتبر است یا نه؟ حرکت ساعت ۹:۴۰ است. بچه‌ها زیاد راه می‌روند، برای همین بهتر است کنار راهرو بنشینیم. ایمیلم {katrin@example.com} و شماره تلفنم {0171 3920054} است.
+v Katrin Bauer|Berlin|Leipzig|24. Dezember|9:40 Uhr|5|2|Gang|0171 3920054|katrin@example.com

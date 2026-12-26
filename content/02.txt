@@ -1,4 +1,8 @@
 @lesson 2|A1|Menschen und Dinge|آدم‌ها و چیزها|از خانواده بگو، وسیله‌ها رو نام ببر و توی رستوران سفارش بده|Berlin
+@section alltag|alltag|وسیله‌ها و حرف‌های روزمره|اسم وسیله‌های دوروبرت را یاد می‌گیری و مثل خود آلمانی‌ها سفارش می‌دهی و جواب می‌دهی.|w0,a,s
+@section dialog|dialog|ناهار در رستوران|غذا و نوشیدنی سفارش می‌دهی و صورت‌حساب می‌خواهی.|d,w2,w3
+@section grammatik|grammar|گرامر|با چهار قانون از آدم‌ها و چیزها می‌گویی: آرتیکل، مفعول، ضمیر ملکی و وصل کردن جمله‌ها.|g0,g1,g2,g3
+@section formular|form|رزرو میز برای خانواده|خانواده‌ات را معرفی می‌کنی و یک فرم رزرو رستوران را کامل پر می‌کنی.|f,w1
 @w وسیله‌ها و فناوری
 der Computer|die Computer|کامپیوتر|Der Computer ist kaputt.|کامپیوتر خراب است.
 der Laptop|die Laptops|لپ‌تاپ|Ich brauche einen Laptop.|من به یک لپ‌تاپ نیاز دارم.
@@ -44,7 +48,7 @@ zahlen|er zahlt, hat gezahlt|پرداخت کردن، حساب کردن|Zahlen, b
 essen|er isst, hat gegessen|خوردن|Was isst du gern?|چی دوست داری بخوری؟
 trinken|er trinkt, hat getrunken|نوشیدن|Ich trinke einen Tee.|من یک چای می‌خورم.
 das Trinkgeld|(nur Singular)|انعام|Das Trinkgeld ist für Sie.|انعام برای شماست.
-@w روزهای هفته و کلمه‌های پرکاربرد
+@w روزهای هفته
 der Montag|die Montage|دوشنبه|Am Montag arbeite ich.|دوشنبه کار می‌کنم.
 der Mittwoch|die Mittwoche|چهارشنبه|Der Kurs ist am Mittwoch.|کلاس چهارشنبه است.
 der Freitag|die Freitage|جمعه|Am Freitag gehen wir essen.|جمعه می‌رویم بیرون غذا بخوریم.
@@ -60,11 +64,11 @@ heute||امروز|Heute ist Dienstag.|امروز سه‌شنبه است.
 früher||قبلاً، در گذشته|Früher hatte ich ein altes Handy.|قبلاً یک موبایل قدیمی داشتم.
 viel||زیاد|Wir haben viel Arbeit.|ما کار زیادی داریم.
 @g Artikel: der, das, die|حرف تعریف و جنس اسم
-p هر اسم آلمانی یک جنس دارد: مذکر {der}، خنثی {das} یا مؤنث {die}. جنس معمولاً منطق ندارد، پس **هر اسم را همیشه با آرتیکلش حفظ کن**. در اپ، {der} آبی، {die} صورتی و {das} نارنجی است.
-t |M|N|F|Plural
-r معین|der Computer|das Telefon|die Kamera|die Fotos
-r نامعین|ein Computer|ein Telefon|eine Kamera|Fotos
-r منفی|kein Computer|kein Telefon|keine Kamera|keine Fotos
+p هر اسم آلمانی یک جنس دارد: مذکر {der}، خنثی {das} یا مؤنث {die}. جنس معمولاً منطق ندارد، پس **هر اسم را همیشه با آرتیکلش حفظ کن**. در اپ، {der} آبی، {die} صورتی و {das} سبز است.
+t M|N|F|Plural|نوع
+r der Computer|das Telefon|die Kamera|die Fotos|معین
+r ein Computer|ein Telefon|eine Kamera|Fotos|نامعین
+r kein Computer|kein Telefon|keine Kamera|keine Fotos|منفی
 n اسم‌هایی که به {-ung}، {-heit}، {-keit}، {-tät} یا {-ion} ختم می‌شوند همیشه {die} هستند. اسم‌های با {-chen} همیشه {das}.
 e Das ist ein Laptop. Der Laptop ist neu.|این یک لپ‌تاپ است. لپ‌تاپ نو است.
 e Das ist kein Tablet.|این تبلت نیست.
@@ -143,3 +147,18 @@ schön|ʃøːn|زیبا
 früher|ˈfʁyːɐ|قبلاً
 der Käse|ˈkɛːzə|پنیر
 zwölf|tsvœlf|دوازده
+@f Tischreservierung|رزرو میز در رستوران
+l Name|نام|text
+l Tag|روز|text
+l Uhrzeit|ساعت|text
+l Personen|تعداد نفرات|number
+l Kinder|تعداد بچه‌ها|number
+l Essen|غذا|text
+l Getränk|نوشیدنی|text
+l Telefonnummer|شماره تلفن|tel
+p Guten Tag, mein Name ist Lena Hoffmann. Ich möchte einen Tisch reservieren: am Samstag um 19 Uhr. Wir sind 6 Personen: meine Eltern, meine Schwester, mein Mann, unser Sohn und ich. Wir haben also 1 Kind. Wir essen Fisch und trinken Wasser. Meine Telefonnummer ist 0171 3920011.|روز بخیر، نام من لنا هوفمان است. می‌خواهم یک میز رزرو کنم: شنبه ساعت ۱۹. شش نفریم: پدر و مادرم، خواهرم، شوهرم، پسرمان و خودم. پس یک بچه داریم. ماهی می‌خوریم و آب می‌نوشیم. شماره تلفنم {0171 3920011} است.
+v Lena Hoffmann|Samstag|19 Uhr|6|1|Fisch|Wasser|0171 3920011
+p Hallo, hier ist Paul Krüger. Meine Großeltern kommen am Sonntag nach Berlin. Haben Sie um 12 Uhr einen Tisch? Wir sind 5 Personen: meine Großeltern, meine Tante, meine Tochter und ich. Meine Tochter ist das einzige Kind, also 1 Kind. Wir möchten Suppe essen und Tee trinken. Mein Handy: 0171 3920012.|سلام، من پل کروگر هستم. پدربزرگ و مادربزرگم یکشنبه به برلین می‌آیند. ساعت ۱۲ میز دارید؟ پنج نفریم: پدربزرگ و مادربزرگم، خاله‌ام، دخترم و خودم. دخترم تنها بچه است، پس یک بچه. سوپ می‌خوریم و چای می‌نوشیم. موبایلم {0171 3920012} است.
+v Paul Krüger|Sonntag|12 Uhr|5|1|Suppe|Tee|0171 3920012
+p Guten Tag! Ich heiße Mina Karimi. Mein Bruder ist verheiratet und hat 3 Kinder. Wir möchten am Freitag zusammen essen: mein Bruder, seine Frau, die Kinder, mein Freund und ich, also 7 Personen. Geht es um 18 Uhr? Alle nehmen Salat und die Getränke sind einfach: Limonade für alle. Meine Telefonnummer ist 0171 3920013.|روز بخیر! اسم من مینا کریمی است. برادرم متأهل است و ۳ بچه دارد. می‌خواهیم جمعه با هم غذا بخوریم: برادرم، همسرش، بچه‌ها، دوست‌پسرم و خودم، یعنی ۷ نفر. ساعت ۱۸ می‌شود؟ همه سالاد می‌خورند و نوشیدنی هم ساده است: لیموناد برای همه. شماره تلفنم {0171 3920013} است.
+v Mina Karimi|Freitag|18 Uhr|7|3|Salat|Limonade|0171 3920013

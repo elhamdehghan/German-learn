@@ -1,0 +1,157 @@
+@w لباس‌ها
+das Kleidungsstück|die Kleidungsstücke|تکه لباس|Dieses Kleidungsstück muss kalt gewaschen werden.|این لباس باید با آب سرد شسته شود.
+die Jeans|die Jeans|شلوار جین|Die Jeans passt perfekt.|شلوار جین کاملاً اندازه است.
+die Hose
+die Unterhose|die Unterhosen|شورت، زیرشلواری
+die Strumpfhose|die Strumpfhosen|جوراب‌شلواری|Im Winter trage ich eine Strumpfhose.|زمستان جوراب‌شلواری می‌پوشم.
+das Sweatshirt|die Sweatshirts|سویشرت|Das Sweatshirt ist bequem.|سویشرت راحت است.
+das T-Shirt|die T-Shirts|تی‌شرت|Das T-Shirt ist zu eng.|تی‌شرت زیادی تنگ است.
+der Mantel
+die Jacke
+die Weste|die Westen|جلیقه|Die Weste hat vier Taschen.|جلیقه چهار جیب دارد.
+der Anzug
+der Jogginganzug|die Jogginganzüge|لباس گرم‌کن|Am Sonntag trage ich Jogginganzug.|یکشنبه‌ها گرم‌کن می‌پوشم.
+der Schlafanzug|die Schlafanzüge|لباس خواب، پیژامه|Der Schlafanzug ist weich.|پیژامه نرم است.
+der Badeanzug|die Badeanzüge|مایوی زنانه|Vergiss den Badeanzug nicht!|مایو را فراموش نکن!
+die Badehose|die Badehosen|مایوی مردانه
+das Hemd
+das Nachthemd|die Nachthemden|پیراهن خواب
+das Unterhemd|die Unterhemden|زیرپیراهن
+die Bluse
+das Kleid
+der Rock
+die Socke
+der Strumpf|die Strümpfe|جوراب بلند|Der Strumpf hat ein Loch.|جوراب سوراخ است.
+der Gürtel|die Gürtel|کمربند|Der Gürtel ist aus Leder.|کمربند چرمی است.
+die Krawatte|die Krawatten|کراوات|Er trägt nie eine Krawatte.|او هیچ‌وقت کراوات نمی‌زند.
+der Handschuh
+der Schal
+der Hut|die Hüte|کلاه لبه‌دار|Der Hut steht dir gut.|این کلاه به تو می‌آید.
+die Mütze
+@w رنگ‌ها
+beige||بژ|Der Teppich ist beige.|فرش بژ است.
+blau
+braun
+gelb
+grau
+grün
+lila||بنفش|Lila ist ihre Lieblingsfarbe.|بنفش رنگ محبوب اوست.
+orange||نارنجی|Das Sofa ist orange.|کاناپه نارنجی است.
+rosa||صورتی|Das Hemd ist jetzt rosa.|پیراهن حالا صورتی شده.
+rot
+schwarz
+türkis||فیروزه‌ای|Das Meer ist türkis.|دریا فیروزه‌ای است.
+weiß
+hellblau
+hellrot||قرمز روشن
+dunkelblau||آبی تیره، سرمه‌ای|Der Anzug ist dunkelblau.|کت‌وشلوار سرمه‌ای است.
+dunkelrot||قرمز تیره، زرشکی
+bunt
+@w جنس پارچه
+die Baumwolle
+das Leder
+das Polyester|(nur Singular)|پلی‌استر|Polyester trocknet schnell.|پلی‌استر زود خشک می‌شود.
+die Seide|(nur Singular)|ابریشم|Der Schal ist aus Seide.|شال ابریشمی است.
+die Viskose|(nur Singular)|ویسکوز
+die Wolle
+@w لباسشویی
+die Wäsche
+die Wäscherei|die Wäschereien|خشک‌شویی|Die Wäscherei schließt um sechs.|خشک‌شویی ساعت شش می‌بندد.
+der Waschkorb|die Waschkörbe|سبد رخت‌چرک|Der Waschkorb ist voll.|سبد رخت‌چرک پر است.
+die Waschmaschine
+das Waschprogramm|die Waschprogramme|برنامهٔ شست‌وشو|Welches Waschprogramm nimmst du?|کدام برنامه را می‌زنی؟
+das Waschpulver
+der Waschsalon|die Waschsalons|رخت‌شوی‌خانهٔ سکه‌ای|Der Waschsalon ist um die Ecke.|رخت‌شوی‌خانه سر کوچه است.
+waschen
+der Trockner
+trocknen|er trocknet, hat getrocknet|خشک کردن، خشک شدن|Die Hose trocknet auf dem Balkon.|شلوار توی بالکن خشک می‌شود.
+die Anleitung|die Anleitungen|راهنمای استفاده|Lies zuerst die Anleitung.|اول راهنما را بخوان.
+der Automat
+der Kassenautomat|die Kassenautomaten|دستگاه پرداخت|Zahlen Sie am Kassenautomaten.|با دستگاه پرداخت حساب کنید.
+sortieren
+umdrehen|er dreht um, hat umgedreht|برگرداندن، چرخاندن|Dreh die Jeans vor dem Waschen um.|جین را قبل از شستن پشت‌ورو کن.
+füllen|er füllt, hat gefüllt|ریختن داخل، پر کردن|Ich fülle Wasser in die Flasche.|آب توی بطری می‌ریزم.
+wählen
+drücken
+beenden|er beendet, hat beendet|به پایان رساندن|Wir beenden das Spiel.|بازی را تمام می‌کنیم.
+einlaufen|er läuft ein, ist eingelaufen|آب رفتن (لباس)|Mein Pullover ist eingelaufen.|پلیورم آب رفته.
+@w ادبیات
+die Erzählung|die Erzählungen|داستان، روایت|Die Erzählung ist spannend.|داستان پرکششی است.
+das Hörspiel|die Hörspiele|نمایش رادیویی|Kinder lieben Hörspiele.|بچه‌ها عاشق نمایش رادیویی‌اند.
+der Roman|die Romane|رمان|Der Roman hat 400 Seiten.|رمان ۴۰۰ صفحه است.
+das Theaterstück|die Theaterstücke|نمایش‌نامه|Das Theaterstück ist modern.|نمایش مدرنی است.
+die Lyrik|(nur Singular)|شعر (گونهٔ ادبی)|Persische Lyrik ist weltberühmt.|شعر فارسی شهرت جهانی دارد.
+die Kinderlyrik|(nur Singular)|شعر کودک
+das Gedicht|die Gedichte|یک شعر|Sie lernt ein Gedicht auswendig.|او شعری را حفظ می‌کند.
+die Anthologie|die Anthologien|گلچین ادبی|Die Anthologie ist dick.|این گلچین قطور است.
+@w خوراکی‌های کافه
+der Espresso|die Espressos|اسپرسو|Nach dem Essen trinke ich einen Espresso.|بعد از غذا اسپرسو می‌خورم.
+der Schinkentoast|die Schinkentoasts|تست ژامبون
+der Milchkaffee|die Milchkaffees|شیرقهوه|Der Milchkaffee ist noch heiß.|شیرقهوه هنوز داغ است.
+der Schokoladenkuchen|die Schokoladenkuchen|کیک شکلاتی|Der Schokoladenkuchen ist weg!|کیک شکلاتی غیب شده!
+der Snack|die Snacks|میان‌وعده|Ich brauche einen Snack.|یک میان‌وعده لازم دارم.
+@w آدم‌ها و جاها
+der Bekannte|die Bekannten|آشنا (مرد)|Das ist kein Freund, nur ein Bekannter.|او دوست نیست، فقط یک آشناست.
+die Bekannte|die Bekannten|آشنا (زن)
+der Inhaber|die Inhaber|صاحب مغازه (مرد)|Der Inhaber ist sehr höflich.|صاحب مغازه خیلی مؤدب است.
+die Inhaberin|die Inhaberinnen|صاحب مغازه (زن)
+der Copyshop|die Copyshops|مغازهٔ کپی|Der Copyshop ist neben der Uni.|مغازهٔ کپی کنار دانشگاه است.
+die Kasse|die Kassen|صندوق (پرداخت)|An der Kasse ist eine Schlange.|جلوی صندوق صف است.
+die Tür|die Türen|در|Die Tür ist offen.|در باز است.
+@w اسم‌های دیگر
+die Angst
+die Anweisung|die Anweisungen|دستورالعمل|Die Anweisung ist klar.|دستورالعمل روشن است.
+die Aufforderung|die Aufforderungen|فراخواندن به کاری|Das war eine Aufforderung, keine Frage.|این دستور بود، نه سؤال.
+die Beschreibung|die Beschreibungen|توصیف|Die Beschreibung passt.|توصیف درست است.
+die Bitte
+die Kopie|die Kopien|کپی|Ich brauche eine Kopie vom Pass.|یک کپی از گذرنامه لازم دارم.
+die Lösung|die Lösungen|راه‌حل|Es gibt immer eine Lösung.|همیشه راه‌حلی هست.
+die Neuigkeit|die Neuigkeiten|خبر تازه|Ich habe eine Neuigkeit!|یک خبر تازه دارم!
+die Notiz|die Notizen|یادداشت|Ich mache mir eine Notiz.|یادداشت برمی‌دارم.
+das Paar|die Paare|جفت|Ein Paar Schuhe kostet fünfzig Euro.|یک جفت کفش پنجاه یورو است.
+Platz haben|er hat Platz, hat Platz gehabt|جا داشتن|Im Schrank habe ich keinen Platz.|توی کمد جا ندارم.
+die Situation|die Situationen|موقعیت|Die Situation ist komisch.|موقعیت عجیبی است.
+die Veranstaltung|die Veranstaltungen|برنامه، رویداد|Die Veranstaltung ist kostenlos.|این برنامه رایگان است.
+die Vermutung|die Vermutungen|حدس|Das ist nur eine Vermutung.|این فقط یک حدس است.
+der Vorschlag
+die Wegbeschreibung|die Wegbeschreibungen|توضیح مسیر|Danke für die Wegbeschreibung!|ممنون که مسیر را توضیح دادی!
+@w فعل‌ها
+anprobieren|er probiert an, hat anprobiert|پرو کردن|Darf ich das Kleid anprobieren?|می‌توانم لباس را پرو کنم؟
+anstoßen|er stößt an, hat angestoßen|لیوان به هم زدن، به سلامتی نوشیدن|Wir stoßen auf dich an!|به سلامتی تو!
+aufpassen
+ausführen|er führt aus, hat ausgeführt|اجرا کردن|Der Computer führt das Programm aus.|کامپیوتر برنامه را اجرا می‌کند.
+bedeuten
+bringen
+klicken|er klickt, hat geklickt|کلیک کردن|Klicken Sie auf den Link.|روی پیوند کلیک کنید.
+eingeben|er gibt ein, hat eingegeben|وارد کردن (رمز، متن)|Geben Sie das Passwort ein.|رمز را وارد کنید.
+einladen
+entschuldigen|er entschuldigt, hat entschuldigt|بخشیدن، عذر پذیرفتن|Entschuldigen Sie bitte!|لطفاً ببخشید!
+festhalten|er hält fest, hat festgehalten|محکم گرفتن|Halt dich fest!|خودت را محکم بگیر!
+helfen
+holen|er holt, hat geholt|رفتن و آوردن|Ich hole schnell Brot.|زود می‌روم نان می‌گیرم.
+kopieren|er kopiert, hat kopiert|کپی کردن|Kopierst du mir die Seite?|این صفحه را برایم کپی می‌کنی؟
+lächeln|er lächelt, hat gelächelt|لبخند زدن|Das Baby lächelt.|نوزاد لبخند می‌زند.
+mailen|er mailt, hat gemailt|ایمیل زدن|Ich maile dir das Foto.|عکس را برایت ایمیل می‌کنم.
+sagen|er sagt, hat gesagt|گفتن|Was hast du gesagt?|چی گفتی؟
+träumen|er träumt, hat geträumt|خواب دیدن، رؤیا داشتن|Ich träume von einem Haus am Meer.|رؤیای خانه‌ای کنار دریا دارم.
+vermuten|er vermutet, hat vermutet|حدس زدن|Ich vermute, er kommt später.|حدس می‌زنم دیرتر می‌آید.
+versuchen
+warten
+@w صفت‌ها و قیدها
+fertig
+herzlich||صمیمانه، گرم|Herzliche Grüße aus Hamburg!|سلام گرم از هامبورگ!
+höflich
+klasse||معرکه|Das ist klasse!|این معرکه است!
+kulturell||فرهنگی|Die Stadt bietet kulturell viel.|شهر از نظر فرهنگی پربار است.
+kurz||کوتاه|Der Rock ist zu kurz.|دامن زیادی کوتاه است.
+langsam
+nass
+passend||مناسب، جور|Ich suche die passende Jacke.|دنبال یک کت مناسبم.
+professionell||حرفه‌ای (صفت)|Das Foto sieht professionell aus.|عکس حرفه‌ای به نظر می‌رسد.
+sauber
+vorsichtig
+später||دیرتر، بعداً|Bis später!|تا بعد!
+mal||یه لحظه، یه (کلمهٔ خودمانی‌ساز)|Komm mal her!|یه لحظه بیا اینجا!
+doch||چرا (در جواب نفی)، خب|Doch, ich komme!|چرا، می‌آیم!
+bis||تا|Bis morgen!|تا فردا!
+ein paar||چند تا|Ich habe ein paar Fragen.|چند تا سؤال دارم.

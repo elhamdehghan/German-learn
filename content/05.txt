@@ -1,4 +1,8 @@
 @lesson 5|A1|Spiel und Spaß|بازی و سرگرمی|از ورزش و سرگرمی‌هات بگو و تعریف کن دیروز چی کار کردی|Münster
+@section alltag|alltag|حس‌ها و حرف‌های روزمره|می‌گویی چه حسی داری و مثل خود آلمانی‌ها قبول یا رد می‌کنی.|w3,a,s
+@section dialog|dialog|بعد از مسابقه|از سرگرمی‌هایت می‌گویی و تعریف می‌کنی دیروز چه شد.|d,w1,w2
+@section grammatik|grammar|گرامر|با چهار قانون از امروز و دیروز می‌گویی: تغییر مصوت، فعل جداشدنی، پرفکت و {gern}.|g0,g1,g2,g3
+@section formular|form|ثبت‌نام باشگاه|ورزش‌ها را یاد می‌گیری و فرم عضویت یک باشگاه را کامل پر می‌کنی.|f,w0
 @w ورزش
 der Sport|(nur Singular)|ورزش|Ich mache dreimal pro Woche Sport.|هفته‌ای سه بار ورزش می‌کنم.
 die Mannschaft|die Mannschaften|تیم|Unsere Mannschaft hat gewonnen.|تیم ما برد.
@@ -13,7 +17,7 @@ reiten|er reitet, ist geritten|سوارکاری کردن|Meine Schwester reitet 
 das Ziel|die Ziele|هدف، خط پایان|Mein Ziel ist B1.|هدف من سطح B1 است.
 der Muskelkater|(nur Singular)|گرفتگی عضله بعد از ورزش|Ich habe Muskelkater in den Beinen.|پاهایم بعد از ورزش گرفته.
 gewinnen|er gewinnt, hat gewonnen|بردن، برنده شدن|Wer gewinnt heute?|امروز کی می‌برد؟
-@w سرگرمی و وقت آزاد
+@w سرگرمی
 die Freizeit|(nur Singular)|وقت آزاد|Was machst du in deiner Freizeit?|در وقت آزادت چه کار می‌کنی؟
 tanzen|er tanzt, hat getanzt|رقصیدن|Wir haben die ganze Nacht getanzt.|تمام شب رقصیدیم.
 Musik hören|er hört Musik, hat Musik gehört|موسیقی گوش دادن|Ich höre im Bus Musik.|در اتوبوس موسیقی گوش می‌دهم.
@@ -40,7 +44,7 @@ wissen|er weiß, hat gewusst|دانستن|Ich weiß es nicht.|نمی‌دانم.
 fahren|er fährt, ist gefahren|رفتن با وسیله، رانندگی کردن|Er fährt mit dem Bus.|او با اتوبوس می‌رود.
 passieren|es passiert, ist passiert|اتفاق افتادن|Was ist passiert?|چه اتفاقی افتاده؟
 schaffen|er schafft, hat geschafft|از پس کاری برآمدن|Du schaffst das!|از پسش برمی‌آیی!
-@w حس‌ها و کلمه‌های دیگر
+@w حس‌ها و توصیف
 glücklich||خوشحال، خوشبخت|Wir sind sehr glücklich.|ما خیلی خوشحالیم.
 zufrieden||راضی|Der Trainer ist zufrieden.|مربی راضی است.
 anstrengend||خسته‌کننده و پرزحمت|Der Tag war anstrengend.|روز پرزحمتی بود.
@@ -100,10 +104,10 @@ x type|Was hast du am Wochenende ___? (machen)|gemacht|آخر هفته چه کا
 x order|Gestern haben wir lange getanzt.|دیروز خیلی رقصیدیم.
 @g gern, lieber, nicht gern|دوست داشتن با gern
 p برای «از کاری خوشم می‌آید» لازم نیست فعل جدا بیاوری. فقط {gern} را بعد از فعل بگذار. برای ترجیح دادن {lieber} و برای دوست نداشتن {nicht gern} می‌آید.
-t درجه|مثال
-r + دوست دارم|Ich schwimme gern.
-r ++ ترجیح می‌دهم|Ich tanze lieber.
-r - دوست ندارم|Ich laufe nicht gern.
+t مثال|درجه
+r Ich schwimme gern.|+ دوست دارم
+r Ich tanze lieber.|++ ترجیح می‌دهم
+r Ich laufe nicht gern.|- دوست ندارم
 e Was machst du gern?|چه کاری را دوست داری؟
 x order|Ich spiele gern Schach.|شطرنج را دوست دارم.
 x gap|Ich trinke gern Tee, aber noch ___ Kaffee.|lieber|gern,gut,sehr|چای دوست دارم، ولی قهوه را بیشتر.|ترجیح: lieber
@@ -134,3 +138,19 @@ aufstehen|ˈaʊ̯fˌʃteːən|بیدار شدن
 die Stadt|ʃtat|شهر
 der Test|tɛst|آزمون
 anstrengend|ˈanˌʃtʁɛŋənt|پرزحمت
+@f Anmeldung im Sportverein|ثبت‌نام در باشگاه ورزشی
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Alter|سن|number
+l Sportart|رشته‌ی ورزشی|text
+l Trainingstag|روز تمرین|text
+l Uhrzeit|ساعت|text
+l Ziel|هدف|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Hallo, ich bin Tobias Lang und ich bin 24 Jahre alt. Ich spiele sehr gern Fußball. Am Dienstag um 18 Uhr habe ich Zeit für das Training. Mein Ziel: mehr Fitness. Meine Telefonnummer ist 0171 3920021 und meine E-Mail-Adresse ist tobias@example.com.|سلام، من توبیاس لانگ هستم و ۲۴ سال دارم. فوتبال خیلی دوست دارم. سه‌شنبه ساعت ۱۸ برای تمرین وقت دارم. هدفم آمادگی بدنی بیشتر است. شماره تلفنم {0171 3920021} و ایمیلم {tobias@example.com} است.
+v Tobias|Lang|24|Fußball|Dienstag|18 Uhr|mehr Fitness|0171 3920021|tobias@example.com
+p Hi, mein Name ist Parisa Moradi. Früher habe ich Tennis gespielt, aber jetzt spiele ich lieber Volleyball. Ich bin 31 Jahre alt. Am Montag arbeite ich lange, aber am Donnerstag um 19 Uhr kann ich trainieren. Mein Ziel ist einfach: neue Freunde! Meine E-Mail-Adresse ist parisa@example.com, mein Handy ist 0171 3920022.|سلام، نام من پریسا مرادی است. قبلاً تنیس بازی می‌کردم، ولی حالا والیبال را ترجیح می‌دهم. ۳۱ سال دارم. دوشنبه تا دیر کار می‌کنم، ولی پنجشنبه ساعت ۱۹ می‌توانم تمرین کنم. هدفم ساده است: دوست‌های جدید! ایمیلم {parisa@example.com} و موبایلم {0171 3920022} است.
+v Parisa|Moradi|31|Volleyball|Donnerstag|19 Uhr|neue Freunde|0171 3920022|parisa@example.com
+p Guten Tag, ich heiße Florian Beck. Ich bin 45 Jahre alt und sitze den ganzen Tag im Büro. Mein Arzt hat gesagt: Sport ist wichtig! Laufen finde ich langweilig, also möchte ich Yoga machen. Der Kurs fängt am Samstag um 10 Uhr an, das passt mir gut. Ich habe nur ein Ziel, und das heißt weniger Stress. Meine Telefonnummer ist 0171 3920023, meine E-Mail-Adresse ist florian@example.com.|روز بخیر، اسم من فلوریان بک است. ۴۵ سال دارم و تمام روز در دفتر می‌نشینم. دکترم گفته ورزش مهم است! دویدن به نظرم خسته‌کننده است، پس می‌خواهم یوگا کار کنم. کلاس شنبه ساعت ۱۰ شروع می‌شود که برایم خوب است. فقط یک هدف دارم: استرس کمتر. شماره تلفنم {0171 3920023} و ایمیلم {florian@example.com} است.
+v Florian|Beck|45|Yoga|Samstag|10 Uhr|weniger Stress|0171 3920023|florian@example.com

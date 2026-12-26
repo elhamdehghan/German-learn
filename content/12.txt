@@ -1,4 +1,8 @@
 @lesson 12|A2|Bankgeschichten und andere|ماجراهای بانکی و غیره|حساب باز کن، گم‌شدن کیف رو گزارش بده و قصه تعریف کن|Frankfurt am Main
+@section alltag|alltag|قصه‌ها و حرف‌های روزمره|قصه تعریف می‌کنی و اصطلاح‌های پول و تعجب را یاد می‌گیری.|w2,a,s
+@section dialog|dialog|کیف پول گم‌شده|گم شدن کیفت را به پلیس گزارش می‌دهی و می‌گویی چه شد.|d,w1,w3
+@section grammatik|grammar|گرامر|با سه قانون شرط می‌گذاری و قصه می‌گویی: {wenn}، پرتریتوم و {als}.|g0,g1,g2
+@section formular|form|فرم افتتاح حساب|کلمه‌های بانک را یاد می‌گیری و فرم باز کردن حساب را کامل پر می‌کنی.|f,w0
 @w در بانک
 die Bank|die Banken|بانک|Die Bank macht um neun auf.|بانک ساعت نه باز می‌شود.
 das Konto|die Konten|حساب بانکی|Ich möchte ein Konto eröffnen.|می‌خواهم حساب باز کنم.
@@ -14,7 +18,7 @@ sperren|er sperrt, hat gesperrt|مسدود کردن|Bitte sperren Sie meine Kart
 der Betrag|die Beträge|مبلغ|Geben Sie den Betrag ein.|مبلغ را وارد کنید.
 die Quittung|die Quittungen|رسید|Möchten Sie eine Quittung?|رسید می‌خواهید؟
 kostenlos||رایگان|Das Konto ist kostenlos.|این حساب رایگان است.
-@w پلیس و اشیای گم‌شده
+@w پلیس
 die Polizei|(nur Singular)|پلیس|Rufen Sie die Polizei!|به پلیس زنگ بزنید!
 der Dieb|die Diebe|دزد|Der Dieb war sehr schnell.|دزد خیلی سریع بود.
 stehlen|er stiehlt, hat gestohlen|دزدیدن|Jemand hat mein Rad gestohlen.|یکی دوچرخه‌ام را دزدیده.
@@ -41,7 +45,7 @@ arm||فقیر|Es war einmal ein armer Mann.|یکی بود یکی نبود، مر
 plötzlich||ناگهان|Plötzlich war es still.|ناگهان همه‌جا ساکت شد.
 komisch||عجیب|Das ist aber komisch.|چقدر عجیب!
 der Unterschied|die Unterschiede|تفاوت|Wo ist der Unterschied?|تفاوتش کجاست؟
-@w فعل‌ها و کلمه‌های کاربردی
+@w کلمه‌های کاربردی
 sich entschuldigen|er entschuldigt sich, hat sich entschuldigt|عذرخواهی کردن|Ich möchte mich entschuldigen.|می‌خواهم عذرخواهی کنم.
 sich bedanken|er bedankt sich, hat sich bedankt|تشکر کردن|Sie bedankt sich bei der Polizei.|او از پلیس تشکر می‌کند.
 sich verabschieden|er verabschiedet sich, hat sich verabschiedet|خداحافظی کردن|Wir müssen uns verabschieden.|باید خداحافظی کنیم.
@@ -83,10 +87,10 @@ x type|Er ___ nichts. (sagen, گذشته)|sagte|او چیزی نگفت.|ریشه
 x order|Es war einmal eine alte Hexe.|یکی بود یکی نبود، جادوگر پیری بود.
 @g als: einmal in der Vergangenheit|وقتی که (یک بار در گذشته)
 p برای یک اتفاق یا دوره‌ی **یک‌باره در گذشته** از {als} استفاده کن، نه {wenn}. فعل باز هم آخر می‌آید.
-t موقعیت|رابط
-r یک بار در گذشته|Als ich zehn war, ...
-r هر بار، تکراری|(Immer) wenn ich krank war, ...
-r حال یا آینده|Wenn ich komme, ...
+t رابط|موقعیت
+r Als ich zehn war, ...|یک بار در گذشته
+r (Immer) wenn ich krank war, ...|هر بار، تکراری
+r Wenn ich komme, ...|حال یا آینده
 x gap|___ ich klein war, wohnten wir in Isfahan.|Als|Wenn,Dass,Weil|وقتی بچه بودم، در اصفهان زندگی می‌کردیم.|یک دوره در گذشته: als
 x gap|Immer ___ ich Oma besuchte, gab es Kuchen.|wenn|als,dass,ob|هر بار که پیش مادربزرگ می‌رفتم، کیک بود.|تکرار: wenn
 x order|Als ich nach Hause kam, regnete es.|وقتی به خانه رسیدم، باران می‌آمد.
@@ -117,3 +121,22 @@ die Quittung|ˈkvɪtʊŋ|رسید
 das Märchen|ˈmɛːɐ̯çən|قصه
 der König|ˈkøːnɪç|پادشاه
 das Herz|hɛʁts|قلب
+@f Antrag auf Kontoeröffnung|درخواست افتتاح حساب
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Geburtsdatum|تاریخ تولد|text
+l Geburtsort|محل تولد|text
+l Beruf|شغل|text
+l Straße|خیابان|text
+l Hausnummer|شماره پلاک|number
+l Postleitzahl|کد پستی|number
+l Wohnort|محل سکونت|text
+l Erste Einzahlung|اولین واریز (یورو)|number
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, ich möchte ein Konto eröffnen. Mein Name ist Elena Navarro. Ich bin am 7. Juni 1995 in Sevilla geboren und arbeite als Köchin. Ich wohne in der Mainstraße 18 in 60311 Frankfurt. Ich möchte heute 200 Euro einzahlen. Meine Telefonnummer ist 0171 3920041, meine E-Mail-Adresse ist elena@example.com.|روز بخیر، می‌خواهم حساب باز کنم. نام من النا ناوارو است. متولد ۷ ژوئن ۱۹۹۵ در سویا هستم و آشپزم. در ماین‌اشتراسه ۱۸، کد پستی ۶۰۳۱۱ فرانکفورت زندگی می‌کنم. امروز می‌خواهم ۲۰۰ یورو واریز کنم. شماره تلفنم {0171 3920041} و ایمیلم {elena@example.com} است.
+v Elena|Navarro|7. Juni 1995|Sevilla|Köchin|Mainstraße|18|60311|Frankfurt|200|0171 3920041|elena@example.com
+p Guten Tag! Als ich nach Deutschland kam, hatte ich noch kein Konto. Jetzt brauche ich eins, weil ich als Krankenpfleger arbeite. Ich heiße Farhad Nouri und bin am 23. März 1990 in Isfahan geboren. Mein Wohnort ist Offenbach, die Postleitzahl ist 63065. Ich wohne in der Bergstraße, Hausnummer 9. Ich habe 150 Euro Bargeld dabei und möchte es einzahlen. Meine E-Mail-Adresse ist farhad@example.com, mein Handy ist 0171 3920042.|روز بخیر! وقتی به آلمان آمدم هنوز حساب نداشتم. حالا لازم دارم، چون پرستارم. اسم من فرهاد نوری است و متولد ۲۳ مارس ۱۹۹۰ در اصفهانم. محل سکونتم اوفنباخ و کد پستی ۶۳۰۶۵ است. در برگ‌اشتراسه پلاک ۹ زندگی می‌کنم. ۱۵۰ یورو پول نقد همراهم است و می‌خواهم واریزش کنم. ایمیلم {farhad@example.com} و موبایلم {0171 3920042} است.
+v Farhad|Nouri|23. März 1990|Isfahan|Krankenpfleger|Bergstraße|9|63065|Offenbach|150|0171 3920042|farhad@example.com
+p Hallo, mein Name ist Julia Lindner. Ich war lange bei einer anderen Bank, aber dort war die Karte nicht kostenlos. Ich wurde am 11. Oktober 1987 in Leipzig geboren, wohne aber seit zehn Jahren in Mainz. Meine Adresse ist Gartenstraße 45, 55116 Mainz. Von Beruf bin ich Architektin. Wenn das Konto fertig ist, möchte ich zuerst 1000 Euro einzahlen. Sie können mich unter 0171 3920043 anrufen oder mir eine E-Mail schreiben: julia@example.com.|سلام، نام من یولیا لیندنر است. مدت‌ها در بانک دیگری بودم، ولی کارتش رایگان نبود. ۱۱ اکتبر ۱۹۸۷ در لایپزیگ به دنیا آمدم، ولی ده سال است در ماینتس زندگی می‌کنم. نشانی‌ام گارتن‌اشتراسه ۴۵، کد پستی ۵۵۱۱۶ ماینتس است. شغلم معماری است. وقتی حساب آماده شد، می‌خواهم اول ۱۰۰۰ یورو واریز کنم. می‌توانید به {0171 3920043} زنگ بزنید یا ایمیل بدهید: {julia@example.com}.
+v Julia|Lindner|11. Oktober 1987|Leipzig|Architektin|Gartenstraße|45|55116|Mainz|1000|0171 3920043|julia@example.com

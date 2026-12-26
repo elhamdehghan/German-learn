@@ -53,6 +53,8 @@ export function checkTyped(given: string, answer: string, lenient: boolean): Ver
     return { ok: true, note: "به حروف بزرگ دقت کن: در آلمانی اسم‌ها با حرف بزرگ نوشته می‌شوند." }
   }
   if (fold(a) === fold(b)) return { ok: true, note: `شکل درستش با حروف آلمانی: {${answer}}` }
+  // hundert and einhundert are the same number, and so are tausend and eintausend.
+  if (/^(hundert|tausend)/.test(b) && fold(a) === `ein${fold(b)}`) return { ok: true, note: `کوتاه‌ترش هم درست است: {${answer}}` }
   // Leaving out the dots can make another word (schon, schön), so it isn't accepted as a typo.
   if (bare(a) === bare(b)) return { ok: false, note: `نقطه‌ها معنی را عوض می‌کنند: {${answer}}` }
   if (!lenient) return { ok: false }

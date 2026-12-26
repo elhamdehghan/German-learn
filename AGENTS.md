@@ -1,3 +1,5 @@
+Read the working agreement at the top of CLAUDE.md first: branches, approval, checks and what to ask about.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

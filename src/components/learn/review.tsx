@@ -6,14 +6,15 @@ import { useEffect, useState } from "react"
 import { BadgeStarIcon, ClockIcon, RefreshIcon, SparklesIcon } from "@/components/icons"
 import { AudioButton } from "@/components/learn/audio-button"
 import { Stats } from "@/components/learn/stats"
-import { GermanWord, Rich } from "@/components/learn/text"
+import { De, GermanWord, Rich } from "@/components/learn/text"
 import { Button } from "@/components/ui/button"
 import { EmptyState, EmptyStateActions, EmptyStateDescription, EmptyStateIcon, EmptyStateTitle } from "@/components/ui/empty-state"
 import { Skeleton } from "@/components/ui/skeleton"
 import { useNow } from "@/lib/learn/clock"
-import { type DictionaryWord, loadDictionary } from "@/lib/learn/course"
+import { type DictionaryWord, loadDictionary, loadVocabulary, stepHref, type Vocabulary } from "@/lib/learn/course"
 import { currentStep, dueWords, weakWords } from "@/lib/learn/progress"
 import { useProgress } from "@/lib/learn/store"
+import type { Word } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
 
 export function useDictionary() {
@@ -26,6 +27,18 @@ export function useDictionary() {
     }
   }, [])
   return words
+}
+
+export function useVocabulary() {
+  const [vocabulary, setVocabulary] = useState<Vocabulary | null>(null)
+  useEffect(() => {
+    let alive = true
+    loadVocabulary().then((data) => alive && setVocabulary(data)).catch(() => {})
+    return () => {
+      alive = false
+    }
+  }, [])
+  return vocabulary
 }
 
 export function Review() {
@@ -58,7 +71,7 @@ export function Review() {
           <EmptyStateDescription>هر کلمه‌ای که در درس‌ها یاد بگیری، چند روز بعد دقیقاً وقتی که داری فراموشش می‌کنی اینجا برمی‌گردد.</EmptyStateDescription>
           <EmptyStateActions>
             <Button asChild color="primary">
-              <Link href={step ? `/lernen/${step.lesson}/${step.key}` : "/"}>برو به درس</Link>
+              <Link href={step ? stepHref(step) : "/"}>برو به درس</Link>
             </Button>
           </EmptyStateActions>
         </EmptyState>
@@ -105,19 +118,31 @@ export function Review() {
   )
 }
 
-export function WordList({ words }: { words: DictionaryWord[] }) {
+/** `examples` adds the sample sentence of each word, for the page that teaches them. */
+export function WordList({ words, examples = false }: { words: Word[]; examples?: boolean }) {
   return (
     <ul className="divide-y divide-border-subtle rounded-xl border border-border bg-card">
       {words.map((word) => (
-        <li key={word.id} className="flex items-center gap-3 py-2 ps-4 pe-2">
-          <span className="flex min-w-0 flex-1 flex-col gap-0.5">
-            <span className="flex flex-wrap items-baseline gap-x-2">
-              <GermanWord de={word.de} className="font-semibold" />
-              {word.forms && <bdi lang="de" dir="ltr" className="text-sm text-muted-foreground">{word.forms}</bdi>}
+        <li key={word.id} className="flex flex-col py-2 ps-4 pe-2">
+          <div className="flex items-center gap-3">
+            <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+              <span className="flex flex-wrap items-baseline gap-x-2">
+                <GermanWord de={word.de} className="font-semibold" />
+                {word.forms && <bdi lang="de" dir="ltr" className="text-sm text-muted-foreground">{word.forms}</bdi>}
+              </span>
+              <span className="text-sm text-muted-foreground"><Rich>{word.fa}</Rich></span>
             </span>
-            <span className="text-sm text-muted-foreground"><Rich>{word.fa}</Rich></span>
-          </span>
-          <AudioButton clip={word.a} />
+            <AudioButton clip={word.a} />
+          </div>
+          {examples && (
+            <div className="flex items-center gap-3">
+              <div className="flex min-w-0 flex-1 flex-col gap-0.5 border-s-2 border-border ps-3">
+                <De className="self-start leading-snug">{word.ex}</De>
+                <p className="text-sm text-muted-foreground">{word.exFa}</p>
+              </div>
+              <AudioButton clip={word.ea} label="پخش جملهٔ نمونه" />
+            </div>
+          )}
         </li>
       ))}
     </ul>

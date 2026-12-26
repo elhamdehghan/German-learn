@@ -1,4 +1,8 @@
 @lesson 10|A2|Umziehen, ausziehen, einziehen|اسباب‌کشی|آگهی خونه رو بخون، با صاحبخونه حرف بزن و وسایلت رو بچین|Zürich
+@section alltag|alltag|روز اسباب‌کشی|وسیله‌ها را می‌چینی و جمله‌های هر روزه‌ی خانه را یاد می‌گیری.|w2,a,s
+@section dialog|dialog|بازدید خانه|اتاق‌ها را می‌بینی و از صاحبخانه درباره‌ی ودیعه و هزینه‌ها می‌پرسی.|d,w1,w3
+@section grammatik|grammar|گرامر|با چهار قانون خانه را توصیف می‌کنی: حرف اضافه‌ی دوحالته، صفت بدون آرتیکل، مال من و {sondern}.|g0,g1,g2,g3
+@section formular|form|فرم درخواست خانه|آگهی خانه را می‌فهمی و فرم مستأجر را برای صاحبخانه کامل پر می‌کنی.|f,w0
 @w آگهی خانه
 die Lage|die Lagen|موقعیت|Die Lage ist sehr zentral.|موقعیتش خیلی مرکزی است.
 das Viertel|die Viertel|محله|Das Viertel ist ruhig.|محله آرام است.
@@ -42,7 +46,7 @@ liegen|er liegt, hat gelegen|دراز بودن، قرار داشتن|Die Zeitung
 renovieren|er renoviert, hat renoviert|بازسازی کردن|Wir renovieren das Bad.|حمام را بازسازی می‌کنیم.
 teilen|er teilt, hat geteilt|تقسیم کردن، شریک شدن|Wir teilen die Küche.|آشپزخانه را شریکیم.
 klingeln|er klingelt, hat geklingelt|زنگ زدن (در، تلفن)|Es hat geklingelt!|زنگ زدند!
-@w جهت‌ها و توصیف
+@w جهت و توصیف
 der Norden|(nur Singular)|شمال|Hamburg liegt im Norden.|هامبورگ در شمال است.
 der Süden|(nur Singular)|جنوب|München liegt im Süden.|مونیخ در جنوب است.
 der Osten|(nur Singular)|شرق|Leipzig liegt im Osten.|لایپزیگ در شرق است.
@@ -122,3 +126,20 @@ die Steckdose|ˈʃtɛkˌdoːzə|پریز
 das Erdgeschoss|ˈeːɐ̯tɡəˌʃɔs|همکف
 das Waschbecken|ˈvaʃˌbɛkn̩|روشویی
 der Aufzug|ˈaʊ̯fˌtsuːk|آسانسور
+@f Selbstauskunft für Mieter|فرم مشخصات مستأجر
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Familienstand|وضعیت تأهل|text
+l Beruf|شغل|text
+l Einkommen im Monat|درآمد ماهانه|number
+l Personen|تعداد نفرات|number
+l Haustiere|حیوان خانگی|text
+l Einzug|تاریخ ورود|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, mein Name ist Christina Huber. Ich bin ledig und arbeite als Ärztin. Ich verdiene 4200 Euro im Monat. Ich suche eine ruhige Wohnung für 1 Person. Haustiere habe ich keine. Ich kann am 1. Februar einziehen. Meine Telefonnummer ist 0171 3920037, meine E-Mail-Adresse ist christina@example.com.|روز بخیر، نام من کریستینا هوبر است. مجردم و پزشکم. ماهی ۴۲۰۰ یورو درآمد دارم. دنبال یک آپارتمان ساکت برای یک نفرم. حیوان خانگی ندارم. اول فوریه می‌توانم بیایم. شماره تلفنم {0171 3920037} و ایمیلم {christina@example.com} است.
+v Christina|Huber|ledig|Ärztin|4200|1|keine|1. Februar|0171 3920037|christina@example.com
+p Sehr geehrter Herr Meier, wir möchten Ihre Wohnung im Altbau gern mieten. Ich heiße Babak Hosseini, bin verheiratet und arbeite als Informatiker. Meine Frau studiert noch. Wir haben eine kleine Tochter, wir sind also 3 Personen. Mein Einkommen ist 3800 Euro im Monat. Zu unserer Familie gehört auch eine Katze, aber sie ist sehr ruhig. Unser alter Mietvertrag endet bald, deshalb möchten wir am 15. März einziehen. Sie erreichen mich unter 0171 3920038 oder babak@example.com.|آقای مایر محترم، ما مایلیم آپارتمان شما در ساختمان قدیمی را اجاره کنیم. اسم من بابک حسینی است، متأهلم و متخصص کامپیوترم. همسرم هنوز درس می‌خواند. یک دختر کوچک داریم، پس سه نفریم. درآمدم ماهی ۳۸۰۰ یورو است. یک گربه هم عضو خانواده‌ی ماست، ولی خیلی آرام است. قرارداد قبلی‌مان به‌زودی تمام می‌شود، برای همین می‌خواهیم ۱۵ مارس بیاییم. شماره‌ام {0171 3920038} و ایمیلم {babak@example.com} است.
+v Babak|Hosseini|verheiratet|Informatiker|3800|3|Katze|15. März|0171 3920038|babak@example.com
+p Guten Tag, ich habe Ihre Anzeige gelesen. Die Lage ist perfekt, denn ich arbeite im gleichen Viertel als Lehrerin. Mein Name ist Petra Sommer. Früher war ich verheiratet, jetzt bin ich geschieden. Ich habe einen Sohn, er wohnt bei mir. Die Wohnung ist also für 2 Personen. Im Monat verdiene ich 3500 Euro. Wir haben einen Hund, ist das ein Problem? Im Juni bin ich noch im Ausland, aber am 1. Juli kann ich einziehen. Meine E-Mail-Adresse ist petra@example.com und meine Telefonnummer ist 0171 3920039.|روز بخیر، آگهی‌تان را خواندم. موقعیتش عالی است، چون در همان محله معلمم. نام من پترا زومر است. قبلاً متأهل بودم، حالا طلاق گرفته‌ام. یک پسر دارم که پیش من زندگی می‌کند. پس خانه برای دو نفر است. ماهی ۳۵۰۰ یورو درآمد دارم. یک سگ داریم، مشکلی هست؟ ژوئن هنوز خارج از کشورم، ولی اول ژوئیه می‌توانم بیایم. ایمیلم {petra@example.com} و شماره تلفنم {0171 3920039} است.
+v Petra|Sommer|geschieden|Lehrerin|3500|2|Hund|1. Juli|0171 3920039|petra@example.com

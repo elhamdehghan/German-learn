@@ -1,16 +1,17 @@
 import outlineJson from "@/content/generated/outline.json"
+import { indexNouns, type NounIndex } from "./nouns"
 import type { Lesson, LessonOutline, Step, StepKind, Word } from "./types"
 
 export const outline = outlineJson as LessonOutline[]
 
-const KIND_TITLE: Record<Exclude<StepKind, "words" | "grammar">, string> = {
+const KIND_TITLE: Record<Exclude<StepKind, "words" | "grammar" | "form">, string> = {
   dialog: "گفت‌وگو",
   alltag: "حرف‌های روزمره",
   sound: "تلفظ",
   exam: "آزمون درس",
 }
 
-/** The stops of one lesson, in travel order: new words and theory take turns. */
+/** The stops of one lesson, in travel order: its sections, or else new words and theory in turns. */
 export function stepsOf(lesson: LessonOutline): Step[] {
   const n = lesson.n
   const step = (kind: StepKind, key: string, index: number, title: string): Step => ({
@@ -21,6 +22,10 @@ export function stepsOf(lesson: LessonOutline): Step[] {
     index,
     title,
   })
+  const exam = step("exam", "x", 0, KIND_TITLE.exam)
+  if (lesson.sections) {
+    return [...lesson.sections.map((s, i) => ({ ...step(s.kind, s.key, i, s.title), parts: s.parts, goal: s.goal })), exam]
+  }
   const words = lesson.words.map((group, i) => step("words", `w${i}`, i, group.title))
   const grammar = lesson.grammar.map((topic, i) => step("grammar", `g${i}`, i, topic.fa))
   const steps = [
@@ -35,7 +40,7 @@ export function stepsOf(lesson: LessonOutline): Step[] {
     words[3],
     grammar[3],
     step("sound", "s", 0, `${KIND_TITLE.sound}: {${lesson.sound}}`),
-    step("exam", "x", 0, KIND_TITLE.exam),
+    exam,
   ]
   return steps.filter((s): s is Step => Boolean(s))
 }
@@ -43,6 +48,11 @@ export function stepsOf(lesson: LessonOutline): Step[] {
 export const course: Step[] = outline.flatMap(stepsOf)
 export const lessonOutline = (n: number) => outline.find((lesson) => lesson.n === n)
 export const findStep = (id: string) => course.find((step) => step.id === id)
+export const stepHref = (step: Step) => `/lernen/${step.lesson}/${step.key}`
+/** The questions of a stop; a section has a page to read in front of them. */
+export const practiceHref = (step: Step) => (step.parts ? `${stepHref(step)}/ueben` : stepHref(step))
+/** Where lesson n starts. */
+export const lessonHref = (n: number) => stepHref(course.find((step) => step.lesson === n) ?? course[0])
 export const lineOf = (lesson: Pick<LessonOutline, "level">) => (lesson.level === "A1" ? "U1" : "U2")
 
 const loaders: Record<number, () => Promise<{ default: unknown }>> = {
@@ -73,7 +83,31 @@ export async function loadLesson(n: number): Promise<Lesson> {
 
 export type DictionaryWord = Word & { n: number }
 
+/** Every word there is: those of the 18 lessons and those only the "لغت" tab has. */
 export async function loadDictionary(): Promise<DictionaryWord[]> {
   const data = await import("@/content/generated/dictionary.json")
   return data.default as DictionaryWord[]
+}
+
+export type VocabLesson = { n: number; groups: { title: string; words: DictionaryWord[] }[] }
+export type Vocabulary = { lessons: VocabLesson[]; all: DictionaryWord[]; index: NounIndex }
+
+export const VOCAB_LESSONS = [1, 2, 3, 4, 5, 6, 7, 8] as const
+
+let vocabulary: Promise<Vocabulary> | null = null
+
+/** The word lists of the "لغت" tab, lesson by lesson and topic by topic. */
+export function loadVocabulary(): Promise<Vocabulary> {
+  vocabulary ??= Promise.all([loadDictionary(), import("@/content/generated/vocab.json")]).then(([dictionary, lists]) => {
+    const byId = new Map(dictionary.map((word) => [word.id, word]))
+    const lessons = lists.default.map(({ n, groups }) => ({
+      n,
+      groups: groups.map(({ title, ids }) => ({ title, words: ids.flatMap((id) => byId.get(id) ?? []) })),
+    }))
+    const all = lessons.flatMap((lesson) => lesson.groups.flatMap((group) => group.words))
+    return { lessons, all, index: indexNouns(all) }
+  })
+  // A failed download may be tried again.
+  vocabulary.catch(() => (vocabulary = null))
+  return vocabulary
 }

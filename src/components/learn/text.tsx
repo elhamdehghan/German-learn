@@ -1,6 +1,7 @@
 import type { ComponentProps, ReactNode } from "react"
 
-import type { Article } from "@/lib/learn/types"
+import { pluralParts } from "@/lib/learn/nouns"
+import type { Article, Word } from "@/lib/learn/types"
 import { cn } from "@/lib/utils"
 
 /** German text inside the Persian interface: own font, own direction, right pronunciation in screen readers. */
@@ -54,12 +55,13 @@ export function Auto({ children, className }: { children: string; className?: st
 export const articleTone: Record<Article, string> = {
   der: "bg-primary-subtle text-primary-subtle-foreground",
   die: "bg-pink-subtle text-pink-subtle-foreground",
-  das: "bg-orange-subtle text-orange-subtle-foreground",
+  das: "bg-success-subtle text-success-subtle-foreground",
 }
-const articleText: Record<Article, string> = {
+/** Only the text colour of a gender. */
+export const articleText: Record<Article, string> = {
   der: "text-primary-subtle-foreground",
   die: "text-pink-subtle-foreground",
-  das: "text-orange-subtle-foreground",
+  das: "text-success-subtle-foreground",
 }
 
 /** A German word with its article in the colour of its gender. */
@@ -69,6 +71,18 @@ export function GermanWord({ de, className }: { de: string; className?: string }
   return (
     <De className={className}>
       <span className={articleText[article[1] as Article]}>{article[1]}</span> {article[2]}
+    </De>
+  )
+}
+
+/** The plural with its article, and the letters that are new compared with the singular in bold. */
+export function PluralWord({ word, className }: { word: Word; className?: string }) {
+  return (
+    <De className={className}>
+      <span className={articleText.die}>die</span>{" "}
+      {pluralParts(word).map((part, i) =>
+        part.changed ? <strong key={i} className="font-bold text-foreground underline decoration-2 underline-offset-4">{part.text}</strong> : <span key={i}>{part.text}</span>,
+      )}
     </De>
   )
 }

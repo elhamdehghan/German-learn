@@ -1,0 +1,186 @@
+@w وسیله‌ها و فناوری
+die Technik|die Techniken|فناوری، تکنیک|Die Technik ist heute sehr modern.|فناوری امروز خیلی مدرن است.
+der Plattenspieler|die Plattenspieler|گرامافون|Opas Plattenspieler läuft noch.|گرامافون پدربزرگ هنوز کار می‌کند.
+die Schallplatte|die Schallplatten|صفحهٔ گرامافون|Diese Schallplatte ist von 1970.|این صفحه مال ۱۹۷۰ است.
+das Tablet|die Tablets|تبلت|Das Tablet liegt im Bett.|تبلت توی تخت است.
+die Rechenmaschine|die Rechenmaschinen|ماشین‌حساب قدیمی|Die Rechenmaschine steht im Museum.|ماشین‌حساب قدیمی در موزه است.
+das Navigationsgerät
+die Kamera
+die Diskette|die Disketten|دیسکت|Niemand benutzt noch Disketten.|دیگر کسی از دیسکت استفاده نمی‌کند.
+der Akku
+die Kassette|die Kassetten|نوار کاست|Die Kassette ist kaputt.|نوار خراب است.
+die Videokassette|die Videokassetten|نوار ویدئو
+die Musikkassette|die Musikkassetten|نوار موسیقی
+der USB-Stick|die USB-Sticks|فلش مموری|Der USB-Stick ist voll.|فلش پر است.
+der Computer
+der Laptop
+das Smartphone
+der Fotoapparat|die Fotoapparate|دوربین عکاسی|Der Fotoapparat macht tolle Bilder.|این دوربین عکس‌های عالی می‌گیرد.
+das Foto
+der MP3-Spieler|die MP3-Spieler|پخش‌کنندهٔ MP3|Mein MP3-Spieler ist klein.|پخش‌کنندهٔ من کوچک است.
+@w خانواده
+die Familie
+die Kleinfamilie|die Kleinfamilien|خانوادهٔ کم‌جمعیت|Wir sind eine Kleinfamilie.|ما یک خانوادهٔ کم‌جمعیتیم.
+die Patchworkfamilie|die Patchworkfamilien|خانوادهٔ ترکیبی|In einer Patchworkfamilie ist viel los.|در خانوادهٔ ترکیبی همیشه خبری هست.
+der Stammbaum|die Stammbäume|شجره‌نامه|Oma zeichnet einen Stammbaum.|مادربزرگ شجره‌نامه می‌کشد.
+das Mitglied|die Mitglieder|عضو|Der Verein hat hundert Mitglieder.|این انجمن صد عضو دارد.
+das Familienmitglied|die Familienmitglieder|عضو خانواده|Der Hund ist ein Familienmitglied.|سگ عضو خانواده است.
+der Partner|die Partner|شریک زندگی، همراه (مرد)|Ihr Partner kocht gern.|شریک زندگی‌اش آشپزی دوست دارد.
+die Partnerin|die Partnerinnen|شریک زندگی، همراه (زن)
+der Single|die Singles|مجرد|Er ist Single und zufrieden.|او مجرد و راضی است.
+die Eltern
+die Schwiegereltern|(nur Plural)|پدر و مادر همسر|Meine Schwiegereltern wohnen in Graz.|پدر و مادر همسرم در گراتس زندگی می‌کنند.
+der Vater
+die Mutter
+das Kind
+das Einzelkind|die Einzelkinder|تک‌فرزند|Ich bin ein Einzelkind.|من تک‌فرزندم.
+der Sohn
+die Tochter
+die Großeltern
+der Großvater|die Großväter|پدربزرگ|Mein Großvater erzählt gern.|پدربزرگم تعریف‌کردن را دوست دارد.
+die Großmutter|die Großmütter|مادربزرگ|Meine Großmutter backt Brot.|مادربزرگم نان می‌پزد.
+der Urgroßvater|die Urgroßväter|پدر پدربزرگ یا مادربزرگ
+die Urgroßmutter|die Urgroßmütter|مادر پدربزرگ یا مادربزرگ
+der Enkel|die Enkel|نوه (پسر)|Der Enkel besucht seine Oma.|نوه به دیدن مادربزرگش می‌رود.
+die Enkelin|die Enkelinnen|نوه (دختر)
+der Urenkel|die Urenkel|نتیجه (پسر)
+die Geschwister
+der Bruder
+die Schwester
+der Schwager|die Schwäger|برادر همسر، شوهر خواهر|Mein Schwager heißt Paul.|اسم شوهرخواهرم پاول است.
+die Schwägerin|die Schwägerinnen|خواهر همسر، زن برادر|Meine Schwägerin ist Ärztin.|زن‌برادرم پزشک است.
+der Onkel
+die Tante
+der Neffe|die Neffen|پسر خواهر یا برادر|Mein Neffe ist drei Jahre alt.|خواهرزاده‌ام سه سالش است.
+die Nichte|die Nichten|دختر خواهر یا برادر|Meine Nichte malt viel.|برادرزاده‌ام زیاد نقاشی می‌کشد.
+heiraten
+verheiratet
+unverheiratet||ازدواج‌نکرده|Mein Onkel ist unverheiratet.|عمویم ازدواج نکرده است.
+geschieden
+getrennt leben|er lebt getrennt, hat getrennt gelebt|جدا از هم زندگی کردن|Meine Eltern leben getrennt.|پدر و مادرم جدا زندگی می‌کنند.
+erziehen|er erzieht, hat erzogen|تربیت کردن|Sie erzieht zwei Kinder.|او دو بچه را بزرگ می‌کند.
+@w رستوران
+das Restaurant
+der Gast
+das Gericht|die Gerichte|غذا (در منو)|Dieses Gericht ist scharf.|این غذا تند است.
+das Menü|die Menüs|منو، غذای چندمرحله‌ای|Das Menü hat drei Gänge.|این منو سه مرحله دارد.
+die Vorspeise|die Vorspeisen|پیش‌غذا|Als Vorspeise nehme ich Suppe.|برای پیش‌غذا سوپ می‌خواهم.
+die Spezialität|die Spezialitäten|غذای مخصوص|Fisch ist hier die Spezialität.|غذای مخصوص اینجا ماهی است.
+das Wasser
+das Mineralwasser|die Mineralwasser|آب معدنی|Ein Mineralwasser, bitte.|یک آب معدنی لطفاً.
+die Kohlensäure|(nur Singular)|گاز نوشیدنی|Wasser ohne Kohlensäure, bitte.|آب بدون گاز لطفاً.
+die Cola|(nur Singular)|نوشابهٔ کولا|Die Cola ist eiskalt.|کولا یخِ یخ است.
+die Limonade|die Limonaden|لیموناد|Die Limonade schmeckt süß.|لیموناد شیرین است.
+der Alkohol|(nur Singular)|الکل|Ich trinke keinen Alkohol.|من الکل نمی‌نوشم.
+das Bier|die Biere|آبجو|Das Bier kommt aus Bayern.|این آبجو از بایرن می‌آید.
+der Wein|die Weine|شراب|Der Wein ist aus Italien.|این شراب ایتالیایی است.
+der Weißwein|die Weißweine|شراب سفید
+der Rotwein|die Rotweine|شراب قرمز
+der Salat
+die Suppe
+das Schnitzel|die Schnitzel|شنیسل|Das Schnitzel ist riesig.|این شنیسل خیلی بزرگ است.
+die Pommes frites|(nur Plural)|سیب‌زمینی سرخ‌کرده|Die Pommes frites sind heiß.|سیب‌زمینی‌ها داغ‌اند.
+das Rindfleisch|(nur Singular)|گوشت گاو|Das Rindfleisch kocht noch.|گوشت گاو هنوز دارد می‌پزد.
+der Burger|die Burger|همبرگر|Der Burger ist vegetarisch.|این همبرگر گیاهی است.
+der Fisch
+das Zanderfilet|die Zanderfilets|فیلهٔ ماهی سوف|Das Zanderfilet ist frisch.|فیلهٔ سوف تازه است.
+die Kartoffel
+das Dessert|die Desserts|دسر|Zum Dessert gibt es Eis.|برای دسر بستنی هست.
+die Sahne|(nur Singular)|خامه|Kuchen mit Sahne, bitte.|کیک با خامه لطفاً.
+das Eis
+der Apfelstrudel|die Apfelstrudel|اشترودل سیب|Der Apfelstrudel ist noch warm.|اشترودل هنوز گرم است.
+das Trinkgeld
+der Kellner
+die Kellnerin|die Kellnerinnen|پیشخدمت (زن)
+servieren|er serviert, hat serviert|سرو کردن|Er serviert die Suppe.|او سوپ را سرو می‌کند.
+bestellen
+zahlen
+kosten
+essen
+trinken
+vegetarisch||گیاهی (بدون گوشت)|Ich esse vegetarisch.|من غذای بدون گوشت می‌خورم.
+vegan||وگان|Ist der Kuchen vegan?|این کیک وگان است؟
+geöffnet||باز (مغازه)|Das Café ist bis zehn geöffnet.|کافه تا ساعت ده باز است.
+geschlossen||بسته، تعطیل|Am Montag ist geschlossen.|دوشنبه تعطیل است.
+@w روزهای هفته
+der Montag
+der Dienstag|die Dienstage|سه‌شنبه|Am Dienstag habe ich Kurs.|سه‌شنبه کلاس دارم.
+der Mittwoch
+der Donnerstag|die Donnerstage|پنج‌شنبه|Am Donnerstag kommt meine Mutter.|پنج‌شنبه مادرم می‌آید.
+der Freitag
+der Samstag
+der Sonnabend|die Sonnabende|شنبه (در شمال آلمان)|Am Sonnabend schlafe ich lange.|شنبه زیاد می‌خوابم.
+der Sonntag
+das Wochenende
+der Feiertag|die Feiertage|روز تعطیل رسمی|Morgen ist ein Feiertag.|فردا تعطیل رسمی است.
+der Ruhetag|die Ruhetage|روز تعطیلی (رستوران)|Montag ist unser Ruhetag.|دوشنبه‌ها تعطیلیم.
+@w آدم‌ها و چیزها
+der Mensch|die Menschen|انسان، آدم|Jeder Mensch macht Fehler.|هر آدمی اشتباه می‌کند.
+der Freund
+die Freundin
+der Junge|die Jungen|پسر، پسربچه|Der Junge spielt im Hof.|پسربچه در حیاط بازی می‌کند.
+das Mädchen|die Mädchen|دختر، دختربچه|Das Mädchen lacht laut.|دختربچه بلند می‌خندد.
+das Ding|die Dinge|چیز|Was ist das für ein Ding?|این دیگر چه چیزی است؟
+der Gegenstand|die Gegenstände|شیء|Der Gegenstand ist aus Holz.|این شیء چوبی است.
+das Patchwork|(nur Singular)|چهل‌تکه|Die Decke ist Patchwork.|این پتو چهل‌تکه است.
+die Kreditkarte|die Kreditkarten|کارت اعتباری|Ich zahle mit Kreditkarte.|با کارت اعتباری می‌پردازم.
+die Telefonkarte|die Telefonkarten|کارت تلفن|Früher hatte ich eine Telefonkarte.|قدیم‌ها کارت تلفن داشتم.
+die Postkarte|die Postkarten|کارت‌پستال|Sie schickt eine Postkarte aus Rom.|او از رم کارت‌پستال می‌فرستد.
+der Film|die Filme|فیلم|Der Film war traurig.|فیلم غمگین بود.
+der Alltag
+die Regel
+die Stadt
+die Musik|(nur Singular)|موسیقی|Die Musik ist zu laut.|موسیقی زیادی بلند است.
+die Bibliothek
+die Onleihe-Bibliothek|die Onleihe-Bibliotheken|کتابخانهٔ آنلاین
+@w فعل‌ها
+funktionieren
+brauchen
+bekommen
+benutzen
+leben|er lebt, hat gelebt|زندگی کردن، زنده بودن|Mein Opa lebt auf dem Land.|پدربزرگم در روستا زندگی می‌کند.
+erzählen|er erzählt, hat erzählt|تعریف کردن|Erzähl mir alles!|همه‌چیز را برایم تعریف کن!
+es gibt|es gibt, hat gegeben|وجود دارد|Hier gibt es viele Cafés.|اینجا کافه زیاد هست.
+kennen
+möchten|er möchte, hat gewollt|خواستن (مؤدبانه)|Ich möchte einen Tee.|یک چای می‌خواهم.
+haben
+hören|er hört, hat gehört|شنیدن، گوش دادن|Ich höre jeden Tag Radio.|هر روز رادیو گوش می‌کنم.
+lesen
+telefonieren
+gehen|er geht, ist gegangen|رفتن|Wir gehen nach Hause.|می‌رویم خانه.
+glauben
+öffnen
+schließen
+nehmen
+@w صفت‌ها
+modern
+altmodisch
+normal||عادی|Das ist ganz normal.|این کاملاً عادی است.
+natürlich||طبیعی، البته|Natürlich helfe ich dir.|البته که کمکت می‌کنم.
+unmöglich||غیرممکن|Das ist leider unmöglich.|متأسفانه این غیرممکن است.
+traditionell||سنتی|Wir feiern traditionell.|ما سنتی جشن می‌گیریم.
+ziemlich||نسبتاً، تا حد زیادی|Es ist ziemlich spät.|نسبتاً دیر است.
+relativ||به‌نسبت|Die Miete ist relativ hoch.|اجاره به‌نسبت بالاست.
+spät||دیر|Ich komme zu spät.|دیر می‌رسم.
+getrennt||جدا، جداگانه|Zahlen Sie getrennt?|جدا حساب می‌کنید؟
+klein
+@w قیدها و کلمه‌های کوچک
+allein
+heute
+früher
+nur||فقط|Ich habe nur fünf Euro.|فقط پنج یورو دارم.
+sogar
+mehr||بیشتر|Ich möchte mehr Zeit.|وقت بیشتری می‌خواهم.
+wenig||کم|Wir haben wenig Geld.|پول کمی داریم.
+viel
+alles||همه‌چیز|Alles ist gut.|همه‌چیز خوب است.
+Wer?||چه کسی؟|Wer ist das?|این کیست؟
+Was?||چه چیزی؟|Was ist das?|این چیست؟
+Wen?||چه کسی را؟|Wen kennst du hier?|اینجا چه کسی را می‌شناسی؟
+Wann?||کی؟ چه وقت؟|Wann kommt der Bus?|اتوبوس کی می‌آید؟
+mit||با|Kaffee mit Milch, bitte.|قهوه با شیر لطفاً.
+ohne||بدون|Tee ohne Zucker, bitte.|چای بدون شکر لطفاً.
+am||در (روز)|Am Freitag habe ich frei.|جمعه تعطیلم.
+um||در ساعتِ|Um acht Uhr essen wir.|ساعت هشت غذا می‌خوریم.
+von||از، مالِ|Das ist das Auto von Lena.|این ماشین لناست.
+einen Artikel schreiben|er schreibt einen Artikel, hat einen Artikel geschrieben|مقاله نوشتن|Sie schreibt einen Artikel über Tee.|او مقاله‌ای دربارهٔ چای می‌نویسد.

@@ -1,4 +1,8 @@
 @lesson 4|A1|Wirtschaft trifft Kultur|کار و فرهنگ|از شغل و برنامه‌هات بگو، قرار بذار و بگو چی می‌تونی و چی باید انجام بدی|Schwäbisch Hall
+@section alltag|alltag|وقت آزاد و حرف‌های روزمره|از برنامه‌ی وقت آزادت می‌گویی و جمله‌های کوتاه محل کار را یاد می‌گیری.|w3,a,s
+@section dialog|dialog|قرار کاری|شغلت را می‌گویی و با همکارت سر یک وقت برای جلسه توافق می‌کنی.|d,w0,w1
+@section grammatik|grammar|گرامر|با سه قانون می‌گویی چه می‌توانی و چه باید بکنی: فعل‌های مودال، جای فعل و تاریخ.|g0,g1,g2
+@section formular|form|فرم وقت ملاقات|ماه‌ها و تاریخ را یاد می‌گیری و یک فرم درخواست وقت را کامل پر می‌کنی.|f,w2
 @w شغل‌ها
 der Beruf|die Berufe|شغل، حرفه|Was sind Sie von Beruf?|شغلتان چیست؟
 der Arzt|die Ärzte|پزشک مرد|Der Arzt hat heute keine Zeit.|دکتر امروز وقت ندارد.
@@ -125,3 +129,19 @@ der Winter|ˈvɪntɐ|زمستان
 der Koch|kɔx|آشپز
 dürfen|ˈdʏʁfn̩|اجازه داشتن
 die Uhr|uːɐ̯|ساعت
+@f Terminanfrage|درخواست وقت ملاقات
+l Name|نام|text
+l Beruf|شغل|text
+l Unternehmen|شرکت|text
+l Datum|تاریخ|text
+l Uhrzeit|ساعت|text
+l Dauer|مدت|text
+l Ort|محل|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, mein Name ist Lea Brandt. Ich bin Webentwicklerin und arbeite für das Unternehmen Webwerk. Ich möchte Sie gern treffen. Können Sie am 3. März um 10 Uhr? Die Besprechung dauert eine Stunde. Wir können uns im Büro treffen. Meine Telefonnummer ist 0171 3920017, meine E-Mail-Adresse ist lea@example.com.|روز بخیر، نام من لئا برانت است. توسعه‌دهنده‌ی وب هستم و برای شرکت وب‌ورک کار می‌کنم. دوست دارم شما را ببینم. ۳ مارس ساعت ۱۰ می‌توانید؟ جلسه یک ساعت طول می‌کشد. می‌توانیم در دفتر همدیگر را ببینیم. شماره تلفنم {0171 3920017} و ایمیلم {lea@example.com} است.
+v Lea Brandt|Webentwicklerin|Webwerk|3. März|10 Uhr|eine Stunde|Büro|0171 3920017|lea@example.com
+p Hallo, ich heiße Daniel Moser und bin Architekt. Mein Unternehmen heißt Hausplan. Im Juni habe ich Urlaub, aber am 15. Juli kann ich kommen. Um 14 Uhr passt es gut. Ich brauche nur 30 Minuten. Können wir in der Filiale sprechen? Mein Handy: 0171 3920018. Meine E-Mail-Adresse: daniel@example.com.|سلام، اسم من دانیل موزر است و معمارم. اسم شرکتم هاوس‌پلان است. ژوئن مرخصی‌ام، ولی ۱۵ ژوئیه می‌توانم بیایم. ساعت ۱۴ خوب است. فقط ۳۰ دقیقه لازم دارم. می‌شود در شعبه حرف بزنیم؟ موبایلم {0171 3920018} و ایمیلم {daniel@example.com} است.
+v Daniel Moser|Architekt|Hausplan|15. Juli|14 Uhr|30 Minuten|Filiale|0171 3920018|daniel@example.com
+p Guten Tag! Hier ist Shirin Navid. Ich arbeite als Köchin beim Unternehmen Gutessen. Wir müssen über das Sommerfest sprechen. Vormittags muss ich kochen, aber um 16 Uhr kann ich. Geht es am 21. Mai? Wir brauchen zwei Stunden. Kommen Sie bitte ins Restaurant. Meine E-Mail-Adresse ist shirin@example.com und meine Telefonnummer ist 0171 3920019.|روز بخیر! من شیرین نوید هستم. در شرکت گوت‌اسن آشپزم. باید درباره‌ی جشن تابستانی حرف بزنیم. پیش از ظهرها باید آشپزی کنم، ولی ساعت ۱۶ می‌توانم. ۲۱ مه می‌شود؟ دو ساعت لازم داریم. لطفاً به رستوران بیایید. ایمیلم {shirin@example.com} و شماره تلفنم {0171 3920019} است.
+v Shirin Navid|Köchin|Gutessen|21. Mai|16 Uhr|zwei Stunden|Restaurant|0171 3920019|shirin@example.com

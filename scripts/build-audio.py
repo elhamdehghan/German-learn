@@ -40,9 +40,16 @@ SPOKEN = [
     ("1932", "neunzehnhundertzweiunddreißig"),
     ("8.15 Uhr", "acht Uhr fünfzehn"),
     ("dem 18. Jahrhundert", "dem achtzehnten Jahrhundert"),
+    ("ist 030", "ist null drei null"),
+    ("von 1970", "von neunzehnhundertsiebzig"),
+    ("USB", "Uh Es Beh"),
+    ("USA", "Uh Es Ah"),
+    ("MP3", "Em Peh drei"),
+    ("TV-", "Teh Vau "),
     ("B1", "Beh eins"),
     ("WG", "Weh Geh"),
     ("O’zapft", "Ohzapft"),
+    ("Theater", "Teahter"),  # the voice says "Titer" otherwise
 ]
 
 ONES = ("null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn "
@@ -74,6 +81,7 @@ def spoken(text: str) -> str:
 
 def plain(text: str) -> str:
     """Letters only, numbers as words, so a transcript can be compared with the script."""
+    text = re.sub(r"(?<=\d)\.(?=\d{3})", "", text)  # Whisper writes 40.000
     text = re.sub(r"\d+", lambda m: number(int(m[0])), text)
     return "".join(c for c in text.lower().replace("ß", "ss") if c.isalpha())
 
