@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation"
 import { useCallback, useState } from "react"
 
 import { useNow } from "@/lib/learn/clock"
-import { lessonOutline, lineOf, loadLesson, outline } from "@/lib/learn/course"
+import { lessonHref, lessonOutline, lineOf, loadLesson, outline } from "@/lib/learn/course"
 import { applySession, applySkip, isLessonDone, streak } from "@/lib/learn/progress"
 import { examItems, seeded } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
@@ -45,7 +45,7 @@ export function SkipSession({ target }: { target: number }) {
         xp={passed ? 20 : 5}
         streak={streak(progress, now)}
         weakTopics={outcome.weakTopics}
-        next={{ href: `/lernen/${target}/w0`, label: `شروع درس ${target.toLocaleString("fa-IR")}` }}
+        next={{ href: lessonHref(target), label: `شروع درس ${target.toLocaleString("fa-IR")}` }}
         onRetry={() => {
           setOutcome(null)
           session.again()
@@ -55,7 +55,7 @@ export function SkipSession({ target }: { target: number }) {
   }
   if (!session.items) return <SessionLoading />
   if (session.items.length === 0) {
-    return <SessionNotice title="این درس همین حالا باز است" text="لازم نیست آزمون پرش بدهی." href={`/lernen/${target}/w0`} action="برو به درس" />
+    return <SessionNotice title="این درس همین حالا باز است" text="لازم نیست آزمون پرش بدهی." href={lessonHref(target)} action="برو به درس" />
   }
 
   function onDone(result: Outcome) {

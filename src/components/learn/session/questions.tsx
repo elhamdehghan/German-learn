@@ -17,10 +17,10 @@ import { Ask, Footer, Screen } from "./frame"
 import { useAutoPlay } from "./teaching"
 
 /** `null` means it doesn't count: skipped speaking, or a match with slips.
- * `given` and `line` hold the answer itself, to show it again when the learner goes back. */
-export type Reply = { ok: boolean | null; note?: string; given?: string; line?: number[] }
-type Of<T extends Exercise["t"]> = Extract<Exercise, { t: T }>
-type Props<T extends Exercise["t"]> = { item: Of<T>; reply: Reply | null; onReply: (reply: Reply) => void }
+ * `given`, `line` and `fields` hold the answer itself, to show it again when the learner goes back. */
+export type Reply = { ok: boolean | null; title?: string; note?: string; given?: string; line?: number[]; fields?: string[] }
+export type Of<T extends Exercise["t"]> = Extract<Exercise, { t: T }>
+export type Props<T extends Exercise["t"]> = { item: Of<T>; reply: Reply | null; onReply: (reply: Reply) => void }
 
 type Mark = "correct" | "wrong" | "chosen" | undefined
 

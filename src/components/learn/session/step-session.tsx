@@ -4,9 +4,9 @@ import { useRouter } from "next/navigation"
 import { useCallback, useState } from "react"
 
 import { useNow } from "@/lib/learn/clock"
-import { course, findStep, lessonOutline, lineOf, loadLesson } from "@/lib/learn/course"
+import { course, findStep, lessonOutline, lineOf, loadLesson, stepHref } from "@/lib/learn/course"
 import { applySession, isStepDone, isStepOpen, streak } from "@/lib/learn/progress"
-import { buildSession, seeded } from "@/lib/learn/session"
+import { buildStep, seeded } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
 
 import { SessionLoading, SessionNotice } from "./loading"
@@ -27,8 +27,8 @@ export function StepSession({ id }: { id: string }) {
 
   const build = useCallback(
     async (seed: number) => {
-      const { lesson: n, kind, index } = findStep(id)!
-      return buildSession(await loadLesson(n), kind, index, seeded(seed))
+      const current = findStep(id)!
+      return buildStep(await loadLesson(current.lesson), current, seeded(seed), getProgress().words)
     },
     [id],
   )
@@ -89,7 +89,7 @@ export function StepSession({ id }: { id: string }) {
         streak={streak(progress, now)}
         weakTopics={done.outcome.weakTopics}
         missed={done.missed}
-        next={following && { href: `/lernen/${following.lesson}/${following.key}`, label: newCity ? `حرکت به سمت درس ${following.lesson.toLocaleString("fa-IR")}` : "ایستگاه بعدی" }}
+        next={following && { href: stepHref(following), label: newCity ? `حرکت به سمت درس ${following.lesson.toLocaleString("fa-IR")}` : "ایستگاه بعدی" }}
         onRetry={() => {
           setDone(null)
           session.again()
@@ -98,5 +98,5 @@ export function StepSession({ id }: { id: string }) {
     )
   }
   if (!session.items) return <SessionLoading />
-  return <Player key={session.run} items={session.items} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push("/")} />
+  return <Player key={session.run} items={session.items} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
 }

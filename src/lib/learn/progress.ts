@@ -1,4 +1,4 @@
-import { course, outline, stepsOf } from "./course"
+import { course, findStep, outline, stepsOf } from "./course"
 
 /** Everything that is saved about the learner. Kept in localStorage and, with an account, in Supabase. */
 export type WordState = {
@@ -96,7 +96,12 @@ export function applySkip(progress: Progress, n: number, now: number): Progress 
   return { ...progress, skipped }
 }
 
-export const isStepDone = (p: Progress, id: string) => Boolean(p.done[id] || p.skipped[id.split(".")[0]])
+/** Work from before a lesson had sections still counts: a section is done when all its parts were. */
+export function isStepDone(p: Progress, id: string): boolean {
+  const n = id.split(".")[0]
+  if (p.done[id] || p.skipped[n]) return true
+  return findStep(id)?.parts?.every((part) => p.done[`${n}.${part}`]) ?? false
+}
 export const isLessonDone = (p: Progress, n: number) => Boolean(p.skipped[n] || p.done[`${n}.x`])
 
 /** The first lesson is open; every other one opens when the lesson before it is done. */

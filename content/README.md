@@ -19,6 +19,12 @@ Fields are separated by `|`. In Persian text `{…}` stresses German and `**…*
 | `@d` | dialogue: title, scene; lines `f` or `m` (voice) with name, German, Persian; questions `q\|question\|answer\|wrong;wrong` |
 | `@a` | everyday phrases: German, Persian, when to use it |
 | `@s` | pronunciation: German title, tip; each line: word, IPA, Persian |
+| `@f` | form to fill in: German title, Persian title; `l` field: German, Persian, `text`/`number`/`tel`/`email`; `p` a person introducing themselves: German, Persian; `v` that person's values in field order. The first person is the filled-in sample, the others are practice |
+| `@section` | groups the parts of a lesson into one stop: key, kind (`alltag`, `dialog`, `grammar`, `form`), title, goal, parts |
+
+A lesson with `@section` lines shows those sections and the exam; without them every part is its own stop. Parts are
+`w0` to `w3` (word groups), `g0`… (grammar topics), `d`, `a`, `s` and `f`, and each one belongs to exactly one section.
+Only lesson 1 has sections so far.
 
 `scripts/build-content.mjs` names the file and line of anything that doesn't fit, such as a missing field, an
 option equal to the answer, or an Arabic ي or ك.
