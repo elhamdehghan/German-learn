@@ -4,7 +4,7 @@ import Link from "next/link"
 import { useState } from "react"
 
 import { CheckIcon, ChevronDownIcon, LockIcon, TrainIcon } from "@/components/icons"
-import { KIND_LABEL, LinePlate, StepIcon } from "@/components/learn/step-icon"
+import { LinePlate, StepIcon, stepLabel } from "@/components/learn/step-icon"
 import { De, Rich } from "@/components/learn/text"
 import { Button } from "@/components/ui/button"
 import { ControlSizeProvider } from "@/components/ui/control-size"
@@ -17,7 +17,7 @@ import {
   DrawerHeader,
   DrawerTitle,
 } from "@/components/ui/drawer"
-import { outline, stepsOf } from "@/lib/learn/course"
+import { outline, stepHref, stepsOf } from "@/lib/learn/course"
 import { currentStep, isLessonDone, isLessonOpen, isStepDone, lessonProgress, type Progress } from "@/lib/learn/progress"
 import type { LessonOutline } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
@@ -170,7 +170,7 @@ function Station({ lesson, line, progress, nextStep, expanded, last, onToggle, o
                 <span className="flex min-w-0 flex-1 flex-col">
                   <span className="text-sm leading-relaxed font-medium"><Rich>{step.title}</Rich></span>
                   <span className="text-xs font-normal text-muted-foreground">
-                    {KIND_LABEL[step.kind]}
+                    {stepLabel(step)}
                     {accuracy !== undefined && <> · دقت {formatNumber(Math.round(accuracy * 100))}٪</>}
                     {next && " · ایستگاه بعدی"}
                   </span>
@@ -182,7 +182,7 @@ function Station({ lesson, line, progress, nextStep, expanded, last, onToggle, o
             return (
               <li key={step.id}>
                 <Button asChild variant="ghost" color="default" className={cn(shape, "hover:bg-muted", next && "bg-primary-subtle", next && line === "U2" && "bg-violet-subtle")}>
-                  <Link href={`/lernen/${lesson.n}/${step.key}`}>{row}</Link>
+                  <Link href={stepHref(step)}>{row}</Link>
                 </Button>
               </li>
             )

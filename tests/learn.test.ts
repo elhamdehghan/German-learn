@@ -10,6 +10,7 @@ import {
   dueWords,
   emptyProgress,
   gradeWord,
+  isStepDone,
   isStepOpen,
   mergeProgress,
   parseProgress,
@@ -17,7 +18,7 @@ import {
   totalXp,
   xpOn,
 } from "@/lib/learn/progress"
-import { buildSession, examItems, isTeaching, reviewItems, seeded, tiles } from "@/lib/learn/session"
+import { buildSession, buildStep, examItems, isTeaching, reviewItems, seeded, tiles } from "@/lib/learn/session"
 import type { Item } from "@/lib/learn/types"
 
 const NOW = new Date(2026, 11, 25, 18).getTime()
@@ -55,7 +56,7 @@ describe("course", () => {
       const data = await loadLesson(lesson.n)
       for (const step of stepsOf(lesson)) {
         for (let seed = 1; seed <= 5; seed++) {
-          const items = buildSession(data, step.kind, step.index, seeded(seed * 97 + lesson.n))
+          const items = buildStep(data, step, seeded(seed * 97 + lesson.n))
           const questions = items.filter((item) => !isTeaching(item))
           expect(questions.length, step.id).toBeGreaterThanOrEqual(step.kind === "grammar" ? 3 : 6)
           items.forEach(assertSound)
@@ -63,6 +64,24 @@ describe("course", () => {
       }
       expect(examItems([data], 20, seeded(3))).toHaveLength(20)
     }
+  })
+
+  it("groups lesson 1 into four sections and an exam", async () => {
+    const steps = stepsOf(outline[0])
+    expect(steps.map((s) => s.key)).toEqual(["hallo", "kurs", "grammatik", "formular", "x"])
+    const lesson = await loadLesson(1)
+    const form = buildStep(lesson, steps[3], seeded(1)).at(-1)
+    expect(form?.t).toBe("form")
+    if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+  })
+
+  it("asks new words of a section before known ones", async () => {
+    const lesson = await loadLesson(1)
+    const step = stepsOf(outline[0])[1]
+    const all = [...lesson.words[2].items, ...lesson.words[3].items]
+    const known = Object.fromEntries(all.slice(0, 16).map((w) => [w.id, { b: 3, due: 0, at: 0, miss: 0 }]))
+    const asked = buildStep(lesson, step, seeded(4), known).flatMap((item) => ("wordId" in item && item.wordId ? [item.wordId] : []))
+    expect(new Set(asked)).toEqual(new Set(all.slice(16).map((w) => w.id)))
   })
 
   it("teaches every word of a group before the session ends", async () => {
@@ -120,8 +139,8 @@ describe("progress", () => {
     for (const step of stepsOf(outline[0])) expect(isStepOpen(p, step.id)).toBe(true)
     expect(isStepOpen(p, "2.w0")).toBe(false)
     expect(isStepOpen(p, "1.nope")).toBe(false)
-    p = finish(p, { stepId: "1.g0" })
-    expect(currentStep(p)?.id).toBe("1.w0")
+    p = finish(p, { stepId: "1.grammatik" })
+    expect(currentStep(p)?.id).toBe("1.hallo")
   })
 
   it("opens the next lesson with the exam, even with stops left out", () => {
@@ -137,6 +156,13 @@ describe("progress", () => {
     expect(isStepOpen(p, "2.d")).toBe(true)
     expect(isStepOpen(p, "5.g0")).toBe(true)
     expect(isStepOpen(p, "6.w0")).toBe(false)
+  })
+
+  it("keeps work done before lesson 1 had sections", () => {
+    let p = emptyProgress()
+    for (const key of ["g0", "g1"]) p = finish(p, { stepId: `1.${key}` })
+    expect(isStepDone(p, "1.grammatik")).toBe(false)
+    expect(isStepDone(finish(p, { stepId: "1.g2" }), "1.grammatik")).toBe(true)
   })
 
   it("spaces words out and brings missed ones back the same day", () => {

@@ -32,6 +32,7 @@ import {
   SpeakQuestion,
   TypeQuestion,
 } from "./questions"
+import { FormQuestion } from "./form-question"
 import { DialogScreen, ExplainScreen, PhraseScreen, SoundScreen, WordScreen } from "./teaching"
 
 export type Outcome = {
@@ -168,6 +169,7 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
           {item.t === "type" && <TypeQuestion item={item} {...shared} />}
           {item.t === "order" && <OrderQuestion item={item} {...shared} />}
           {item.t === "match" && <MatchQuestion item={item} {...shared} />}
+          {item.t === "form" && <FormQuestion item={item} {...shared} />}
           {item.t === "speak" && <SpeakQuestion item={item} {...shared} />}
         </div>
         {reply && !isTeaching(item) && <Feedback item={item as Exercise} reply={reply} praise={PRAISE[position % PRAISE.length]} onNext={next} />}
@@ -201,7 +203,7 @@ function Feedback({ item, reply, praise, onNext }: { item: Exercise; reply: Repl
       <div role="status" className="flex items-start gap-3">
         <Icon className="mt-0.5 size-6 shrink-0" />
         <div className="flex min-w-0 flex-1 flex-col gap-1 [&_bdi]:text-current [&_strong]:text-current">
-          <p className="text-lg leading-snug font-bold">{reply.ok === null ? "باشه، بریم بعدی" : reply.ok ? praise : "این دفعه نشد"}</p>
+          <p className="text-lg leading-snug font-bold">{reply.title ? reply.title : reply.ok === null ? "باشه، بریم بعدی" : reply.ok ? praise : "این دفعه نشد"}</p>
           {reply.note && <p className="leading-relaxed"><Rich>{reply.note}</Rich></p>}
           {solution && (reply.ok === false || item.t === "choice") && !(reply.note && item.t === "type") && (
             <p className="leading-relaxed">

@@ -7,7 +7,7 @@ import { LinePlate, StepIcon } from "@/components/learn/step-icon"
 import { De, Rich } from "@/components/learn/text"
 import { Button } from "@/components/ui/button"
 import { useNow } from "@/lib/learn/clock"
-import { course, lessonOutline, lineOf } from "@/lib/learn/course"
+import { course, lessonOutline, lineOf, stepHref } from "@/lib/learn/course"
 import { currentStep, lessonProgress, type Progress } from "@/lib/learn/progress"
 import { formatNumber } from "@/lib/persian"
 
@@ -43,7 +43,7 @@ export function Board({ progress }: { progress: Progress | null }) {
         </div>
         {step && (
           <Button asChild color="primary" fullWidth>
-            <Link href={`/lernen/${step.lesson}/${step.key}`}>
+            <Link href={stepHref(step)}>
               <StepIcon kind={step.kind} className="size-5" />
               <span className="min-w-0 truncate [&_bdi]:text-current"><Rich>{begun ? step.title : "سوار شو، از صفر شروع کنیم"}</Rich></span>
               <ChevronEndIcon className="size-5" />

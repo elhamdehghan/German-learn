@@ -58,6 +58,14 @@ function parse(file) {
       } else if (tag === "@s") {
         const [title, tip] = need(parts, 2)
         lesson.sound = { title, tip, items: [] }
+      } else if (tag === "@section") {
+        const [key, kind, title, goal, list] = need(parts, 5)
+        if (!["alltag", "dialog", "grammar", "form"].includes(kind)) fail("unknown kind of section")
+        lesson.sections ??= []
+        lesson.sections.push({ key, kind, title, goal, parts: list.split(",") })
+      } else if (tag === "@f") {
+        const [de, fa] = need(parts, 2)
+        lesson.form = { de, fa, labels: [], people: [] }
       } else if (tag !== "@a") fail("unknown section")
       return
     }
@@ -139,9 +147,38 @@ function parse(file) {
     } else if (mode === "@s") {
       const [de, ipa, fa] = need(line.split("|"), 3)
       lesson.sound.items.push({ de, ipa, fa, a: clip(de, "m"), a2: clip(de, "f") })
+    } else if (mode === "@f") {
+      const { labels, people } = lesson.form
+      const kind = line.slice(0, 2)
+      const rest = line.slice(2).split("|")
+      if (kind === "l ") {
+        const [de, fa, type] = need(rest, 3)
+        if (!["text", "number", "tel", "email"].includes(type)) fail("unknown kind of field")
+        labels.push({ de, fa, type })
+      } else if (kind === "p ") {
+        const [text, fa] = need(rest, 2)
+        people.push({ text, fa, values: [] })
+      } else if (kind === "v " && people.length) {
+        const person = people.at(-1)
+        person.values = need(rest, labels.length)
+        for (const value of rest) if (!person.text.includes(value)) fail(`"${value}" is not in the text`)
+      } else fail("unknown form line")
     }
   })
   if (lesson.words.length !== 4) problems.push(`${file} has ${lesson.words.length} word groups`)
+  if (lesson.form && (lesson.form.people.length < 2 || lesson.form.people.some((p) => !p.values.length))) {
+    problems.push(`${file} needs a sample form and one to fill in`)
+  }
+  if (lesson.sections) {
+    const have = [
+      ...lesson.words.map((_, i) => `w${i}`),
+      ...lesson.grammar.map((_, i) => `g${i}`),
+      ...["d", "a", "s"],
+      ...(lesson.form ? ["f"] : []),
+    ]
+    const used = lesson.sections.flatMap((s) => s.parts)
+    if ([...have].sort().join() !== [...used].sort().join()) problems.push(`${file} sections must use each of ${have} once`)
+  }
   if (!lesson.dialog || lesson.alltag.length < 5 || !lesson.sound) problems.push(`${file} is missing a section`)
   return lesson
 }
@@ -167,6 +204,7 @@ const outline = lessons.map((l) => ({
   grammar: l.grammar.map((g) => ({ de: g.de, fa: g.fa })),
   dialog: l.dialog.title,
   sound: l.sound.title,
+  ...(l.sections && { sections: l.sections }),
 }))
 const dictionary = lessons.flatMap((l) => l.words.flatMap((g) => g.items.map((w) => ({ ...w, n: l.n }))))
 

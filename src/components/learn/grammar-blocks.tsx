@@ -21,21 +21,23 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
               </aside>
             )
           case "t": {
-            const german = block.head.every((cell) => !/[\u0600-\u06FF]/.test(cell))
+            // Headed 1, 2, …: the first column is part of the sentence, not a label.
+            const positions = /^\d/.test(block.head[0])
+            // Every table is about German, so its columns run left to right, also with Persian in it.
             return (
-              <div key={i} dir={german ? "ltr" : "rtl"} className="overflow-hidden rounded-xl border border-border bg-card">
+              <div key={i} dir="ltr" className="overflow-hidden rounded-xl border border-border bg-card">
                 <Table>
                   <TableHeader>
                     <TableRow>
-                      {block.head.map((cell, c) => <TableHead key={c}><Auto>{cell}</Auto></TableHead>)}
+                      {block.head.map((cell, c) => <TableHead key={c}><span dir="auto"><Auto>{cell}</Auto></span></TableHead>)}
                     </TableRow>
                   </TableHeader>
                   <TableBody>
                     {block.rows.map((row, r) => (
                       <TableRow key={r}>
                         {row.map((cell, c) => (
-                          <TableCell key={c} className={c === 0 ? "text-muted-foreground" : "font-medium"}>
-                            <Auto>{cell}</Auto>
+                          <TableCell key={c} className={c === 0 && !positions ? "text-muted-foreground" : "font-medium"}>
+                            <span dir="auto"><Auto>{cell}</Auto></span>
                           </TableCell>
                         ))}
                       </TableRow>

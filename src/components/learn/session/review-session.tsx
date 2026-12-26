@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation"
 import { useState } from "react"
 
 import { useNow } from "@/lib/learn/clock"
-import { loadDictionary } from "@/lib/learn/course"
+import { lessonHref, loadDictionary } from "@/lib/learn/course"
 import { applySession, dueWords, streak, weakWords } from "@/lib/learn/progress"
 import { match, reviewItems, seeded, shuffle } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
@@ -62,7 +62,7 @@ export function ReviewSession() {
   }
   if (!session.items) return <SessionLoading />
   if (session.items.length === 0) {
-    return <SessionNotice title="هنوز کلمه‌ای برای مرور نداری" text="اولین درس را تمام کن تا کلمه‌هایش اینجا بیایند." href="/lernen/1/w0" action="شروع درس اول" />
+    return <SessionNotice title="هنوز کلمه‌ای برای مرور نداری" text="اولین درس را تمام کن تا کلمه‌هایش اینجا بیایند." href={lessonHref(1)} action="شروع درس اول" />
   }
   return (
     <Player
