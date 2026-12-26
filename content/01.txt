@@ -95,10 +95,10 @@ x type|Das ___ mein Lehrer. (sein)|ist|این معلم من است.|das مثل e
 x order|Bist du Student?|تو دانشجویی؟
 @g Wortstellung|جای فعل در جمله
 p قانون طلایی آلمانی: در جمله‌ی خبری فعل همیشه در **جایگاه دوم** است. در سؤال با کلمه‌ی پرسشی هم همین‌طور. فقط در سؤال بله/خیر فعل به **جایگاه اول** می‌آید.
-t نوع جمله|1|2|...
-r خبری|Ich|komme|aus Marokko.
-r سؤال با W|Woher|kommen|Sie?
-r بله/خیر|Kommen|Sie|aus Marokko?
+t 1|2|...|نوع جمله
+r Ich|komme|aus Marokko.|خبری
+r Woher|kommen|Sie?|سؤال با W
+r Kommen|Sie|aus Marokko?|بله/خیر
 n کلمه‌های پرسشی: {Wie?} چطور، {Wo?} کجا، {Woher?} از کجا.
 e Woher kommst du?|اهل کجایی؟
 e Wohnst du in Hamburg?|تو در هامبورگ زندگی می‌کنی؟

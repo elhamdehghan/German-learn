@@ -20,7 +20,9 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
                 <p><Rich>{block.text}</Rich></p>
               </aside>
             )
-          case "t":
+          case "t": {
+            // Headed 1, 2, …: the first column is part of the sentence, not a label.
+            const positions = /^\d/.test(block.head[0])
             // Every table is about German, so its columns run left to right, also with Persian in it.
             return (
               <div key={i} dir="ltr" className="overflow-hidden rounded-xl border border-border bg-card">
@@ -34,7 +36,7 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
                     {block.rows.map((row, r) => (
                       <TableRow key={r}>
                         {row.map((cell, c) => (
-                          <TableCell key={c} className={c === 0 ? "text-muted-foreground" : "font-medium"}>
+                          <TableCell key={c} className={c === 0 && !positions ? "text-muted-foreground" : "font-medium"}>
                             <span dir="auto"><Auto>{cell}</Auto></span>
                           </TableCell>
                         ))}
@@ -44,6 +46,7 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
                 </Table>
               </div>
             )
+          }
           case "e":
             return (
               <div key={i} className="flex items-center gap-3 border-s-2 border-primary ps-4">
