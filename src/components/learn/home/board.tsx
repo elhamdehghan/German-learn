@@ -7,19 +7,19 @@ import { LinePlate, StepIcon } from "@/components/learn/step-icon"
 import { De, Rich } from "@/components/learn/text"
 import { Button } from "@/components/ui/button"
 import { useNow } from "@/lib/learn/clock"
-import { course, lessonOutline, lineOf } from "@/lib/learn/course"
-import { currentStep, lessonProgress, type Progress } from "@/lib/learn/progress"
-import { formatNumber } from "@/lib/persian"
+import { course, lessonOutline, lineOf, practiceHref, stepHref } from "@/lib/learn/course"
+import { draftShare, isStepDone, lessonProgress, nextStep, type Progress } from "@/lib/learn/progress"
+import { formatNumber, formatPercent } from "@/lib/persian"
 
 /** Departure board of a German station; the next train is the next stop of the course. */
 export function Board({ progress }: { progress: Progress | null }) {
   const now = useNow()
-  const step = progress ? currentStep(progress) : course[0]
+  const { step, draft } = (progress ? nextStep(progress, now) : { step: course[0], draft: undefined }) ?? {}
   const lesson = step && lessonOutline(step.lesson)
   if (progress && !lesson) return <Terminus />
-  const upcoming = step ? course.slice(course.indexOf(step) + 1, course.indexOf(step) + 3) : []
+  const upcoming = step ? course.slice(course.indexOf(step) + 1).filter((s) => !progress || !isStepDone(progress, s.id)).slice(0, 2) : []
   const { done, total } = progress && lesson ? lessonProgress(progress, lesson.n) : { done: 0, total: 1 }
-  const begun = progress && Object.keys(progress.done).length + Object.keys(progress.skipped).length > 0
+  const begun = progress && Object.keys(progress.done).length + Object.keys(progress.skipped).length + Object.keys(progress.drafts).length > 0
 
   return (
     <section data-board aria-label="حرکت بعدی" className="flex flex-col gap-5 rounded-xl bg-inverse p-5 shadow-panel">
@@ -43,9 +43,9 @@ export function Board({ progress }: { progress: Progress | null }) {
         </div>
         {step && (
           <Button asChild color="primary" fullWidth>
-            <Link href={`/lernen/${step.lesson}/${step.key}`}>
+            <Link href={draft ? practiceHref(step) : stepHref(step)}>
               <StepIcon kind={step.kind} className="size-5" />
-              <span className="min-w-0 truncate [&_bdi]:text-current"><Rich>{begun ? step.title : "سوار شو، از صفر شروع کنیم"}</Rich></span>
+              <span className="min-w-0 truncate [&_bdi]:text-current"><Rich>{draft ? `ادامهٔ ${step.title}، ${formatPercent(draftShare(draft))}` : begun ? step.title : "سوار شو، از صفر شروع کنیم"}</Rich></span>
               <ChevronEndIcon className="size-5" />
             </Link>
           </Button>

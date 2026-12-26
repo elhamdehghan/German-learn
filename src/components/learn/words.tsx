@@ -18,10 +18,12 @@ import { Skeleton } from "@/components/ui/skeleton"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { type DictionaryWord, lessonOutline, VOCAB_LESSONS, type VocabLesson } from "@/lib/learn/course"
 import { clueOf, type NounIndex, pluralOf, type Shelf, shelves } from "@/lib/learn/nouns"
+import { useNow } from "@/lib/learn/clock"
+import { openDraft } from "@/lib/learn/progress"
 import { searchWords } from "@/lib/learn/search"
 import { useProgress } from "@/lib/learn/store"
 import type { Article } from "@/lib/learn/types"
-import { kindOf, NEW_WORDS, newWords, type WordKind, wordsOf } from "@/lib/learn/vocab"
+import { kindOf, NEW_WORDS, newWords, vocabDraft, type WordKind, wordsOf } from "@/lib/learn/vocab"
 import { formatNumber } from "@/lib/persian"
 import { cn } from "@/lib/utils"
 
@@ -150,6 +152,7 @@ function LessonCard({ lesson }: { lesson: VocabLesson }) {
   const words = wordsOf(lesson)
   const met = words.filter((word) => progress.words[word.id]).length
   const next = newWords(lesson, progress).length
+  const draft = openDraft(progress, vocabDraft(lesson.n, "neu"), useNow())
   return (
     <section className="flex flex-col gap-4 rounded-xl border border-border bg-card p-5 shadow-card">
       <div className="flex flex-col gap-1">
@@ -161,7 +164,7 @@ function LessonCard({ lesson }: { lesson: VocabLesson }) {
       <Progress aria-label="لغت‌های یادگرفتهٔ این درس" value={met} max={words.length} color={next ? "primary" : "success"} />
       <Button asChild color="primary" fullWidth>
         {next ? (
-          <Link href={`/wortschatz/${lesson.n}/neu`}>{formatNumber(next)} لغت تازه یاد بگیر</Link>
+          <Link href={`/wortschatz/${lesson.n}/neu`}>{draft ? "ادامهٔ لغت‌های تازه" : `${formatNumber(next)} لغت تازه یاد بگیر`}</Link>
         ) : (
           <Link href="/wiederholen">مرور لغت‌ها</Link>
         )}

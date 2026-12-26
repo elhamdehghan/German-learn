@@ -1,5 +1,6 @@
 import { clueOf, type NounIndex, pluralOf, wrongPlurals } from "./nouns"
-import type { Exercise, Grammar, GrammarExercise, Item, Lesson, Phrase, SoundItem, StepKind, Word } from "./types"
+import type { WordState } from "./progress"
+import type { Exercise, Grammar, GrammarExercise, Item, Lesson, Phrase, Sound, SoundItem, Step, StepKind, Word } from "./types"
 
 export type Rng = () => number
 
@@ -249,6 +250,9 @@ export function grammarItem(x: GrammarExercise, rng: Rng, topic?: string): Made 
   }
 }
 
+/** Easy to hard: choose, then build, then write from memory. */
+const effort = (item: Made) => (item.t === "choice" ? 0 : item.t === "order" ? 1 : 2)
+
 function grammarSession(grammar: Grammar, rng: Rng): Item[] {
   const own = grammar.exercises.map((x) => grammarItem(x, rng, grammar.fa)).filter(present)
   const examples = grammar.blocks.filter((b) => b.t === "e")
@@ -260,9 +264,7 @@ function grammarSession(grammar: Grammar, rng: Rng): Item[] {
   ]
     .filter(present)
     .slice(0, Math.max(0, 8 - own.length))
-  // Easy to hard: choose, then build, then write from memory.
-  const level = (item: Made) => (item.t === "choice" ? 0 : item.t === "order" ? 1 : 2)
-  return [{ t: "explain", grammar }, ...[...own, ...extra].sort((a, b) => level(a) - level(b))]
+  return [{ t: "explain", grammar }, ...[...own, ...extra].sort((a, b) => effort(a) - effort(b))]
 }
 
 function dialogSession(lesson: Lesson, rng: Rng): Item[] {
@@ -362,9 +364,8 @@ function alltagSession(lesson: Lesson, rng: Rng): Item[] {
   return items
 }
 
-function soundSession(lesson: Lesson, rng: Rng): Item[] {
-  const { sound } = lesson
-  const hear = (item: SoundItem, clip: string): Made => ({
+function hearSound(sound: Sound, item: SoundItem, clip: string, rng: Rng): Made {
+  return {
     t: "choice",
     ask: "کدوم رو شنیدی؟",
     audio: clip,
@@ -374,7 +375,12 @@ function soundSession(lesson: Lesson, rng: Rng): Item[] {
     })),
     answer: item.de,
     solution: `{${item.de}} [${item.ipa}] ${item.fa}`,
-  })
+  }
+}
+
+function soundSession(lesson: Lesson, rng: Rng): Item[] {
+  const { sound } = lesson
+  const hear = (item: SoundItem, clip: string) => hearSound(sound, item, clip, rng)
   const items = shuffle(sound.items, rng)
   return [
     { t: "sound", sound },
@@ -425,6 +431,66 @@ export function examItems(lessons: readonly Lesson[], size: number, rng: Rng): M
   return shuffle([...wordItems, ...grammarItems], rng)
 }
 
+type Known = Record<string, WordState>
+
+const SECTION_WORDS = 8
+const SECTION_GRAMMAR = 18
+
+/** The words that need practice most: never asked first, then the weakest. */
+function neediest(words: readonly Word[], known: Known, rng: Rng): Word[] {
+  const rank = (word: Word) => known[word.id]?.b ?? -1
+  return shuffle(words, rng).sort((a, b) => rank(a) - rank(b)).slice(0, SECTION_WORDS)
+}
+
+/** One mixed practice over everything in a section. The section page has done the teaching already. */
+function sectionSession(lesson: Lesson, parts: readonly string[], rng: Rng, known: Known): Item[] {
+  const has = (part: string) => parts.includes(part)
+  const topics = lesson.grammar.filter((_, i) => has(`g${i}`))
+  const words = lesson.words.filter((_, i) => has(`w${i}`)).flatMap((g) => g.items)
+  const items: Item[] = []
+
+  if (topics.length) {
+    const each = Math.ceil(SECTION_GRAMMAR / topics.length)
+    items.push(
+      ...topics
+        .flatMap((topic) => sample(topic.exercises.map((x) => grammarItem(x, rng, topic.fa)).filter(present), each, rng))
+        .sort((a, b) => effort(a) - effort(b)),
+    )
+  }
+  // The conversation comes first: its questions need the ear, not the memory.
+  if (has("d")) items.push(...dialogSession(lesson, rng))
+  if (words.length) {
+    const pool = lesson.words.flatMap((g) => g.items)
+    const chosen = neediest(words, known, rng)
+    items.push(...chosen.map((word, i) => recognise(word, pool, i, rng)), match(distinctMeanings(chosen).slice(0, 5)))
+    // The conversation already has sentences to build and to say.
+    if (!has("d")) {
+      const sentences = chosen.map((w) => order(w.ex, w.exFa, w.ea, rng, w.id)).filter(present).slice(0, 2)
+      const [written, spoken] = chosen.filter((w) => !sentences.some((s) => s.wordId === w.id))
+      items.push(...sentences, typeWord(written), speakLine(spoken.ex, spoken.exFa, spoken.ea, spoken.id))
+    }
+  }
+  if (has("a")) {
+    const all = lesson.alltag
+    const phrases = shuffle(all, rng)
+    items.push(
+      ...phrases.slice(0, 4).map((p, i) => phraseChoice(p, all, rng, i % 2 === 1)),
+      ...phrases.slice(4, 6).map((p) => phraseReverse(p, all, rng)),
+    )
+  }
+  if (has("s")) items.push(...sample(lesson.sound.items, 3, rng).map((s) => hearSound(lesson.sound, s, s.a, rng)))
+  if (has("f") && lesson.form) {
+    const [person] = sample(lesson.form.people.slice(1), 1, rng)
+    items.push({ t: "form", ask: "حالا فرم رو پر کن", form: lesson.form, person })
+  }
+  return items
+}
+
+/** The questions of a stop; `known` lets a section ask first what is still new or weak. */
+export function buildStep(lesson: Lesson, step: Step, rng: Rng, known: Known = {}): Item[] {
+  return step.parts ? sectionSession(lesson, step.parts, rng, known) : buildSession(lesson, step.kind, step.index, rng)
+}
+
 export function buildSession(lesson: Lesson, kind: StepKind, index: number, rng: Rng): Item[] {
   switch (kind) {
     case "words":
@@ -437,6 +503,8 @@ export function buildSession(lesson: Lesson, kind: StepKind, index: number, rng:
       return alltagSession(lesson, rng)
     case "sound":
       return soundSession(lesson, rng)
+    case "form":
+      return sectionSession(lesson, ["f"], rng, {})
     case "exam":
       return examItems([lesson], 20, rng)
   }
@@ -497,6 +565,8 @@ export function clipsOf(item: Item): string[] {
       return item.pairs.map((p) => p.a)
     case "speak":
       return [item.audio]
+    case "form":
+      return []
     case "article":
     case "order":
       return [item.reveal]

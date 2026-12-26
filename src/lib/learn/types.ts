@@ -45,6 +45,13 @@ export type Phrase = { de: string; fa: string; note: string; a: string }
 export type SoundItem = { de: string; ipa: string; fa: string; a: string; a2: string }
 export type Sound = { title: string; tip: string; items: SoundItem[] }
 
+export type FormField = { de: string; fa: string; type: "text" | "number" | "tel" | "email" }
+export type FormPerson = { text: string; fa: string; values: string[] }
+/** A German form. The first person is the filled-in sample, the others are for practice. */
+export type Form = { de: string; fa: string; labels: FormField[]; people: FormPerson[] }
+/** Several parts of a lesson behind one stop. */
+export type Section = { key: string; kind: "alltag" | "dialog" | "grammar" | "form"; title: string; goal: string; parts: string[] }
+
 export type Lesson = {
   n: number
   level: "A1" | "A2"
@@ -57,16 +64,18 @@ export type Lesson = {
   dialog: Dialog
   alltag: Phrase[]
   sound: Sound
+  form?: Form
+  sections?: Section[]
 }
 
-export type LessonOutline = Pick<Lesson, "n" | "level" | "de" | "fa" | "goal" | "city"> & {
+export type LessonOutline = Pick<Lesson, "n" | "level" | "de" | "fa" | "goal" | "city" | "sections"> & {
   words: { title: string; count: number }[]
   grammar: { de: string; fa: string }[]
   dialog: string
   sound: string
 }
 
-export type StepKind = "words" | "grammar" | "dialog" | "alltag" | "sound" | "exam"
+export type StepKind = "words" | "grammar" | "dialog" | "alltag" | "sound" | "form" | "exam"
 export type Step = {
   /** Unique across the course, e.g. "3.w1". */
   id: string
@@ -76,6 +85,9 @@ export type Step = {
   index: number
   /** Persian; German parts in braces. */
   title: string
+  /** Only on a section: the parts it holds, e.g. ["w0", "a"]. It has a page to read and one practice. */
+  parts?: string[]
+  goal?: string
 }
 
 /** One screen of a session. Teaching screens have no right or wrong answer. */
@@ -86,6 +98,10 @@ export type Item =
   | { t: "dialog"; dialog: Dialog }
   | { t: "sound"; sound: Sound }
   | ({ wordId?: string; topic?: string } & Exercise)
+
+/** `null` means it doesn't count: skipped speaking, or a match with slips.
+ * `given`, `line` and `fields` hold the answer itself, to show it again when the learner goes back. */
+export type Reply = { ok: boolean | null; title?: string; note?: string; given?: string; line?: number[]; fields?: string[] }
 
 export type Choice = { text: string; ipa?: string }
 export type Exercise =
@@ -117,4 +133,5 @@ export type Exercise =
     }
   | { t: "order"; ask: string; fa: string; tokens: string[]; answer: string; reveal: string }
   | { t: "match"; ask: string; pairs: { de: string; fa: string; a: string }[] }
+  | { t: "form"; ask: string; form: Form; person: FormPerson }
   | { t: "speak"; ask: string; de: string; fa: string; audio: string; ipa?: string }

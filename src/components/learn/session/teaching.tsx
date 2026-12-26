@@ -13,7 +13,7 @@ import { IconTile } from "@/components/ui/list-row"
 import { Toggle } from "@/components/ui/toggle"
 import { play, stop } from "@/lib/learn/audio"
 import type { Clue } from "@/lib/learn/nouns"
-import type { Dialog, Grammar, Phrase, Sound, Word } from "@/lib/learn/types"
+import type { Dialog, DialogLine, Grammar, Phrase, Sound, Word } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
 import { cn } from "@/lib/utils"
 
@@ -124,25 +124,26 @@ export function SoundList({ sound }: { sound: Sound }) {
   )
 }
 
-/** `seen`: opened again with "back", so the whole conversation is there at once. */
-export function DialogScreen({ dialog, seen, onNext }: { dialog: Dialog; seen: boolean; onNext: () => void }) {
-  const { lines } = dialog
+/** Plays a conversation line by line. `onLine` runs when a line appears. */
+export function useDialogPlayer(lines: DialogLine[], seen: boolean, onLine?: () => void) {
   const [shown, setShown] = useState(seen ? lines.length : 0)
   const [speaking, setSpeaking] = useState<number | null>(null)
-  const [translated, setTranslated] = useState(false)
   const run = useRef(0)
-  const end = useRef<HTMLDivElement>(null)
-  const names = [...new Set(lines.map((line) => line.name))]
-  const finished = shown === lines.length && speaking === null
 
-  useEffect(() => () => void run.current++, [])
+  useEffect(
+    () => () => {
+      run.current++
+      stop()
+    },
+    [],
+  )
 
   async function perform() {
     const mine = ++run.current
     for (let i = 0; i < lines.length; i++) {
       setShown((count) => Math.max(count, i + 1))
       setSpeaking(i)
-      requestAnimationFrame(() => end.current?.scrollIntoView({ block: "end", behavior: "smooth" }))
+      onLine?.()
       await play(lines[i].a)
       if (run.current !== mine) return
       await new Promise((resolve) => setTimeout(resolve, 250))
@@ -165,6 +166,51 @@ export function DialogScreen({ dialog, seen, onNext }: { dialog: Dialog; seen: b
     await play(lines[index].a)
     if (run.current === mine) setSpeaking(null)
   }
+
+  return { shown, speaking, perform, showAll, single }
+}
+
+type DialogLinesProps = { lines: DialogLine[]; shown: number; speaking: number | null; translated: boolean; onPlay: (index: number) => void }
+
+export function DialogLines({ lines, shown, speaking, translated, onPlay }: DialogLinesProps) {
+  const names = [...new Set(lines.map((line) => line.name))]
+  return (
+    <ol className="flex flex-col gap-4" dir="ltr">
+      {lines.slice(0, shown).map((line, i) => {
+        const mine = names.indexOf(line.name) % 2 === 1
+        return (
+          <li key={i} className={cn("flex max-w-[85%] animate-screen flex-col gap-1", mine ? "items-end self-end" : "items-start self-start")}>
+            <De className="px-1 text-xs text-muted-foreground">{line.name}</De>
+            <Button
+              variant="ghost"
+              aria-label={`پخش جملهٔ ${line.name}`}
+              onClick={() => onPlay(i)}
+              className={cn(
+                "h-auto min-h-11 flex-col gap-1 rounded-xl px-4 py-3 whitespace-normal",
+                mine ? "items-end bg-primary-subtle text-primary-subtle-foreground" : "items-start bg-muted text-foreground",
+                speaking === i && "ring-2 ring-primary",
+              )}
+            >
+              <De className="text-start text-base leading-relaxed font-medium">{line.de}</De>
+              {translated && <span dir="rtl" className="text-start text-sm leading-relaxed font-normal">{line.fa}</span>}
+            </Button>
+          </li>
+        )
+      })}
+    </ol>
+  )
+}
+
+/** `seen`: opened again with "back", so the whole conversation is there at once. */
+export function DialogScreen({ dialog, seen, onNext }: { dialog: Dialog; seen: boolean; onNext: () => void }) {
+  const { lines } = dialog
+  const end = useRef<HTMLDivElement>(null)
+  const { shown, speaking, perform, showAll, single } = useDialogPlayer(lines, seen, () =>
+    requestAnimationFrame(() => end.current?.scrollIntoView({ block: "end", behavior: "smooth" })),
+  )
+  const [translated, setTranslated] = useState(false)
+  const names = [...new Set(lines.map((line) => line.name))]
+  const finished = shown === lines.length && speaking === null
 
   return (
     <>
@@ -193,29 +239,7 @@ export function DialogScreen({ dialog, seen, onNext }: { dialog: Dialog; seen: b
             </Toggle>
           </div>
         )}
-        <ol className="flex flex-col gap-4" dir="ltr">
-          {lines.slice(0, shown).map((line, i) => {
-            const mine = names.indexOf(line.name) % 2 === 1
-            return (
-              <li key={i} className={cn("flex max-w-[85%] animate-screen flex-col gap-1", mine ? "items-end self-end" : "items-start self-start")}>
-                <De className="px-1 text-xs text-muted-foreground">{line.name}</De>
-                <Button
-                  variant="ghost"
-                  aria-label={`پخش جملهٔ ${line.name}`}
-                  onClick={() => void single(i)}
-                  className={cn(
-                    "h-auto min-h-11 flex-col gap-1 rounded-xl px-4 py-3 whitespace-normal",
-                    mine ? "items-end bg-primary-subtle text-primary-subtle-foreground" : "items-start bg-muted text-foreground",
-                    speaking === i && "ring-2 ring-primary",
-                  )}
-                >
-                  <De className="text-start text-base leading-relaxed font-medium">{line.de}</De>
-                  {translated && <span dir="rtl" className="text-start text-sm leading-relaxed font-normal">{line.fa}</span>}
-                </Button>
-              </li>
-            )
-          })}
-        </ol>
+        <DialogLines lines={lines} shown={shown} speaking={speaking} translated={translated} onPlay={(i) => void single(i)} />
         <div ref={end} className="scroll-mb-32" />
       </Screen>
       <Footer>

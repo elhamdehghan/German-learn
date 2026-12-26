@@ -5,10 +5,10 @@ import { useCallback, useState } from "react"
 
 import { useNow } from "@/lib/learn/clock"
 import { loadVocabulary } from "@/lib/learn/course"
-import { applySession, streak } from "@/lib/learn/progress"
+import { applySession, closeDraft, streak } from "@/lib/learn/progress"
 import { drillItems, seeded, shuffle, vocabSession } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
-import { byNeed, drillGrades, newWords, type VocabMode, wordsOf } from "@/lib/learn/vocab"
+import { byNeed, drillGrades, newWords, vocabDraft, type VocabMode, wordsOf } from "@/lib/learn/vocab"
 import { formatNumber } from "@/lib/persian"
 
 import { SessionLoading, SessionNotice } from "./loading"
@@ -27,6 +27,7 @@ export function VocabSession({ n, mode }: { n: number; mode: VocabMode }) {
   const now = useNow()
   const [done, setDone] = useState<Done | null>(null)
   const home = `/words?l=${n}`
+  const draftKey = vocabDraft(n, mode)
 
   const build = useCallback(
     async (seed: number) => {
@@ -39,14 +40,14 @@ export function VocabSession({ n, mode }: { n: number; mode: VocabMode }) {
     },
     [n, mode],
   )
-  const session = useSession(build)
+  const session = useSession(draftKey, build)
 
   if (!progress) return <SessionLoading />
   if (session.failed) return <SessionNotice title="لغت‌ها بارگذاری نشدند" text="اینترنت را بررسی کن و دوباره امتحان کن." href={home} action="برگشت به لغت‌ها" />
 
   async function onDone(outcome: Outcome) {
     updateProgress((p) =>
-      applySession(p, {
+      applySession(closeDraft(p, draftKey, Date.now()), {
         accuracy: outcome.accuracy,
         xp: XP[mode],
         words: mode === "neu" ? outcome.words : drillGrades(outcome.words, p),
@@ -85,5 +86,15 @@ export function VocabSession({ n, mode }: { n: number; mode: VocabMode }) {
   if (session.items.length === 0) {
     return <SessionNotice title="همهٔ لغت‌های این درس را دیده‌ای" text="از اینجا به بعد مرور کار خودش را می‌کند." href={home} action="برگشت به لغت‌ها" />
   }
-  return <Player key={session.run} items={session.items} onDone={(outcome) => void onDone(outcome)} onExit={() => router.push(home)} />
+  return (
+    <Player
+      key={session.run}
+      items={session.items}
+      saved={session.saved}
+      onSave={session.save}
+      onRestart={session.restart}
+      onDone={(outcome) => void onDone(outcome)}
+      onExit={() => router.push(home)}
+    />
+  )
 }

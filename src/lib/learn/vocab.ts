@@ -27,3 +27,6 @@ export function drillGrades(grades: Record<string, boolean>, progress: Progress)
 
 export type WordKind = "der" | "die" | "das" | "verb" | "other"
 export const kindOf = (word: DictionaryWord): WordKind => word.art ?? (/^(er|es) /.test(word.forms ?? "") ? "verb" : "other")
+
+/** Where an unfinished round is kept, see `saveDraft`. */
+export const vocabDraft = (n: number, mode: VocabMode) => `wort.${n}.${mode}`

@@ -1,4 +1,8 @@
 @lesson 1|A1|Ich und die anderen|من و بقیه|سلام کن، خودت رو معرفی کن و یه فرم ساده پر کن|Tübingen
+@section hallo|alltag|سلام و حرف‌های روزمره|سلام و خداحافظی می‌کنی، حال می‌پرسی و مثل خود آلمانی‌ها جواب می‌دهی.|w0,a,s
+@section kurs|dialog|اولین روز کلاس|با بغل‌دستی‌ات آشنا می‌شوی: اسمت چیست، اهل کجایی، چه زبانی بلدی و چه می‌خوانی.|d,w3,w2
+@section grammatik|grammar|گرامر|با سه قانون، جمله و سؤال ساده می‌سازی: صرف فعل، {sein} و جای فعل.|g0,g1,g2
+@section formular|form|فرم و مشخصات|یک فرم ثبت‌نام آلمانی را از اول تا آخر پر می‌کنی.|f,w1
 @w سلام و معرفی
 Hallo||سلام|Hallo, ich bin Sara.|سلام، من سارام.
 Guten Tag||روز بخیر، سلام (رسمی)|Guten Tag, Frau Weber!|روز بخیر خانم وبر!
@@ -12,7 +16,7 @@ sein|er ist, ist gewesen|بودن|Wir sind neu hier.|ما اینجا تازه‌
 ja||بله|Ja, ich komme aus Köln.|بله، من اهل کلن هستم.
 nein||نه|Nein, ich wohne in Bonn.|نه، من در بُن زندگی می‌کنم.
 danke||ممنون|Danke, gut. Und dir?|ممنون، خوبم. تو چطوری؟
-@w فرم و مشخصات
+@w کلمه‌های فرم
 der Name|die Namen|نام|Wie ist Ihr Name?|نام شما چیست؟
 der Vorname|die Vornamen|نام کوچک|Mein Vorname ist Lena.|نام کوچک من لناست.
 der Nachname|die Nachnamen|نام خانوادگی|Wie schreibt man Ihren Nachnamen?|نام خانوادگی‌تان چطور نوشته می‌شود؟
@@ -25,7 +29,7 @@ die Telefonnummer|die Telefonnummern|شماره تلفن|Wie ist deine Telefonnu
 das Handy|die Handys|موبایل|Mein Handy ist neu.|موبایل من نو است.
 die E-Mail-Adresse|die E-Mail-Adressen|نشانی ایمیل|Wie ist Ihre E-Mail-Adresse?|نشانی ایمیل شما چیست؟
 die Nationalität|die Nationalitäten|ملیت|Meine Nationalität ist iranisch.|ملیت من ایرانی است.
-@w کشورها و زبان‌ها
+@w کشور و زبان
 das Land|die Länder|کشور|Deutschland ist ein schönes Land.|آلمان کشور زیبایی است.
 die Sprache|die Sprachen|زبان|Welche Sprachen sprichst du?|چه زبان‌هایی بلدی؟
 sprechen|er spricht, hat gesprochen|صحبت کردن|Ich spreche Persisch und ein bisschen Deutsch.|من فارسی و کمی آلمانی صحبت می‌کنم.
@@ -38,7 +42,7 @@ Persisch||زبان فارسی|Sprechen Sie Persisch?|شما فارسی صحبت 
 Englisch||زبان انگلیسی|Mein Englisch ist gut.|انگلیسی من خوب است.
 verstehen|er versteht, hat verstanden|فهمیدن|Entschuldigung, ich verstehe das nicht.|ببخشید، این را نمی‌فهمم.
 buchstabieren|er buchstabiert, hat buchstabiert|هجی کردن|Buchstabieren Sie das bitte.|لطفاً هجی‌اش کنید.
-@w دانشگاه و کلاس
+@w کلاس
 die Universität|die Universitäten|دانشگاه|Die Universität ist sehr alt.|این دانشگاه خیلی قدیمی است.
 der Student|die Studenten|دانشجوی مرد|Tarik ist Student.|طارق دانشجو است.
 die Studentin|die Studentinnen|دانشجوی زن|Sara ist Studentin.|سارا دانشجو است.
@@ -91,10 +95,10 @@ x type|Das ___ mein Lehrer. (sein)|ist|این معلم من است.|das مثل e
 x order|Bist du Student?|تو دانشجویی؟
 @g Wortstellung|جای فعل در جمله
 p قانون طلایی آلمانی: در جمله‌ی خبری فعل همیشه در **جایگاه دوم** است. در سؤال با کلمه‌ی پرسشی هم همین‌طور. فقط در سؤال بله/خیر فعل به **جایگاه اول** می‌آید.
-t نوع جمله|1|2|...
-r خبری|Ich|komme|aus Marokko.
-r سؤال با W|Woher|kommen|Sie?
-r بله/خیر|Kommen|Sie|aus Marokko?
+t 1|2|...|نوع جمله
+r Ich|komme|aus Marokko.|خبری
+r Woher|kommen|Sie?|سؤال با W
+r Kommen|Sie|aus Marokko?|بله/خیر
 n کلمه‌های پرسشی: {Wie?} چطور، {Wo?} کجا، {Woher?} از کجا.
 e Woher kommst du?|اهل کجایی؟
 e Wohnst du in Hamburg?|تو در هامبورگ زندگی می‌کنی؟
@@ -129,3 +133,20 @@ auch|aʊ̯x|هم
 das Buch|buːx|کتاب
 heißen|ˈhaɪ̯sn̩|نام داشتن
 möchten|ˈmœçtn̩|خواستن
+@f Anmeldung zum Deutschkurs|ثبت‌نام کلاس آلمانی
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Straße|خیابان|text
+l Hausnummer|شماره پلاک|number
+l Postleitzahl|کد پستی|number
+l Wohnort|محل سکونت|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+l Nationalität|ملیت|text
+l Muttersprache|زبان مادری|text
+p Hallo, ich heiße Sara Ahmadi. Ich wohne in 72070 Tübingen, Gartenweg 5. Meine Telefonnummer ist 0171 3920041 und meine E-Mail-Adresse ist sara@example.com. Meine Nationalität ist iranisch und meine Muttersprache ist Persisch.|سلام، اسم من سارا احمدی است. در توبینگن، کد پستی ۷۲۰۷۰، گارتن‌وگ پلاک ۵ زندگی می‌کنم. تلفنم {0171 3920041} و ایمیلم {sara@example.com} است. ملیتم ایرانی و زبان مادری‌ام فارسی است.
+v Sara|Ahmadi|Gartenweg|5|72070|Tübingen|0171 3920041|sara@example.com|iranisch|Persisch
+p Guten Tag! Mein Name ist Tarik Alaoui. Meine Muttersprache ist Arabisch, meine Nationalität ist marokkanisch. Ich wohne jetzt in Köln. Meine Adresse ist Lindenstraße 12, 50674 Köln. Mein Handy: 0171 3920052. Meine E-Mail-Adresse: tarik@example.com.|روز بخیر! نام من طارق علوی است. زبان مادری‌ام عربی و ملیتم مراکشی است. الان در کلن زندگی می‌کنم. نشانی‌ام لیندن‌اشتراسه ۱۲، کد پستی ۵۰۶۷۴ کلن است. موبایلم {0171 3920052} و ایمیلم {tarik@example.com} است.
+v Tarik|Alaoui|Lindenstraße|12|50674|Köln|0171 3920052|tarik@example.com|marokkanisch|Arabisch
+p Hallo! Ich bin Elif und mein Nachname ist Demir. Ich komme aus der Türkei, meine Nationalität ist türkisch. Zu Hause sprechen wir Türkisch, das ist meine Muttersprache. Ich wohne in Hamburg, Schulstraße 28. Die Postleitzahl ist 20095. Meine E-Mail-Adresse ist elif@example.com und meine Telefonnummer ist 0171 3920067.|سلام! من الیف هستم و نام خانوادگی‌ام دمیر است. اهل ترکیه‌ام و ملیتم ترک است. در خانه ترکی حرف می‌زنیم، این زبان مادری من است. در هامبورگ، شول‌اشتراسه ۲۸ زندگی می‌کنم. کد پستی ۲۰۰۹۵ است. ایمیلم {elif@example.com} و شماره تلفنم {0171 3920067} است.
+v Elif|Demir|Schulstraße|28|20095|Hamburg|0171 3920067|elif@example.com|türkisch|Türkisch

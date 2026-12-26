@@ -68,11 +68,12 @@ export function AccountCard() {
             <h2 className="text-lg leading-snug font-bold">پیشرفتت همگام است</h2>
             <p className="truncate text-sm text-muted-foreground"><bdi dir="ltr">{account.email}</bdi></p>
             <p role="status" className="text-sm text-muted-foreground">{SYNC[account.sync]}</p>
+            <p className="text-sm leading-relaxed text-muted-foreground">با خروج، پیشرفت از این دستگاه پاک می‌شود ولی در حسابت می‌ماند.</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-2">
           {account.sync === "offline" && <Button variant="flat" color="primary" onClick={() => void syncNow()}>دوباره ذخیره کن</Button>}
-          <Button variant="outline" onClick={() => void signOut()}>خروج از حساب</Button>
+          <Button variant="outline" onClick={() => void signOut().then((ok) => setProblem(ok ? null : "network"))}>خروج از حساب</Button>
           <Button variant="ghost" color="destructive" onClick={() => setDeleting(true)}>حذف حساب</Button>
         </div>
         {problem === "network" && <Alert color="destructive"><AlertDescription>{PROBLEM.network}</AlertDescription></Alert>}

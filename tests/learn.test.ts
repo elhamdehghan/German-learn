@@ -6,19 +6,24 @@ import { clueOf, pluralHint, pluralOf, pluralParts, shelves, wrongPlurals } from
 import {
   applySession,
   applySkip,
+  closeDraft,
   currentStep,
   dayKey,
   dueWords,
   emptyProgress,
   gradeWord,
+  isStepDone,
   isStepOpen,
   mergeProgress,
+  nextStep,
+  openDraft,
   parseProgress,
+  saveDraft,
   streak,
   totalXp,
   xpOn,
 } from "@/lib/learn/progress"
-import { buildSession, drillItems, examItems, isTeaching, plural, reviewItems, seeded, tiles, vocabSession } from "@/lib/learn/session"
+import { buildSession, buildStep, drillItems, examItems, isTeaching, plural, reviewItems, seeded, tiles, vocabSession } from "@/lib/learn/session"
 import type { Item } from "@/lib/learn/types"
 import { drillGrades, newWords, wordsOf } from "@/lib/learn/vocab"
 
@@ -57,7 +62,7 @@ describe("course", () => {
       const data = await loadLesson(lesson.n)
       for (const step of stepsOf(lesson)) {
         for (let seed = 1; seed <= 5; seed++) {
-          const items = buildSession(data, step.kind, step.index, seeded(seed * 97 + lesson.n))
+          const items = buildStep(data, step, seeded(seed * 97 + lesson.n))
           const questions = items.filter((item) => !isTeaching(item))
           expect(questions.length, step.id).toBeGreaterThanOrEqual(step.kind === "grammar" ? 3 : 6)
           items.forEach(assertSound)
@@ -65,6 +70,24 @@ describe("course", () => {
       }
       expect(examItems([data], 20, seeded(3))).toHaveLength(20)
     }
+  })
+
+  it("groups lesson 1 into four sections and an exam", async () => {
+    const steps = stepsOf(outline[0])
+    expect(steps.map((s) => s.key)).toEqual(["hallo", "kurs", "grammatik", "formular", "x"])
+    const lesson = await loadLesson(1)
+    const form = buildStep(lesson, steps[3], seeded(1)).at(-1)
+    expect(form?.t).toBe("form")
+    if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+  })
+
+  it("asks new words of a section before known ones", async () => {
+    const lesson = await loadLesson(1)
+    const step = stepsOf(outline[0])[1]
+    const all = [...lesson.words[2].items, ...lesson.words[3].items]
+    const known = Object.fromEntries(all.slice(0, 16).map((w) => [w.id, { b: 3, due: 0, at: 0, miss: 0 }]))
+    const asked = buildStep(lesson, step, seeded(4), known).flatMap((item) => ("wordId" in item && item.wordId ? [item.wordId] : []))
+    expect(new Set(asked)).toEqual(new Set(all.slice(16).map((w) => w.id)))
   })
 
   it("teaches every word of a group before the session ends", async () => {
@@ -200,8 +223,8 @@ describe("progress", () => {
     for (const step of stepsOf(outline[0])) expect(isStepOpen(p, step.id)).toBe(true)
     expect(isStepOpen(p, "2.w0")).toBe(false)
     expect(isStepOpen(p, "1.nope")).toBe(false)
-    p = finish(p, { stepId: "1.g0" })
-    expect(currentStep(p)?.id).toBe("1.w0")
+    p = finish(p, { stepId: "1.grammatik" })
+    expect(currentStep(p)?.id).toBe("1.hallo")
   })
 
   it("opens the next lesson with the exam, even with stops left out", () => {
@@ -217,6 +240,13 @@ describe("progress", () => {
     expect(isStepOpen(p, "2.d")).toBe(true)
     expect(isStepOpen(p, "5.g0")).toBe(true)
     expect(isStepOpen(p, "6.w0")).toBe(false)
+  })
+
+  it("keeps work done before lesson 1 had sections", () => {
+    let p = emptyProgress()
+    for (const key of ["g0", "g1"]) p = finish(p, { stepId: `1.${key}` })
+    expect(isStepDone(p, "1.grammatik")).toBe(false)
+    expect(isStepDone(finish(p, { stepId: "1.g2" }), "1.grammatik")).toBe(true)
   })
 
   it("spaces words out and brings missed ones back the same day", () => {
@@ -251,6 +281,32 @@ describe("progress", () => {
     expect(mergeProgress(laptop, phone)).toEqual(merged)
     expect(mergeProgress(merged, phone)).toEqual(merged)
     expect(totalXp(merged)).toBe(35)
+  })
+
+  it("goes on where a session was left", async () => {
+    const items = buildStep(await loadLesson(1), stepsOf(outline[0])[2], seeded(1))
+    const draft = { at: NOW, items, queue: [...items.keys(), 0], reached: 4, replies: { 0: { ok: false }, 1: { ok: true, given: "bin" } } }
+    let p = finish(emptyProgress(), { stepId: "1.hallo" })
+    expect(nextStep(p, NOW)?.step.id).toBe("1.kurs")
+    p = saveDraft(p, "1.grammatik", draft)
+    expect(nextStep(p, NOW)).toMatchObject({ step: { id: "1.grammatik" }, draft: { reached: 4 } })
+    expect(parseProgress(JSON.parse(JSON.stringify(p)))).toEqual(p)
+    expect(openDraft(p, "1.grammatik", NOW + 31 * DAY)).toBeUndefined()
+    // Finished on one device: the old copy of the other one doesn't bring it back.
+    const closed = closeDraft(p, "1.grammatik", NOW + 1)
+    for (const merged of [mergeProgress(p, closed), mergeProgress(closed, p)]) {
+      expect(openDraft(merged, "1.grammatik", NOW + 2)).toBeUndefined()
+      expect(nextStep(merged, NOW + 2)?.step.id).toBe("1.kurs")
+    }
+    // Practising a finished stop again doesn't move the train back.
+    expect(nextStep(saveDraft(closed, "1.hallo", draft), NOW)?.step.id).toBe("1.kurs")
+    for (let i = 0; i < 6; i++) p = saveDraft(p, `2.w${i}`, { ...draft, at: NOW + i })
+    expect(Object.values(p.drafts).filter((d) => d.items)).toHaveLength(3)
+  })
+
+  it("drops a damaged unfinished session", () => {
+    const broken = { at: 1, items: [{ t: "choice" }], queue: [0, 7], reached: 0, replies: {} }
+    expect(parseProgress({ v: 1, drafts: { "1.x": broken, "1.d": { at: 1 } } }).drafts).toEqual({ "1.d": { at: 1 } })
   })
 
   it("survives damaged storage", () => {

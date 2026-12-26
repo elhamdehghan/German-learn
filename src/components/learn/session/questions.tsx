@@ -10,17 +10,14 @@ import { Input } from "@/components/ui/input"
 import { checkTyped, speechScore } from "@/lib/learn/answers"
 import { play, stop } from "@/lib/learn/audio"
 import { type Heard, listen, record, speechMode } from "@/lib/learn/speech"
-import type { Article, Exercise } from "@/lib/learn/types"
+import type { Article, Exercise, Reply } from "@/lib/learn/types"
 import { cn } from "@/lib/utils"
 
 import { Ask, Footer, Screen } from "./frame"
 import { useAutoPlay } from "./teaching"
 
-/** `null` means it doesn't count: skipped speaking, or a match with slips.
- * `given` and `line` hold the answer itself, to show it again when the learner goes back. */
-export type Reply = { ok: boolean | null; note?: string; given?: string; line?: number[] }
-type Of<T extends Exercise["t"]> = Extract<Exercise, { t: T }>
-type Props<T extends Exercise["t"]> = { item: Of<T>; reply: Reply | null; onReply: (reply: Reply) => void }
+export type Of<T extends Exercise["t"]> = Extract<Exercise, { t: T }>
+export type Props<T extends Exercise["t"]> = { item: Of<T>; reply: Reply | null; onReply: (reply: Reply) => void }
 
 type Mark = "correct" | "wrong" | "chosen" | undefined
 
