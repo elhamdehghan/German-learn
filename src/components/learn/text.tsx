@@ -55,12 +55,13 @@ export function Auto({ children, className }: { children: string; className?: st
 export const articleTone: Record<Article, string> = {
   der: "bg-primary-subtle text-primary-subtle-foreground",
   die: "bg-pink-subtle text-pink-subtle-foreground",
-  das: "bg-orange-subtle text-orange-subtle-foreground",
+  das: "bg-success-subtle text-success-subtle-foreground",
 }
-const articleText: Record<Article, string> = {
+/** Only the text colour of a gender. */
+export const articleText: Record<Article, string> = {
   der: "text-primary-subtle-foreground",
   die: "text-pink-subtle-foreground",
-  das: "text-orange-subtle-foreground",
+  das: "text-success-subtle-foreground",
 }
 
 /** A German word with its article in the colour of its gender. */

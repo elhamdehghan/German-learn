@@ -48,7 +48,7 @@ Einstieg is built on Dig, a Persian right-to-left design system. Read this file 
 ## This product
 
 - German text is the one exception to the IRANSansX rule: that font has no ä ö ü ß and turns digits Persian, so everything marked `lang="de"` is set in Barlow by `src/app/german.css`. Always wrap German in `<De>`, `<GermanWord>`, `<Rich>` or `<Auto>` from `src/components/learn/text.tsx`; never set a font by hand.
-- Genders keep one colour everywhere: der = blue, die = pink, das = orange (`articleTone`).
+- Genders keep one colour everywhere: der = blue, die = pink, das = green (`articleTone`, `articleText`).
 - Lessons are text files in `content/`; edit those and run `npm run content`, never the generated JSON.
 - Nothing is locked: every stop of every lesson can be opened in any order. Exams are optional; skipping one (`skipExam` in `src/lib/learn/progress.ts`) moves the train on to the next lesson.
 - The «لغت» tab (`/words`) lists the A1 words from `content/vocab/`, sorted by article and then by the rule behind the article (`src/lib/learn/nouns.ts`). Plurals are always shown with their article `die`. Account and settings live at `/profile`, opened from the top bar.
