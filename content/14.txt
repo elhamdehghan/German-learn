@@ -1,4 +1,8 @@
 @lesson 14|A2|Herbst in München|پاییز مونیخ|از هوا حرف بزن، لباس بخر و توی اکتبرفست گم نشو|München
+@section alltag|alltag|هوا و حرف‌های روزمره|از هوا حرف می‌زنی و اصطلاح‌های بایرنی را می‌فهمی.|w0,a,s
+@section dialog|dialog|خرید پالتو|سایز و سلیقه‌ات را می‌گویی، پرو می‌کنی و خرید را تمام می‌کنی.|d,w1,w2
+@section grammatik|grammar|گرامر|با سه قانون انتخاب می‌کنی: کدام و این، هر و همه، و کوچک کردن اسم‌ها.|g0,g1,g2
+@section formular|form|اجاره‌ی لباس اکتبرفست|با جشن مونیخ آشنا می‌شوی و فرم اجاره‌ی لباس محلی را کامل پر می‌کنی.|f,w3
 @w هوا
 das Wetter|(nur Singular)|هوا، آب‌وهوا|Wie wird das Wetter morgen?|فردا هوا چطور می‌شود؟
 der Wetterbericht|die Wetterberichte|گزارش هواشناسی|Laut Wetterbericht regnet es.|طبق هواشناسی باران می‌آید.
@@ -116,3 +120,19 @@ kühl|kyːl|خنک
 die Größe|ˈɡʁøːsə|سایز
 hässlich|ˈhɛslɪç|زشت
 das Kätzchen|ˈkɛtsçən|بچه‌گربه
+@f Trachten leihen|اجاره‌ی لباس محلی
+l Name|نام|text
+l Anlass|مناسبت|text
+l Kleidungsstück|لباس|text
+l Größe|سایز|number
+l Farbe|رنگ|text
+l Abholung|روز تحویل گرفتن|text
+l Rückgabe|روز پس دادن|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Grüß Gott, ich heiße Arash Bahrami. Ich gehe zum ersten Mal aufs Oktoberfest und möchte eine Lederhose leihen. Ich habe Größe 50. Die Farbe soll braun sein. Ich hole sie am Freitag ab und bringe sie am Montag zurück. Meine Telefonnummer ist 0171 3920047, meine E-Mail-Adresse ist arash@example.com.|سلام، اسم من آرش بهرامی است. اولین بار است به اکتبرفست می‌روم و می‌خواهم یک شلوار چرمی اجاره کنم. سایزم ۵۰ است. رنگش قهوه‌ای باشد. جمعه تحویلش می‌گیرم و دوشنبه پس می‌آورم. شماره تلفنم {0171 3920047} و ایمیلم {arash@example.com} است.
+v Arash Bahrami|Oktoberfest|Lederhose|50|braun|Freitag|Montag|0171 3920047|arash@example.com
+p Guten Tag, mein Name ist Theresa Maier. Meine Schwester feiert ihre Hochzeit in einem riesigen Zelt und alle Gäste tragen Tracht. Ich suche ein hübsches Dirndl. Rot steht mir nicht, ich möchte es lieber grün! Ich trage Größe 38. Die Rückgabe ist am Sonntag möglich, abholen möchte ich es schon am Donnerstag. Mein Handy: 0171 3920048. Meine E-Mail-Adresse: theresa@example.com.|روز بخیر، نام من ترزا مایر است. خواهرم عروسی‌اش را در یک چادر عظیم جشن می‌گیرد و همه‌ی مهمان‌ها لباس محلی می‌پوشند. دنبال یک دیرندل قشنگم. قرمز به من نمی‌آید، سبز را ترجیح می‌دهم! سایزم ۳۸ است. پس دادنش یکشنبه می‌شود، ولی می‌خواهم همان پنجشنبه تحویلش بگیرم. موبایلم {0171 3920048} و ایمیلم {theresa@example.com} است.
+v Theresa Maier|Hochzeit|Dirndl|38|grün|Donnerstag|Sonntag|0171 3920048|theresa@example.com
+p Hallo! Hier ist Ben Fischer. Bei uns im Dorf gibt es ein kleines Volksfest. Eine Lederhose habe ich schon, aber mir fehlt noch eine Weste. Welche Farbe? Nicht schwarz, meine Hose ist ja schon dunkel. Am besten passt blau. Meine Größe ist 54. Ich kann sie am Mittwoch abholen und am Samstag wieder zurückgeben. Schreiben Sie an ben@example.com oder rufen Sie an: 0171 3920049.|سلام! من بن فیشر هستم. در روستای ما یک جشن مردمی کوچک هست. شلوار چرمی دارم، ولی یک جلیقه کم دارم. چه رنگی؟ سیاه نه، شلوارم خودش تیره است. آبی از همه بهتر می‌آید. سایزم ۵۴ است. چهارشنبه می‌توانم تحویلش بگیرم و شنبه پس بدهم. به {ben@example.com} بنویسید یا زنگ بزنید: {0171 3920049}.
+v Ben Fischer|Volksfest|Weste|54|blau|Mittwoch|Samstag|0171 3920049|ben@example.com

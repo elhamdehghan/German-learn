@@ -51,8 +51,9 @@ Einstieg is built on Dig, a Persian right-to-left design system. Read this file 
 - Genders keep one colour everywhere: der = blue, die = pink, das = green (`articleTone`, `articleText`).
 - Lessons are text files in `content/`; edit those and run `npm run content`, never the generated JSON.
 - Nothing is locked: every stop of every lesson can be opened in any order. Exams are optional; skipping one (`skipExam` in `src/lib/learn/progress.ts`) moves the train on to the next lesson.
+- Every lesson is grouped into four sections plus the exam (`@section` in `content/`; lesson 1 has a fifth for the numbers): everyday phrases, conversation, one grammar page, and a complete form to fill in. A section has one page to read (`src/components/learn/section.tsx`) and one mixed practice under `/ueben`.
+- Grammar tables read left to right: German first, a Persian label or translation in the last column.
 - The «لغت» tab (`/words`) lists the A1 words from `content/vocab/`, sorted by article and then by the rule behind the article (`src/lib/learn/nouns.ts`). Plurals are always shown with their article `die`. Account and settings live at `/profile`, opened from the top bar.
-- Lesson 1 is grouped into five sections plus the exam (`@section` in `content/01.txt`): a section has one page to read (`src/components/learn/section.tsx`) and one mixed practice under `/ueben`. This is a trial; the other lessons keep one stop per part until the product owner approves it.
 - Nothing a learner did is ever lost: every answer of an unfinished session is kept as a draft (`saveDraft` in `src/lib/learn/progress.ts`, `use-session.ts`) and "continue" (`nextStep`) goes back to it. Progress on a device belongs to one account; signing out removes it from the device, never mix two people (`claimProgress` in `store.ts`).
 - Never commit pages, scans or sentences from the DaF kompakt book.
 

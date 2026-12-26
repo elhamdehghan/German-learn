@@ -1,4 +1,8 @@
 @lesson 7|A1|Kleider machen Freunde|لباس‌ها دوست می‌سازن|از لباس و رنگ بگو، ماشین لباسشویی رو راه بنداز و مؤدبانه خواهش کن|Hamburg
+@section alltag|alltag|کمک و حرف‌های روزمره|مؤدبانه خواهش می‌کنی، تعریف می‌کنی و کمک پیشنهاد می‌دهی.|w3,a,s
+@section dialog|dialog|در خشکشویی سکه‌ای|ماشین لباسشویی را راه می‌اندازی و مرحله‌ها را می‌فهمی.|d,w2
+@section grammatik|grammar|گرامر|با دو قانون راهنمایی و خواهش می‌کنی: فعل امر و پیشنهاد دادن.|g0,g1
+@section formular|form|فرم لباس گم‌شده|لباس و رنگ و جنس را توصیف می‌کنی و فرم اشیای گم‌شده را کامل پر می‌کنی.|f,w0,w1
 @w لباس‌ها
 die Kleidung|(nur Singular)|لباس، پوشاک|Die Kleidung ist noch nass.|لباس‌ها هنوز خیس‌اند.
 die Hose|die Hosen|شلوار|Die Hose ist zu lang.|شلوار زیادی بلند است.
@@ -77,12 +81,12 @@ x order|Machen Sie bitte das Fenster zu.|لطفاً پنجره را ببندید
 x order|Steh endlich auf!|دیگر بلند شو!
 @g Bitten und Vorschläge|خواهش و پیشنهاد دادن
 p آلمانی‌ها خواهش را با {können} یا {doch mal} نرم می‌کنند. برای پیشنهاد مشترک {Wollen wir ...?} یا فعل در ابتدای جمله می‌آید: {Gehen wir!} و برای پیشنهاد کمک {Soll ich ...?}
-t منظور|جمله
-r خواهش|Kannst du mir bitte helfen?
-r خواهش نرم|Hilf mir doch bitte mal!
-r پیشنهاد مشترک|Wollen wir einen Kaffee trinken?
-r بیا بریم!|Gehen wir!
-r پیشنهاد کمک|Soll ich dir helfen?
+t جمله|منظور
+r Kannst du mir bitte helfen?|خواهش
+r Hilf mir doch bitte mal!|خواهش نرم
+r Wollen wir einen Kaffee trinken?|پیشنهاد مشترک
+r Gehen wir!|بیا بریم!
+r Soll ich dir helfen?|پیشنهاد کمک
 n {doch} و {mal} ترجمه‌ی مستقیم ندارند ولی دستور را دوستانه می‌کنند. {Komm!} دستور است، {Komm doch mal!} دعوت.
 e Soll ich das Fenster aufmachen?|می‌خواهی پنجره را باز کنم؟
 x order|Wollen wir zusammen essen?|بیا با هم غذا بخوریم؟
@@ -115,3 +119,19 @@ schwarz|ʃvaʁts|سیاه
 versuchen|fɛɐ̯ˈzuːxn̩|سعی کردن
 die Socke|ˈzɔkə|جوراب
 der Anzug|ˈanˌtsuːk|کت‌وشلوار
+@f Verlustmeldung|گزارش لباس گم‌شده
+l Name|نام|text
+l Kleidungsstück|لباس|text
+l Farbe|رنگ|text
+l Material|جنس|text
+l Größe|سایز|text
+l Ort|محل گم شدن|text
+l Tag|روز|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, ich heiße Max Winter. Ich habe meinen Mantel verloren. Er ist grau und aus Wolle, Größe L. Am Montag war ich im Waschsalon. Vielleicht ist er noch dort. Meine Telefonnummer ist 0171 3920027 und meine E-Mail-Adresse ist max@example.com.|روز بخیر، اسم من ماکس وینتر است. پالتویم را گم کرده‌ام. خاکستری و پشمی است، سایز {L}. دوشنبه در خشکشویی سکه‌ای بودم. شاید هنوز آنجاست. شماره تلفنم {0171 3920027} و ایمیلم {max@example.com} است.
+v Max Winter|Mantel|grau|Wolle|L|Waschsalon|Montag|0171 3920027|max@example.com
+p Hallo, mein Name ist Sofia Lorenz. Am Freitag bin ich mit dem Bus gefahren und habe meine Jacke vergessen. Meine Tasche habe ich noch. Die Jacke ist aus Leder, Größe 38. Sie ist nicht schwarz, sie ist braun. Bitte helfen Sie mir! Mein Handy: 0171 3920028. Meine E-Mail-Adresse: sofia@example.com.|سلام، نام من سوفیا لورنتس است. جمعه با اتوبوس رفتم و کاپشنم را جا گذاشتم. کیفم را دارم. کاپشن چرمی است، سایز ۳۸. سیاه نیست، قهوه‌ای است. لطفاً کمکم کنید! موبایلم {0171 3920028} و ایمیلم {sofia@example.com} است.
+v Sofia Lorenz|Jacke|braun|Leder|38|Bus|Freitag|0171 3920028|sofia@example.com
+p Guten Tag! Hier ist Kian Sadeghi. Gestern, am Sonntag, war ich mit Freunden im Park. Es war warm und ich habe mein Hemd ausgezogen. Jetzt ist es weg! Es ist hellblau, aus Baumwolle und hat die Größe M. Meine Hose und meine Schuhe sind zum Glück noch da. Rufen Sie mich bitte an: 0171 3920029. Oder schreiben Sie mir: kian@example.com.|روز بخیر! من کیان صادقی هستم. دیروز، یکشنبه، با دوست‌هایم در پارک بودم. هوا گرم بود و پیراهنم را درآوردم. حالا نیست! آبی روشن و نخی است و سایزش {M} است. شلوار و کفش‌هایم خوشبختانه هستند. لطفاً به من زنگ بزنید: {0171 3920029}. یا بنویسید: {kian@example.com}.
+v Kian Sadeghi|Hemd|hellblau|Baumwolle|M|Park|Sonntag|0171 3920029|kian@example.com

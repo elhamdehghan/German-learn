@@ -24,7 +24,8 @@ Fields are separated by `|`. In Persian text `{…}` stresses German and `**…*
 
 A lesson with `@section` lines shows those sections and the exam; without them every part is its own stop. Parts are
 `w0`… (word groups), `g0`… (grammar topics), `d`, `a`, `s` and `f`, and each one belongs to exactly one section.
-Only lesson 1 has sections so far.
+Every lesson has four (lesson 1 a fifth for the numbers): everyday phrases, the conversation, all of its grammar, and a form from real life. In grammar
+tables the German comes first and a Persian label or translation goes in the last column.
 
 Exercises are `x` lines under `@g`: `gap`, `type`, `order`, `pick`, and `hear` for a spoken number
 (`x hear|German|digits|wrong;wrong;wrong|why`).

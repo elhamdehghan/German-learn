@@ -204,14 +204,14 @@ x type|___ ({15.000})|fünfzehntausend|پانزده هزار|fünfzehn و tausen
 x order|Das Handy kostet dreihundertzwanzig Euro.|این موبایل سیصد و بیست یورو است.
 @g Millionen und Milliarden|میلیون و میلیارد
 p {Million} و {Milliarde} برخلاف {hundert} و {tausend} **اسم** هستند: با حرف بزرگ و جدا نوشته می‌شوند و از دو به بعد جمع می‌شوند.
-t عدد|به آلمانی
-r یک میلیون|eine Million
-r دو میلیون|zwei Millionen
-r یک و نیم میلیون|eins Komma fünf Millionen
-r ده میلیون|zehn Millionen
-r صد میلیون|hundert Millionen
-r یک میلیارد|eine Milliarde
-r سه میلیارد|drei Milliarden
+t به آلمانی|عدد
+r eine Million|یک میلیون
+r zwei Millionen|دو میلیون
+r eins Komma fünf Millionen|یک و نیم میلیون
+r zehn Millionen|ده میلیون
+r hundert Millionen|صد میلیون
+r eine Milliarde|یک میلیارد
+r drei Milliarden|سه میلیارد
 p بقیه‌ی عدد بعد از یک فاصله می‌آید: {2.300.000} می‌شود {zwei Millionen dreihunderttausend}.
 n هر دو مؤنث‌اند، برای همین {eine Million} درست است، نه {ein Million}. نام‌ها هم گول‌زننده‌اند: {Milliarde} یعنی میلیارد، ولی {Billion} در آلمانی یعنی **هزار میلیارد**.
 e Berlin hat fast vier Millionen Einwohner.|برلین تقریباً چهار میلیون نفر جمعیت دارد.

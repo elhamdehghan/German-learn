@@ -71,13 +71,27 @@ describe("course", () => {
     }
   })
 
-  it("groups lesson 1 into five sections and an exam", async () => {
-    const steps = stepsOf(outline[0])
-    expect(steps.map((s) => s.key)).toEqual(["hallo", "kurs", "zahlen", "grammatik", "formular", "x"])
-    const lesson = await loadLesson(1)
-    const form = buildStep(lesson, steps[4], seeded(1)).at(-1)
-    expect(form?.t).toBe("form")
-    if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+  it("groups every lesson into a few sections and an exam, ending in a form to fill in", async () => {
+    for (const entry of outline) {
+      const steps = stepsOf(entry)
+      expect(steps.map((s) => s.kind), `lesson ${entry.n}`).toEqual(
+        // Lesson 1 also teaches the numbers.
+        entry.n === 1 ? ["alltag", "dialog", "words", "grammar", "form", "exam"] : ["alltag", "dialog", "grammar", "form", "exam"],
+      )
+      const lesson = await loadLesson(entry.n)
+      const form = buildStep(lesson, steps.at(-2)!, seeded(1)).at(-1)
+      expect(form?.t).toBe("form")
+      if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+    }
+  })
+
+  it("keeps grammar tables readable from left to right, Persian last", async () => {
+    for (const { n } of outline) {
+      for (const block of (await loadLesson(n)).grammar.flatMap((topic) => topic.blocks)) {
+        if (block.t !== "t") continue
+        for (const row of block.rows) for (const cell of row.slice(0, -1)) expect(cell, `lesson ${n}`).not.toMatch(/[\u0600-\u06FF]/)
+      }
+    }
   })
 
   it("practises every size of number each time, against other numbers", async () => {
@@ -250,7 +264,7 @@ describe("progress", () => {
     expect(skipExam(passed, 1, NOW)).toBe(passed)
   })
 
-  it("keeps work done before lesson 1 had sections", () => {
+  it("keeps work done before lessons had sections", () => {
     let p = emptyProgress()
     for (const key of ["g0", "g1"]) p = finish(p, { stepId: `1.${key}` })
     expect(isStepDone(p, "1.grammatik")).toBe(false)
