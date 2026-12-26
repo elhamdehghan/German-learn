@@ -1,4 +1,5 @@
 import outlineJson from "@/content/generated/outline.json"
+import { indexNouns, type NounIndex } from "./nouns"
 import type { Lesson, LessonOutline, Step, StepKind, Word } from "./types"
 
 export const outline = outlineJson as LessonOutline[]
@@ -73,7 +74,31 @@ export async function loadLesson(n: number): Promise<Lesson> {
 
 export type DictionaryWord = Word & { n: number }
 
+/** Every word there is: those of the 18 lessons and those only the "لغت" tab has. */
 export async function loadDictionary(): Promise<DictionaryWord[]> {
   const data = await import("@/content/generated/dictionary.json")
   return data.default as DictionaryWord[]
+}
+
+export type VocabLesson = { n: number; groups: { title: string; words: DictionaryWord[] }[] }
+export type Vocabulary = { lessons: VocabLesson[]; all: DictionaryWord[]; index: NounIndex }
+
+export const VOCAB_LESSONS = [1, 2, 3, 4, 5, 6, 7, 8] as const
+
+let vocabulary: Promise<Vocabulary> | null = null
+
+/** The word lists of the "لغت" tab, lesson by lesson and topic by topic. */
+export function loadVocabulary(): Promise<Vocabulary> {
+  vocabulary ??= Promise.all([loadDictionary(), import("@/content/generated/vocab.json")]).then(([dictionary, lists]) => {
+    const byId = new Map(dictionary.map((word) => [word.id, word]))
+    const lessons = lists.default.map(({ n, groups }) => ({
+      n,
+      groups: groups.map(({ title, ids }) => ({ title, words: ids.flatMap((id) => byId.get(id) ?? []) })),
+    }))
+    const all = lessons.flatMap((lesson) => lesson.groups.flatMap((group) => group.words))
+    return { lessons, all, index: indexNouns(all) }
+  })
+  // A failed download may be tried again.
+  vocabulary.catch(() => (vocabulary = null))
+  return vocabulary
 }

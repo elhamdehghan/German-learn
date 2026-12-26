@@ -1,0 +1,132 @@
+@w شغل‌ها
+der Webentwickler|die Webentwickler|برنامه‌نویس وب (مرد)|Der Webentwickler arbeitet zu Hause.|برنامه‌نویس وب در خانه کار می‌کند.
+die Webentwicklerin
+der Schauspieler
+die Schauspielerin|die Schauspielerinnen|بازیگر (زن)
+der Jurist|die Juristen|حقوق‌دان (مرد)|Der Jurist liest den Vertrag.|حقوق‌دان قرارداد را می‌خواند.
+die Juristin|die Juristinnen|حقوق‌دان (زن)
+der Betriebswirt|die Betriebswirte|کارشناس مدیریت بازرگانی (مرد)|Als Betriebswirt kennt er die Zahlen.|او که کارشناس بازرگانی است، عددها را می‌شناسد.
+die Betriebswirtin|die Betriebswirtinnen|کارشناس مدیریت بازرگانی (زن)
+der Informatiker
+die Informatikerin|die Informatikerinnen|متخصص کامپیوتر (زن)
+der Architekt
+die Architektin|die Architektinnen|معمار (زن)
+der Arzt
+die Ärztin
+der Zahnarzt|die Zahnärzte|دندان‌پزشک (مرد)|Ich muss zum Zahnarzt.|باید بروم دندان‌پزشکی.
+die Zahnärztin|die Zahnärztinnen|دندان‌پزشک (زن)
+der Mediziner|die Mediziner|پزشک، اهل علم پزشکی (مرد)|Der Mediziner forscht an der Uni.|این پزشک در دانشگاه پژوهش می‌کند.
+die Medizinerin|die Medizinerinnen|پزشک، اهل علم پزشکی (زن)
+der Chemiker|die Chemiker|شیمی‌دان (مرد)|Der Chemiker trägt eine Brille.|شیمی‌دان عینک می‌زند.
+die Chemikerin|die Chemikerinnen|شیمی‌دان (زن)
+der Maschinenbauer|die Maschinenbauer|مهندس مکانیک (مرد)|Der Maschinenbauer plant einen Motor.|مهندس مکانیک یک موتور طراحی می‌کند.
+die Maschinenbauerin|die Maschinenbauerinnen|مهندس مکانیک (زن)
+der Werbefachmann|die Werbefachleute|کارشناس تبلیغات (مرد)|Der Werbefachmann hat gute Ideen.|کارشناس تبلیغات ایده‌های خوبی دارد.
+die Werbefachfrau|die Werbefachfrauen|کارشناس تبلیغات (زن)
+der Koch
+die Köchin|die Köchinnen|آشپز (زن)
+der Wirt|die Wirte|صاحب رستوران (مرد)|Der Wirt kennt alle Gäste.|صاحب رستوران همهٔ مشتری‌ها را می‌شناسد.
+die Wirtin|die Wirtinnen|صاحب رستوران (زن)
+der Automechaniker
+die Automechanikerin|die Automechanikerinnen|مکانیک ماشین (زن)
+der Bauer
+die Bäuerin|die Bäuerinnen|کشاورز (زن)
+@w شرکت و اداره
+der Weltmarktführer|die Weltmarktführer|پیشتاز بازار جهانی|Die Firma ist Weltmarktführer.|این شرکت پیشتاز بازار جهانی است.
+der Großkonzern|die Großkonzerne|شرکت غول‌پیکر|Der Großkonzern hat zehn Filialen.|این شرکت بزرگ ده شعبه دارد.
+der Mittelstand|(nur Singular)|شرکت‌های کوچک و متوسط|Der Mittelstand ist wichtig.|شرکت‌های متوسط مهم‌اند.
+das Unternehmen
+das Mutterunternehmen|die Mutterunternehmen|شرکت مادر|Das Mutterunternehmen sitzt in Bern.|شرکت مادر در برن است.
+die Filiale
+das Logo|die Logos|لوگو|Das Logo ist blau.|لوگو آبی است.
+das Büro
+der Schreibtisch
+der Job|die Jobs|شغل، کار|Ich suche einen Job.|دنبال کار می‌گردم.
+das Team|die Teams|تیم، گروه کاری|Unser Team ist klein.|تیم ما کوچک است.
+der Kollege
+die Kollegin
+das Netzwerk|die Netzwerke|شبکه|Das Netzwerk ist langsam.|شبکه کند است.
+das Meeting|die Meetings|میتینگ، جلسهٔ کوتاه|Das Meeting dauert zu lange.|میتینگ زیادی طول می‌کشد.
+die Besprechung
+das Treffen
+@w فصل‌ها
+der Frühling
+der Sommer
+der Herbst
+der Winter
+@w ماه‌ها
+der Januar
+der Februar|die Februare|فوریه|Der Februar ist kurz.|فوریه کوتاه است.
+der März
+der April|die Aprile|آوریل|Im April regnet es oft.|در آوریل زیاد باران می‌آید.
+der Mai
+der Juni|die Junis|ژوئن|Im Juni beginnt der Sommer.|تابستان در ژوئن شروع می‌شود.
+der Juli
+der August|die Auguste|اوت|Im August haben wir Ferien.|در ماه اوت تعطیلیم.
+der September|die September|سپتامبر|Im September beginnt die Schule.|مدرسه در سپتامبر شروع می‌شود.
+der Oktober
+der November|die November|نوامبر|Der November ist grau.|نوامبر دلگیر است.
+der Dezember
+@w وقت آزاد و تئاتر
+die Fahrradtour
+das Picknick|die Picknicks|پیک‌نیک|Das Picknick ist im Park.|پیک‌نیک در پارک است.
+das Kino
+wandern
+die Bühne
+die Probe
+die Premiere|die Premieren|اولین اجرا|Die Premiere ist am Samstag.|اولین اجرا شنبه است.
+die Sprechübung|die Sprechübungen|تمرین بیان|Die Sprechübung hilft der Stimme.|تمرین بیان به صدا کمک می‌کند.
+der TV-Spot|die TV-Spots|آگهی تلویزیونی|Der TV-Spot ist lustig.|این آگهی بامزه است.
+die Band|die Bands|گروه موسیقی|Die Band spielt heute Abend.|گروه موسیقی امشب اجرا دارد.
+inszenieren|er inszeniert, hat inszeniert|کارگردانی کردن (نمایش)|Sie inszeniert ein Stück von Brecht.|او نمایشی از برشت را کارگردانی می‌کند.
+@w اسم‌های دیگر
+der Bus
+der Müll
+die Kleidung
+das Geld
+die Party|die Partys|مهمانی، پارتی|Die Party beginnt um neun.|پارتی ساعت نه شروع می‌شود.
+die Website|die Websites|وب‌سایت|Die Website ist neu.|وب‌سایت جدید است.
+die Liste|die Listen|فهرست|Dein Name steht auf der Liste.|اسمت در فهرست هست.
+die Formel|die Formeln|فرمول|Die Formel ist geheim.|فرمول محرمانه است.
+der Plan|die Pläne|نقشه، برنامه|Der Plan ist gut.|برنامهٔ خوبی است.
+die Absicht|die Absichten|قصد، نیت|Das war keine Absicht.|عمدی نبود.
+der Wunsch
+der Streuselkuchen|die Streuselkuchen|کیک با رویهٔ ترد|Der Streuselkuchen ist von Oma.|کیک را مادربزرگ پخته.
+der König
+der Patient
+die Patientin|die Patientinnen|بیمار (زن)
+@w فعل‌ها
+mitnehmen
+entspannen
+liegen lassen|er lässt liegen, hat liegen lassen|جا گذاشتن|Lass dein Handy nicht liegen!|موبایلت را جا نگذار!
+verdienen
+rauchen|er raucht, hat geraucht|سیگار کشیدن|Hier darf man nicht rauchen.|اینجا سیگار کشیدن ممنوع است.
+enden|er endet, hat geendet|تمام شدن|Der Kurs endet im Juli.|دوره در ژوئیه تمام می‌شود.
+malen
+reparieren
+wegfahren|er fährt weg, ist weggefahren|به سفر رفتن، راه افتادن|Am Freitag fahren wir weg.|جمعه می‌رویم سفر.
+unterrichten|er unterrichtet, hat unterrichtet|درس دادن|Sie unterrichtet Musik.|او موسیقی درس می‌دهد.
+verkaufen
+behandeln
+spielen
+müssen|er muss, hat gemusst|باید، مجبور بودن|Ich muss heute arbeiten.|امروز باید کار کنم.
+können|er kann, hat gekonnt|توانستن|Ich kann gut schwimmen.|خوب شنا بلدم.
+dürfen|er darf, hat gedurft|اجازه داشتن|Darf ich hier sitzen?|اجازه دارم اینجا بنشینم؟
+wollen|er will, hat gewollt|خواستن|Wir wollen nach Wien fahren.|می‌خواهیم به وین برویم.
+@w صفت‌ها
+pünktlich
+zeitlich||زمانی، از نظر زمان|Das passt mir zeitlich nicht.|از نظر زمانی برایم جور نیست.
+weltweit||در سراسر جهان|Die Marke ist weltweit bekannt.|این برند در همهٔ دنیا معروف است.
+korrekt||درست، صحیح|Die Antwort ist korrekt.|جواب درست است.
+kreativ||خلاق|Kinder sind sehr kreativ.|بچه‌ها خیلی خلاق‌اند.
+innovativ||نوآور|Die Idee ist innovativ.|این ایده نوآورانه است.
+ganz||کامل، کاملاً|Ich habe den ganzen Tag Zeit.|تمام روز وقت دارم.
+laut
+erlaubt
+freundlich
+@w عبارت‌ها
+Worüber sprechen wir?||دربارهٔ چی حرف می‌زنیم؟
+sprechen über|er spricht über, hat gesprochen über|صحبت کردن دربارهٔ|Wir sprechen über das Wetter.|دربارهٔ هوا حرف می‌زنیم.
+zu spät kommen|er kommt zu spät, ist zu spät gekommen|دیر رسیدن|Komm bitte nicht zu spät!|لطفاً دیر نکن!
+lange schlafen|er schläft lange, hat lange geschlafen|تا دیروقت خوابیدن|Am Sonntag schlafe ich lange.|یکشنبه تا دیروقت می‌خوابم.
+früh aufstehen|er steht früh auf, ist früh aufgestanden|زود بیدار شدن|Bäcker stehen früh auf.|نانواها زود بیدار می‌شوند.

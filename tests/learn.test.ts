@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest"
 
 import { checkTyped, speechScore } from "@/lib/learn/answers"
-import { course, loadLesson, outline, stepsOf } from "@/lib/learn/course"
+import { course, loadLesson, loadVocabulary, outline, stepsOf } from "@/lib/learn/course"
+import { clueOf, pluralHint, pluralOf, pluralParts, shelves, wrongPlurals } from "@/lib/learn/nouns"
 import {
   applySession,
   applySkip,
@@ -17,8 +18,9 @@ import {
   totalXp,
   xpOn,
 } from "@/lib/learn/progress"
-import { buildSession, examItems, isTeaching, reviewItems, seeded, tiles } from "@/lib/learn/session"
+import { buildSession, drillItems, examItems, isTeaching, plural, reviewItems, seeded, tiles, vocabSession } from "@/lib/learn/session"
 import type { Item } from "@/lib/learn/types"
+import { drillGrades, newWords, wordsOf } from "@/lib/learn/vocab"
 
 const NOW = new Date(2026, 11, 25, 18).getTime()
 const DAY = 86_400_000
@@ -82,6 +84,84 @@ describe("course", () => {
     expect(tiles("Er kommt nicht, denn er ist krank.")).toEqual(["Er", "kommt", "nicht,", "denn", "er", "ist", "krank"])
   })
 })
+
+describe("vocabulary", async () => {
+  const { lessons, all, index } = await loadVocabulary()
+  const find = (de: string) => all.find((word) => word.de === de)!
+
+  it("lists every word once, in eight lessons", () => {
+    expect(lessons.map((l) => l.n)).toEqual([1, 2, 3, 4, 5, 6, 7, 8])
+    expect(all.length).toBeGreaterThan(1200)
+    expect(new Set(all.map((w) => w.id)).size).toBe(all.length)
+  })
+
+  it("gives every noun a plural with die, or says there is none", () => {
+    for (const word of all.filter((w) => w.art && w.forms)) {
+      expect(pluralOf(word) ?? pluralHint(word), word.de).toBeTruthy()
+      expect(pluralParts(word).map((p) => p.text).join(""), word.de).toBe(pluralOf(word) ?? "")
+      expect(wrongPlurals(word), word.de).not.toContain(pluralOf(word))
+    }
+  })
+
+  it.each([
+    ["die Wohnung", "ung"], ["das Mädchen", "chen"], ["der Kühlschrank", "compound"], ["der Montag", "time"],
+    ["die Lehrerin", "in"], ["der Vater", "man"], ["die Mutter", "woman"], ["die Tasche", "e"], ["die Leute", "plural"],
+    ["der Sport", undefined], ["das Ding", undefined], ["die Medizin", undefined], ["der Nobelpreis", undefined], ["die Strecke", "e"],
+  ])("explains %s with %s", (de, key) => {
+    expect(clueOf(find(de), index)?.key).toBe(key)
+  })
+
+  it("marks what is new in a plural", () => {
+    const show = (de: string) => pluralParts(find(de)).map((p) => (p.changed ? `[${p.text}]` : p.text)).join("")
+    expect(show("der Apfel")).toBe("[Ä]pfel")
+    expect(show("das Museum")).toBe("Muse[en]")
+    expect(show("der Lehrer")).toBe("Lehrer")
+    expect(show("der Schrank")).toBe("Schr[ä]nk[e]")
+  })
+
+  it("puts every noun on exactly one shelf", () => {
+    const nouns = all.filter((w) => w.art === "die")
+    expect(shelves(nouns, index).flatMap((s) => s.words)).toHaveLength(nouns.length)
+  })
+
+  it("teaches a lesson to the end in valid sessions", () => {
+    for (const lesson of lessons) {
+      let p = emptyProgress()
+      for (let round = 0; ; round++) {
+        const words = newWords(lesson, p)
+        if (words.length === 0) break
+        expect(words.length).toBeGreaterThanOrEqual(4)
+        const items = vocabSession(words, wordsOf(lesson), index, seeded(round + 1))
+        items.forEach(assertSound)
+        // Every word is asked, or it would come back as new for ever.
+        const asked = new Set(items.flatMap((item) => ("wordId" in item && item.wordId ? [item.wordId] : [])))
+        expect([...asked].sort()).toEqual(words.map((w) => w.id).sort())
+        p = applySession(p, { accuracy: 1, xp: 1, words: Object.fromEntries([...asked].map((id) => [id, true])), now: NOW, device: "a" })
+      }
+      expect(Object.keys(p.words)).toHaveLength(wordsOf(lesson).length)
+    }
+  })
+
+  it("asks valid plural, article and review questions for all words", () => {
+    for (const word of all) {
+      const made = plural(word, seeded(4))
+      if (made) assertSound(made)
+    }
+    for (const lesson of lessons) {
+      const pool = wordsOf(lesson)
+      expect(drillItems("article", pool, seeded(2))).toHaveLength(15)
+      expect(drillItems("plural", pool, seeded(2))).toHaveLength(15)
+      for (let box = 0; box < 8; box++) reviewItems(pool.map((word) => ({ word, box })), pool, seeded(box)).forEach(assertSound)
+    }
+  })
+
+  it("lets a drill only lower words that were taught", () => {
+    const p = finishWords({ "1.ja": true, "1.nein": true })
+    expect(drillGrades({ "1.ja": true, "1.nein": false, "1.x": false }, p)).toEqual({ "1.nein": false })
+  })
+})
+
+const finishWords = (words: Record<string, boolean>) => applySession(emptyProgress(), { accuracy: 1, xp: 0, words, now: NOW, device: "a" })
 
 describe("answers", () => {
   it.each([

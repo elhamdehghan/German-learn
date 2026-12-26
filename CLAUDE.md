@@ -17,6 +17,7 @@ Einstieg is built on Dig, a Persian right-to-left design system. Read this file 
 - Genders keep one colour everywhere: der = blue, die = pink, das = orange (`articleTone`).
 - Lessons are text files in `content/`; edit those and run `npm run content`, never the generated JSON.
 - Stops are never locked one by one: every stop of an open lesson can be played in any order. Only whole lessons are locked; the next one opens with the previous lesson's exam or a skip test (`isLessonOpen` in `src/lib/learn/progress.ts`).
+- The «لغت» tab (`/words`) lists the A1 words from `content/vocab/`, sorted by article and then by the rule behind the article (`src/lib/learn/nouns.ts`). Plurals are always shown with their article `die`. Account and settings live at `/profile`, opened from the top bar.
 - Never commit pages, scans or sentences from the DaF kompakt book.
 
 ## Tools

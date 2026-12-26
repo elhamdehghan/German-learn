@@ -5,6 +5,7 @@ import { usePathname, useRouter } from "next/navigation"
 import { type ReactNode, useEffect } from "react"
 
 import { FlameIcon, GuideIcon, RefreshIcon, TrainIcon, UserIcon } from "@/components/icons"
+import { WordsIcon } from "@/components/learn/icons"
 import { De } from "@/components/learn/text"
 import { AppBar, AppBarActions, AppBarLeading } from "@/components/ui/app-bar"
 import { Badge } from "@/components/ui/badge"
@@ -19,15 +20,15 @@ import { formatNumber } from "@/lib/persian"
 
 const TABS = [
   { href: "/", label: "مسیر", icon: TrainIcon },
+  { href: "/words", label: "لغت", icon: WordsIcon },
   { href: "/review", label: "مرور", icon: RefreshIcon },
   { href: "/guide", label: "راهنما", icon: GuideIcon },
-  { href: "/profile", label: "من", icon: UserIcon },
 ] as const
 
 export function AppShell({ children }: { children: ReactNode }) {
   const pathname = usePathname()
   const router = useRouter()
-  const active = TABS.findLast((tab) => (tab.href === "/" ? pathname === "/" : pathname.startsWith(tab.href)))?.href ?? "/"
+  const active = TABS.findLast((tab) => (tab.href === "/" ? pathname === "/" : pathname.startsWith(tab.href)))?.href ?? ""
   const progress = useProgress()
   const now = useNow()
   const due = progress ? dueWords(progress, now).length : 0
@@ -56,12 +57,12 @@ export function AppShell({ children }: { children: ReactNode }) {
         <div className="flex min-w-0 flex-col pb-24 md:pb-8">
           <AppBar sticky variant="transparent" className="bg-background pt-[env(safe-area-inset-top)] md:hidden">
             <AppBarLeading><Brand /></AppBarLeading>
-            <AppBarActions><DayStatus /></AppBarActions>
+            <AppBarActions><DayStatus /><AccountLink /></AppBarActions>
           </AppBar>
-          <div className="hidden items-center justify-end px-4 pt-4 md:flex"><DayStatus /></div>
+          <div className="hidden items-center justify-end px-4 pt-4 md:flex"><DayStatus /><AccountLink /></div>
           {children}
         </div>
-        <BottomNavigation value={active} onValueChange={(href) => router.push(href ?? "/")} indicator="pill" className="md:hidden" aria-label="بخش‌ها">
+        <BottomNavigation value={active} onValueChange={(href) => router.push(href || "/")} indicator="pill" className="md:hidden" aria-label="بخش‌ها">
           {TABS.map(({ href, label, icon: Icon }) => (
             <BottomNavigationItem
               key={href}
@@ -85,6 +86,15 @@ function Brand() {
       </span>
       <De className="text-xl font-bold">Einstieg</De>
     </Link>
+  )
+}
+
+/** Account and settings moved out of the tabs; they are needed now and then, not daily. */
+function AccountLink() {
+  return (
+    <Button asChild size="icon-lg" variant="ghost" aria-label="حساب و تنظیمات">
+      <Link href="/profile"><UserIcon className="size-6" /></Link>
+    </Button>
   )
 }
 

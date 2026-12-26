@@ -1,3 +1,5 @@
+import type { Clue } from "./nouns"
+
 export type Voice = "m" | "f"
 export type Article = "der" | "die" | "das"
 
@@ -9,6 +11,7 @@ export type Word = {
   /** Plural of a noun, or "er geht, ist gegangen" for a verb. */
   forms?: string
   fa: string
+  /** Empty for a few words of the lists, such as nationalities. */
   ex: string
   exFa: string
   /** Audio clip ids: the word, its example and its forms. */
@@ -77,7 +80,7 @@ export type Step = {
 
 /** One screen of a session. Teaching screens have no right or wrong answer. */
 export type Item =
-  | { t: "word"; word: Word }
+  | { t: "word"; word: Word; clue?: Clue }
   | { t: "phrase"; phrase: Phrase }
   | { t: "explain"; grammar: Grammar }
   | { t: "dialog"; dialog: Dialog }

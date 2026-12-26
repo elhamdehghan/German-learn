@@ -158,7 +158,7 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
           {repeat && !reply && (
             <p className="mx-auto w-full max-w-xl px-4 text-sm font-medium text-warning-subtle-foreground">یک بار دیگه، این‌بار درستش کن</p>
           )}
-          {item.t === "word" && <WordScreen word={item.word} onNext={next} />}
+          {item.t === "word" && <WordScreen word={item.word} clue={item.clue} onNext={next} />}
           {item.t === "phrase" && <PhraseScreen phrase={item.phrase} onNext={next} />}
           {item.t === "explain" && <ExplainScreen grammar={item.grammar} onNext={next} />}
           {item.t === "dialog" && <DialogScreen dialog={item.dialog} seen={position < reached} onNext={next} />}
