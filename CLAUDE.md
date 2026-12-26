@@ -17,7 +17,7 @@ Einstieg is built on Dig, a Persian right-to-left design system. Read this file 
 - Genders keep one colour everywhere: der = blue, die = pink, das = orange (`articleTone`).
 - Lessons are text files in `content/`; edit those and run `npm run content`, never the generated JSON.
 - Stops are never locked one by one: every stop of an open lesson can be played in any order. Only whole lessons are locked; the next one opens with the previous lesson's exam or a skip test (`isLessonOpen` in `src/lib/learn/progress.ts`).
-- Lesson 1 is grouped into four sections plus the exam (`@section` in `content/01.txt`): a section has one page to read (`src/components/learn/section.tsx`) and one mixed practice under `/ueben`. This is a trial; the other lessons keep one stop per part until the product owner approves it.
+- Lesson 1 is grouped into five sections plus the exam (`@section` in `content/01.txt`): a section has one page to read (`src/components/learn/section.tsx`) and one mixed practice under `/ueben`. This is a trial; the other lessons keep one stop per part until the product owner approves it.
 - Never commit pages, scans or sentences from the DaF kompakt book.
 
 ## Tools

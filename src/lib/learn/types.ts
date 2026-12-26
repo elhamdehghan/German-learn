@@ -29,6 +29,8 @@ export type GrammarExercise =
   | { t: "type"; q: string; answer: string; fa: string; why: string; a?: string }
   | { t: "order"; de: string; fa: string; a: string }
   | { t: "pick"; q: string; answer: string; options: string[]; why: string }
+  /** A spoken number; the options are digits. */
+  | { t: "hear"; de: string; answer: string; options: string[]; why: string; a: string }
 
 export type Grammar = { de: string; fa: string; blocks: GrammarBlock[]; exercises: GrammarExercise[] }
 export type DialogLine = { v: Voice; name: string; de: string; fa: string; a: string }
@@ -47,7 +49,7 @@ export type FormPerson = { text: string; fa: string; values: string[] }
 /** A German form. The first person is the filled-in sample, the others are for practice. */
 export type Form = { de: string; fa: string; labels: FormField[]; people: FormPerson[] }
 /** Several parts of a lesson behind one stop. */
-export type Section = { key: string; kind: "alltag" | "dialog" | "grammar" | "form"; title: string; goal: string; parts: string[] }
+export type Section = { key: string; kind: "words" | "alltag" | "dialog" | "grammar" | "form"; title: string; goal: string; parts: string[] }
 
 export type Lesson = {
   n: number
