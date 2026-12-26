@@ -1,0 +1,169 @@
+@w خانه و اجاره
+das Haus
+der Hausmeister
+die Hausmeisterin|die Hausmeisterinnen|سرایدار (زن)
+die Wohnung
+das Apartment|die Apartments|آپارتمان کوچک|Das Apartment hat nur ein Zimmer.|این آپارتمان کوچک فقط یک اتاق دارد.
+die Gemeinschaft|die Gemeinschaften|جمع، اجتماع|Die Gemeinschaft ist mir wichtig.|با جمع بودن برایم مهم است.
+die Wohngemeinschaft
+die Gruppe|die Gruppen|گروه|Unsere Gruppe ist klein.|گروه ما کوچک است.
+die Wohngruppe|die Wohngruppen|گروه هم‌سکونت
+der Bewohner|die Bewohner|ساکن (مرد)|Die Bewohner grüßen sich.|ساکنان با هم سلام می‌کنند.
+die Bewohnerin|die Bewohnerinnen|ساکن (زن)
+der Mitbewohner
+die Miete
+die Untermiete|die Untermieten|اجارهٔ دست‌دوم|Er wohnt zur Untermiete.|او مستأجرِ مستأجر است.
+der Mieter|die Mieter|مستأجر (مرد)|Der Mieter zahlt pünktlich.|مستأجر سر وقت پول می‌دهد.
+die Mieterin|die Mieterinnen|مستأجر (زن)
+mieten
+der Haushalt|die Haushalte|کارهای خانه، خانوار|Den Haushalt machen wir zusammen.|کارهای خانه را با هم می‌کنیم.
+der Antrag|die Anträge|درخواست‌نامه|Der Antrag hat fünf Seiten.|درخواست‌نامه پنج صفحه است.
+der Interessent|die Interessenten|متقاضی (مرد)|Es gibt zwanzig Interessenten.|بیست متقاضی هست.
+die Interessentin|die Interessentinnen|متقاضی (زن)
+der Schlüssel
+das Zimmer
+das Einzelzimmer|die Einzelzimmer|اتاق یک‌نفره|Ich möchte ein Einzelzimmer.|یک اتاق یک‌نفره می‌خواهم.
+die Küche
+die Küchenzeile|die Küchenzeilen|آشپزخانهٔ دیواری|Die Küchenzeile ist neu.|آشپزخانهٔ دیواری نو است.
+das Bad
+das Fenster
+der Quadratmeter|die Quadratmeter|متر مربع|Das Zimmer hat zwanzig Quadratmeter.|اتاق بیست متر است.
+einziehen
+ausziehen
+einrichten|er richtet ein, hat eingerichtet|چیدن و مبله کردن|Wir richten das Zimmer ein.|اتاق را می‌چینیم.
+@w مبلمان
+das Möbel|die Möbel|مبلمان، اثاث|Die Möbel kommen am Dienstag.|اثاث سه‌شنبه می‌رسد.
+das Bett
+die Matratze|die Matratzen|تشک|Die Matratze ist zu weich.|تشک زیادی نرم است.
+die Kommode|die Kommoden|دراور|In der Kommode sind Socken.|توی دراور جوراب است.
+die Lampe
+das Regal
+der Schrank
+der Kleiderschrank|die Kleiderschränke|کمد لباس|Der Kleiderschrank ist voll.|کمد لباس پر است.
+der Kühlschrank
+der Hochschrank|die Hochschränke|کابینت بلند
+der Tisch
+der Küchentisch|die Küchentische|میز آشپزخانه|Am Küchentisch reden wir viel.|سر میز آشپزخانه زیاد حرف می‌زنیم.
+der Spiegel
+der Sessel
+der Stuhl
+der Herd
+die Herdplatte|die Herdplatten|صفحهٔ اجاق|Die Herdplatte ist noch heiß.|صفحهٔ اجاق هنوز داغ است.
+der Geschirrspüler
+die Pinnwand|die Pinnwände|تابلوی یادداشت|An der Pinnwand hängt ein Foto.|روی تابلو یک عکس است.
+@w جنس‌ها
+das Holz
+der Kunststoff
+das Metall|die Metalle|فلز|Der Stuhl ist aus Metall.|صندلی فلزی است.
+@w دانشگاه و کار
+das Wohnheim
+das Studierendenwohnheim|die Studierendenwohnheime|خوابگاه دانشجویی (نام تازه)|Das Studierendenwohnheim ist neben der Uni.|خوابگاه کنار دانشگاه است.
+das Studentenwohnheim|die Studentenwohnheime|خوابگاه دانشجویی
+das Studierendenwerk|die Studierendenwerke|سازمان امور دانشجویی (نام تازه)|Das Studierendenwerk hilft bei der Zimmersuche.|سازمان امور دانشجویی در پیدا کردن اتاق کمک می‌کند.
+das Studentenwerk|die Studentenwerke|سازمان امور دانشجویی
+der Wohnheimtutor|die Wohnheimtutoren|راهنمای خوابگاه (مرد)|Der Wohnheimtutor zeigt uns die Küche.|راهنمای خوابگاه آشپزخانه را نشانمان می‌دهد.
+die Wohnheimtutorin|die Wohnheimtutorinnen|راهنمای خوابگاه (زن)
+der Berufstätige|die Berufstätigen|شاغل (مرد)|Das Angebot ist für Berufstätige.|این پیشنهاد برای شاغلان است.
+die Berufstätige|die Berufstätigen|شاغل (زن)
+der Grafikdesigner|die Grafikdesigner|طراح گرافیک (مرد)|Der Grafikdesigner macht das Logo.|طراح گرافیک لوگو را می‌سازد.
+die Grafikdesignerin|die Grafikdesignerinnen|طراح گرافیک (زن)
+@w اسم‌های دیگر
+der Verwandte|die Verwandten|خویشاوند (مرد)|Meine Verwandten leben in Isfahan.|خویشاوندانم در اصفهان زندگی می‌کنند.
+die Verwandte|die Verwandten|خویشاوند (زن)
+die Größe
+die Leute|(nur Plural)|مردم، آدم‌ها|Die Leute warten draußen.|مردم بیرون منتظرند.
+die Nachricht
+die Rolle|die Rollen|نقش|Geld spielt keine Rolle.|پول مهم نیست.
+das Thema|die Themen|موضوع|Das Thema ist schwierig.|موضوع سختی است.
+die Überraschung|die Überraschungen|سورپرایز|Was für eine Überraschung!|چه سورپرایزی!
+der Restmüll|(nur Singular)|زبالهٔ غیر بازیافتی|Das kommt in den Restmüll.|این می‌رود در زبالهٔ معمولی.
+die Mülltüte|die Mülltüten|کیسه زباله|Die Mülltüte ist gerissen.|کیسه زباله پاره شده.
+das Altglas|(nur Singular)|شیشهٔ بازیافتی|Bring bitte das Altglas weg.|لطفاً شیشه‌ها را ببر بازیافت.
+der Container|die Container|مخزن بزرگ زباله، کانتینر|Der Container steht im Hof.|مخزن زباله در حیاط است.
+der Eimer
+die Rhabarberschorle|die Rhabarberschorlen|نوشیدنی گازدار ریواس|Eine Rhabarberschorle, bitte.|یک نوشیدنی ریواس لطفاً.
+das Phänomen|die Phänomene|پدیده|Das ist ein seltenes Phänomen.|این پدیدهٔ کمیابی است.
+der Einkauf|die Einkäufe|خرید|Der Einkauf war teuer.|خرید گران شد.
+die Tasche
+@w فعل‌های خانه
+abholen
+aufkleben|er klebt auf, hat aufgeklebt|چسباندن روی چیزی|Ich klebe die Briefmarke auf.|تمبر را می‌چسبانم.
+ausfüllen
+ausgehen|er geht aus, ist ausgegangen|خاموش شدن، بیرون رفتن|Die Heizung ist ausgegangen.|بخاری خاموش شده.
+anmachen
+ausmachen
+einschalten
+ausschalten
+ausräumen|er räumt aus, hat ausgeräumt|خالی کردن (کمد، ماشین ظرف‌شویی)|Wer räumt den Geschirrspüler aus?|ظرف‌شویی را کی خالی می‌کند؟
+einräumen|er räumt ein, hat eingeräumt|چیدن داخل کمد|Ich räume die Bücher ein.|کتاب‌ها را می‌چینم توی قفسه.
+aufräumen
+anklopfen|er klopft an, hat angeklopft|در زدن|Klopf bitte an!|لطفاً در بزن!
+zumachen|er macht zu, hat zugemacht|بستن (خودمانی)|Mach bitte die Tür zu.|لطفاً در را ببند.
+aufmachen|er macht auf, hat aufgemacht|باز کردن (خودمانی)|Mach mal das Fenster auf!|پنجره را باز کن!
+wischen|er wischt, hat gewischt|تی کشیدن، دستمال کشیدن|Heute wische ich den Boden.|امروز زمین را تی می‌کشم.
+putzen
+einkaufen
+erledigen|er erledigt, hat erledigt|انجام دادن و تمام کردن|Ich erledige das sofort.|همین الان انجامش می‌دهم.
+@w فعل‌های دیگر
+zurückrufen|er ruft zurück, hat zurückgerufen|دوباره زنگ زدن در جواب|Ich rufe dich später zurück.|بعداً بهت زنگ می‌زنم.
+anschauen|er schaut an, hat angeschaut|تماشا کردن، دیدن|Wir schauen die Wohnung an.|خانه را می‌بینیم.
+nachschauen|er schaut nach, hat nachgeschaut|نگاه کردن و چک کردن|Ich schaue im Kalender nach.|در تقویم نگاه می‌کنم.
+aussehen
+mitbringen
+mitfahren|er fährt mit, ist mitgefahren|همراه رفتن (با ماشین)|Willst du mitfahren?|می‌خواهی با ما بیایی؟
+weiterfahren|er fährt weiter, ist weitergefahren|به رانندگی ادامه دادن|Der Zug fährt gleich weiter.|قطار الان ادامه می‌دهد.
+beantragen|er beantragt, hat beantragt|درخواست رسمی دادن|Ich beantrage ein Visum.|درخواست ویزا می‌دهم.
+beschreiben|er beschreibt, hat beschrieben|توصیف کردن|Beschreib mir dein Zimmer.|اتاقت را برایم توصیف کن.
+erreichen|er erreicht, hat erreicht|در دسترس بودن، رسیدن به|Ich kann ihn nicht erreichen.|نمی‌توانم پیدایش کنم.
+verbringen|er verbringt, hat verbracht|گذراندن (وقت)|Wir verbringen den Abend zu Hause.|شب را در خانه می‌گذرانیم.
+vergessen
+hinterlassen|er hinterlässt, hat hinterlassen|به جا گذاشتن (پیام)|Sie hinterlässt eine Nachricht.|او پیام می‌گذارد.
+reden|er redet, hat geredet|حرف زدن|Wir müssen reden.|باید حرف بزنیم.
+informieren|er informiert, hat informiert|خبر دادن، آگاه کردن|Bitte informieren Sie den Hausmeister.|لطفاً به سرایدار خبر دهید.
+bleiben
+denken|er denkt, hat gedacht|فکر کردن|Ich denke oft an dich.|زیاد به تو فکر می‌کنم.
+sitzen|er sitzt, hat gesessen|نشسته بودن|Sie sitzt am Fenster.|او کنار پنجره نشسته.
+stehen
+liegen
+hängen
+@w صفت‌ها
+möbliert
+unmöbliert||بدون اثاث|Das Zimmer ist unmöbliert.|اتاق بدون اثاث است.
+preiswert||به‌صرفه|Das Sofa ist preiswert.|کاناپه به‌صرفه است.
+gebraucht
+breit||پهن|Das Bett ist breit.|تخت پهن است.
+schmal||باریک|Der Flur ist schmal.|راهرو باریک است.
+hoch
+niedrig
+einzeln||تکی، جداجدا|Kann man die Stühle einzeln kaufen?|می‌شود صندلی‌ها را تکی خرید؟
+frei
+leer
+richtig||صحیح، درست‌وحسابی|Das ist die richtige Adresse.|آدرس درست همین است.
+schlimm||بد، ناجور|Das ist nicht so schlimm.|آن‌قدرها هم بد نیست.
+separat||جدا، مجزا|Die Küche ist separat.|آشپزخانه جداست.
+verzweifelt||درمانده|Er ist verzweifelt und sucht weiter.|او درمانده است و باز می‌گردد.
+@w قیدها و ضمیرها
+dann||بعد، سپس|Erst essen wir, dann gehen wir.|اول غذا می‌خوریم، بعد می‌رویم.
+endlich
+lange||مدت زیادی|Ich warte schon lange.|خیلی وقت است منتظرم.
+prima||عالی، چه خوب|Das klappt prima.|عالی پیش می‌رود.
+sofort
+vielleicht
+abwechselnd
+inklusive||شاملِ، با احتسابِ|Die Miete ist inklusive Strom.|اجاره با پول برق است.
+zu||زیادی، بیش از حد|Das ist zu teuer.|این زیادی گران است.
+mancher||بعضی|Mancher Nachbar ist laut.|بعضی همسایه‌ها پرسروصدایند.
+niemand
+@w حرف اضافه‌های مکان
+bei||پیشِ|Ich wohne bei meiner Tante.|پیش خاله‌ام زندگی می‌کنم.
+an||به، کنارِ (سطح عمودی)|Das Foto hängt an der Wand.|عکس به دیوار آویزان است.
+auf||روی|Der Schlüssel liegt auf dem Tisch.|کلید روی میز است.
+hinter||پشتِ|Der Hund sitzt hinter der Tür.|سگ پشت در نشسته.
+neben||کنارِ، بغلِ|Die Lampe steht neben dem Bett.|چراغ کنار تخت است.
+über||بالای|Die Uhr hängt über dem Herd.|ساعت بالای اجاق آویزان است.
+unter||زیرِ|Die Schuhe sind unter dem Stuhl.|کفش‌ها زیر صندلی است.
+vor||جلوی|Das Rad steht vor dem Haus.|دوچرخه جلوی خانه است.
+zwischen||بینِ|Der Tisch steht zwischen den Fenstern.|میز بین پنجره‌هاست.
+@w عبارت‌ها
+Die Miete beträgt 300 Euro.||اجاره ۳۰۰ یورو است.
+Auf Wiederhören!||خداحافظ (پشت تلفن)

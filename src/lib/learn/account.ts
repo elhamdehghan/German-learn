@@ -4,7 +4,7 @@ import type { SupabaseClient } from "@supabase/supabase-js"
 import { useSyncExternalStore } from "react"
 
 import { parseProgress } from "./progress"
-import { absorbProgress, onProgressSaved } from "./store"
+import { absorbProgress, claimProgress, clearProgress, onProgressSaved, releaseProgress } from "./store"
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL
 const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
@@ -47,9 +47,13 @@ export function syncNow(): Promise<void> {
     set({ sync: "busy" })
     try {
       const supabase = await connect()
-      const { data: auth } = await supabase.auth.getSession()
+      const { data: auth, error: authError } = await supabase.auth.getSession()
+      // An expired login can't be renewed offline; that is not the same as being signed out.
+      if (authError && !auth.session) throw authError
       const user = auth.session?.user
       if (!user) return set({ status: "out", email: undefined, sync: "idle" })
+      set({ email: user.email })
+      claimProgress(user.id)
       const { data, error } = await supabase.from("learner_state").select("state").eq("user_id", user.id).maybeSingle()
       if (error) throw error
       const merged = absorbProgress(parseProgress(data?.state))
@@ -90,9 +94,9 @@ export function startAccount() {
   } catch {}
   if (!known) return set({ status: "out" })
   void connect().then(async (supabase) => {
-    const { data } = await supabase.auth.getSession()
-    if (!data.session) return set({ status: "out" })
-    set({ status: "in", email: data.session.user.email })
+    const { data, error } = await supabase.auth.getSession()
+    if (!data.session && !error) return set({ status: "out" })
+    set({ status: "in", email: data.session?.user.email })
     void syncNow()
   })
 }
@@ -131,11 +135,15 @@ export async function signUp(email: string, password: string): Promise<AuthProbl
   return ok ? signIn(email, password) : (problem ?? "network")
 }
 
-export async function signOut() {
+/** The next person on this device starts clean, so nothing is removed before the server has it all. */
+export async function signOut(): Promise<boolean> {
   await syncNow()
+  if (account.sync === "offline") return false
   const supabase = await connect()
   await supabase.auth.signOut({ scope: "local" })
+  clearProgress()
   set({ status: "out", email: undefined, sync: "idle" })
+  return true
 }
 
 export async function deleteAccount(): Promise<boolean> {
@@ -145,6 +153,7 @@ export async function deleteAccount(): Promise<boolean> {
   const { ok } = await callAccount({ action: "delete" }, data.session.access_token)
   if (!ok) return false
   await supabase.auth.signOut({ scope: "local" })
+  releaseProgress()
   set({ status: "out", email: undefined, sync: "idle" })
   return true
 }

@@ -8,7 +8,7 @@ import { StepIcon } from "@/components/learn/step-icon"
 import { Button } from "@/components/ui/button"
 import { useNow } from "@/lib/learn/clock"
 import { course, findStep, lessonOutline, lineOf, loadLesson, stepHref } from "@/lib/learn/course"
-import { applySession, isStepDone, skipExam, streak } from "@/lib/learn/progress"
+import { applySession, closeDraft, isStepDone, skipExam, streak } from "@/lib/learn/progress"
 import { buildStep, seeded } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
 
@@ -28,7 +28,6 @@ export function StepSession({ id }: { id: string }) {
   const [done, setDone] = useState<{ outcome: Outcome; xp: number; passed: boolean; missed: { de: string; fa: string }[] } | null>(null)
   const [started, setStarted] = useState(false)
   const exam = step.kind === "exam"
-  const following = course[course.indexOf(step) + 1]
 
   const build = useCallback(
     async (seed: number) => {
@@ -37,9 +36,12 @@ export function StepSession({ id }: { id: string }) {
     },
     [id],
   )
-  const session = useSession(build)
+  const session = useSession(id, build)
 
   if (!progress) return <SessionLoading />
+  const later = course.slice(course.indexOf(step) + 1)
+  // Stops of this lesson that were already done out of order are passed over.
+  const following = later.find((s) => s.lesson === step.lesson && !isStepDone(progress, s.id)) ?? later[0]
   if (session.failed) {
     return <SessionNotice title="درس بارگذاری نشد" text="اینترنت را بررسی کن و دوباره وارد این درس شو." />
   }
@@ -57,7 +59,7 @@ export function StepSession({ id }: { id: string }) {
     const repeat = isStepDone(getProgress(), id)
     const xp = passed ? (repeat ? 5 : exam ? 20 : 10) + (outcome.accuracy === 1 ? 5 : 0) : 5
     updateProgress((p) =>
-      applySession(p, {
+      applySession(closeDraft(p, id, Date.now()), {
         stepId: passed ? id : undefined,
         accuracy: outcome.accuracy,
         xp,
@@ -108,7 +110,8 @@ export function StepSession({ id }: { id: string }) {
     )
   }
   if (!session.items) return <SessionLoading />
-  if (exam && !started) {
+  // An exam that was left halfway goes straight on.
+  if (exam && !started && !session.saved) {
     return (
       <SessionNotice
         icon={<StepIcon kind="exam" />}
@@ -124,5 +127,5 @@ export function StepSession({ id }: { id: string }) {
       />
     )
   }
-  return <Player key={session.run} items={session.items} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
+  return <Player key={session.run} items={session.items} saved={session.saved} onSave={session.save} onRestart={session.restart} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
 }

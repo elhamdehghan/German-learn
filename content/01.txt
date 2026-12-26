@@ -1,6 +1,7 @@
-@lesson 1|A1|Ich und die anderen|من و بقیه|سلام کن، خودت رو معرفی کن و یه فرم ساده پر کن|Tübingen
+@lesson 1|A1|Ich und die anderen|من و بقیه|سلام کن، خودت رو معرفی کن، عددها رو یاد بگیر و یه فرم ساده پر کن|Tübingen
 @section hallo|alltag|سلام و حرف‌های روزمره|سلام و خداحافظی می‌کنی، حال می‌پرسی و مثل خود آلمانی‌ها جواب می‌دهی.|w0,a,s
 @section kurs|dialog|اولین روز کلاس|با بغل‌دستی‌ات آشنا می‌شوی: اسمت چیست، اهل کجایی، چه زبانی بلدی و چه می‌خوانی.|d,w3,w2
+@section zahlen|words|عددها|از صفر تا میلیارد می‌شماری: یکان و دهگان، صدگان، هزارگان، میلیون و میلیارد.|w4,w5,g3,g4,g5
 @section grammatik|grammar|گرامر|با سه قانون، جمله و سؤال ساده می‌سازی: صرف فعل، {sein} و جای فعل.|g0,g1,g2
 @section formular|form|فرم و مشخصات|یک فرم ثبت‌نام آلمانی را از اول تا آخر پر می‌کنی.|f,w1
 @w سلام و معرفی
@@ -55,6 +56,43 @@ arbeiten|er arbeitet, hat gearbeitet|کار کردن|Er arbeitet als Ingenieur.|
 das Gespräch|die Gespräche|گفت‌وگو|Das Gespräch ist interessant.|این گفت‌وگو جالب است.
 das Hobby|die Hobbys|سرگرمی|Mein Hobby ist Musik.|سرگرمی من موسیقی است.
 fragen|er fragt, hat gefragt|پرسیدن|Darf ich etwas fragen?|می‌توانم چیزی بپرسم؟
+@w صفر تا بیست
+null||صفر (۰)|Meine Hausnummer hat eine Null: zehn.|پلاک من یک صفر دارد: ده.
+eins||یک (۱)|Eins, zwei, drei, los!|یک، دو، سه، برو!
+zwei||دو (۲)|Ich spreche zwei Sprachen.|من دو زبان بلدم.
+drei||سه (۳)|Wir sind drei Freunde.|ما سه تا دوستیم.
+vier||چهار (۴)|Das Jahr hat vier Jahreszeiten.|سال چهار فصل دارد.
+fünf||پنج (۵)|Der Kurs beginnt in fünf Minuten.|کلاس پنج دقیقه‌ی دیگر شروع می‌شود.
+sechs||شش (۶)|Wir lernen sechs neue Wörter.|ما شش کلمه‌ی تازه یاد می‌گیریم.
+sieben||هفت (۷)|Eine Woche hat sieben Tage.|یک هفته هفت روز دارد.
+acht||هشت (۸)|Ich arbeite acht Stunden am Tag.|من روزی هشت ساعت کار می‌کنم.
+neun||نه (۹)|Das Kind ist neun Jahre alt.|این بچه نه ساله است.
+zehn||ده (۱۰)|Ich wohne seit zehn Jahren hier.|ده سال است که اینجا زندگی می‌کنم.
+elf||یازده (۱۱)|Eine Fußballmannschaft hat elf Spieler.|یک تیم فوتبال یازده بازیکن دارد.
+zwölf||دوازده (۱۲)|Ein Jahr hat zwölf Monate.|یک سال دوازده ماه دارد.
+dreizehn||سیزده (۱۳)|Meine Schwester ist dreizehn Jahre alt.|خواهرم سیزده ساله است.
+vierzehn||چهارده (۱۴)|Zwei Wochen sind vierzehn Tage.|دو هفته چهارده روز است.
+fünfzehn||پانزده (۱۵)|Die Pause dauert fünfzehn Minuten.|استراحت پانزده دقیقه طول می‌کشد.
+sechzehn||شانزده (۱۶)|Im Kurs sind sechzehn Studenten.|در کلاس شانزده دانشجو هستند.
+siebzehn||هفده (۱۷)|Mein Bruder ist siebzehn.|برادرم هفده ساله است.
+achtzehn||هجده (۱۸)|Mit achtzehn ist man erwachsen.|آدم در هجده سالگی بزرگسال است.
+neunzehn||نوزده (۱۹)|Ich wohne in Zimmer neunzehn.|من در اتاق نوزده زندگی می‌کنم.
+zwanzig||بیست (۲۰)|Das Ticket kostet zwanzig Euro.|بلیت بیست یورو است.
+@w سی تا میلیارد
+dreißig||سی (۳۰)|Der April hat dreißig Tage.|آوریل سی روز دارد.
+vierzig||چهل (۴۰)|Mein Lehrer ist vierzig Jahre alt.|معلم من چهل ساله است.
+fünfzig||پنجاه (۵۰)|Das Buch hat fünfzig Seiten.|این کتاب پنجاه صفحه دارد.
+sechzig||شصت (۶۰)|Eine Stunde hat sechzig Minuten.|یک ساعت شصت دقیقه دارد.
+siebzig||هفتاد (۷۰)|Meine Oma ist siebzig Jahre alt.|مادربزرگم هفتاد ساله است.
+achtzig||هشتاد (۸۰)|Mein Opa wird heute achtzig.|پدربزرگم امروز هشتاد ساله می‌شود.
+neunzig||نود (۹۰)|Ein Fußballspiel dauert neunzig Minuten.|یک بازی فوتبال نود دقیقه طول می‌کشد.
+hundert||صد (۱۰۰)|Ein Euro hat hundert Cent.|یک یورو صد سنت است.
+tausend||هزار (۱۰۰۰)|Ein Kilometer hat tausend Meter.|یک کیلومتر هزار متر است.
+zehntausend||ده هزار (۱۰٬۰۰۰)|Das Auto kostet zehntausend Euro.|این ماشین ده هزار یورو است.
+hunderttausend||صد هزار (۱۰۰٬۰۰۰)|In der Stadt wohnen hunderttausend Menschen.|در این شهر صد هزار نفر زندگی می‌کنند.
+die Million|die Millionen|میلیون (۱٬۰۰۰٬۰۰۰)|Köln hat eine Million Einwohner.|کلن یک میلیون نفر جمعیت دارد.
+die Milliarde|die Milliarden|میلیارد (۱٬۰۰۰٬۰۰۰٬۰۰۰)|Eine Milliarde hat neun Nullen.|یک میلیارد نُه صفر دارد.
+die Zahl|die Zahlen|عدد|Die Zahl ist sehr groß.|این عدد خیلی بزرگ است.
 @g Verben im Präsens|صرف فعل در زمان حال
 p در آلمانی ته فعل با فاعل عوض می‌شود. {-en} را از آخر مصدر بردار تا ریشه بماند، بعد پسوند هر شخص را بچسبان: {komm} + {-e} می‌شود {ich komme}.
 t |kommen|wohnen|arbeiten|heißen
@@ -107,6 +145,89 @@ x order|Wo wohnst du?|کجا زندگی می‌کنی؟
 x order|Sprechen Sie Deutsch?|شما آلمانی صحبت می‌کنید؟
 x gap|___ kommst du? Aus Spanien?|Woher|Wo,Wie,Was|اهل کجایی؟ اسپانیا؟|برای پرسیدن مبدأ woher می‌آید.
 x gap|___ heißen Sie?|Wie|Wo,Woher,Was|اسم شما چیست؟|برای پرسیدن اسم در آلمانی wie می‌آید، نه was.
+@g Zahlen von 13 bis 99|عددهای ۱۳ تا ۹۹
+p از ۱۳ تا ۱۹، یکان را می‌گویی و {-zehn} را به آن می‌چسبانی: {drei} + {zehn} می‌شود {dreizehn}. برای دهگان، {-zig} می‌آید: {vier} + {zig} می‌شود {vierzig}.
+p از ۲۱ به بعد، برعکس فارسی، **اول یکان** را می‌گویی، بعد {und} و بعد دهگان را، همه سرِ هم: {einundzwanzig} یعنی «یک و بیست».
+t عدد|یکان|und|دهگان
+r {21}|ein|und|zwanzig
+r {34}|vier|und|dreißig
+r {56}|sechs|und|fünfzig
+r {78}|acht|und|siebzig
+r {99}|neun|und|neunzig
+n پنج شکل بی‌قاعده را حفظ کن: {sechzehn} و {sechzig} بدون {s}، {siebzehn} و {siebzig} بدون {en}، و {dreißig} با {ß}. در {einundzwanzig} هم {eins} به {ein} تبدیل می‌شود.
+n شماره تلفن را رقم به رقم یا دوتا دوتا می‌خوانند. پشت تلفن به جای {zwei} خیلی وقت‌ها {zwo} می‌گویند تا با {drei} اشتباه نشود.
+e Ich bin fünfundzwanzig Jahre alt.|من بیست و پنج ساله‌ام.
+e Meine Hausnummer ist zweiundvierzig.|پلاک من چهل و دو است.
+x hear|vierundfünfzig|54|45;44;55|اول یکان گفته می‌شود: vier (۴)، بعد دهگان: fünfzig (۵۰).
+x hear|siebenunddreißig|37|73;27;36|اول یکان گفته می‌شود: sieben (۷)، بعد دهگان: dreißig (۳۰).
+x hear|sechzehn|16|60;66;6|آخر عدد -zehn می‌آید، پس بین ۱۳ و ۱۹ است؛ -zig یعنی دهگان.
+x hear|neunundachtzig|89|98;88;99|اول یکان گفته می‌شود: neun (۹)، بعد دهگان: achtzig (۸۰).
+x pick|{dreiundsechzig} کدام عدد است؟|63|36;33;66|اول یکان گفته می‌شود: drei (۳)، بعد دهگان: sechzig (۶۰).
+x pick|۴۸ به آلمانی چه می‌شود؟|achtundvierzig|vierundachtzig;vierzigundacht;achtzehnvierzig|اول یکان، بعد und و بعد دهگان.
+x pick|۱۷ به آلمانی چه می‌شود؟|siebzehn|siebenzehn;siebzig;zehnsieben|در siebzehn، آخرِ sieben می‌افتد.
+x type|___ ({21})|einundzwanzig|بیست و یک|eins قبل از und می‌شود ein.
+x type|___ ({30})|dreißig|سی|تنها دهگانی است که به جای -zig با -ßig نوشته می‌شود.
+x type|___ ({65})|fünfundsechzig|شصت و پنج|اول fünf، بعد und و بعد sechzig (بدون s).
+x type|___ ({92})|zweiundneunzig|نود و دو|اول zwei، بعد und و بعد neunzig.
+x order|Ich bin einunddreißig Jahre alt.|من سی و یک ساله‌ام.
+@g Hunderter und Tausender|صدگان و هزارگان
+p برای صدگان و هزارگان، تعداد را جلوی {hundert} و {tausend} می‌گذاری: {zweihundert}، {fünftausend}. از بزرگ به کوچک می‌روی و فقط دو رقم آخر، مثل قبل، برعکس خوانده می‌شود. همه‌ی عدد **یک کلمه‌ی سرِ هم** است.
+t عدد|به آلمانی
+r {101}|hunderteins
+r {200}|zweihundert
+r {345}|dreihundertfünfundvierzig
+r {999}|neunhundertneunundneunzig
+r {1.000}|tausend
+r {2.500}|zweitausendfünfhundert
+r {12.000}|zwölftausend
+r {70.300}|siebzigtausenddreihundert
+r {450.000}|vierhundertfünfzigtausend
+n نقطه و ویرگول در آلمانی برعکس انگلیسی است: {1.000} یعنی هزار و {1,5} یعنی یک و نیم.
+n {hundert} و {einhundert} هر دو درست است؛ {tausend} و {eintausend} هم همین‌طور. بین صدگان و بقیه‌ی عدد معمولاً {und} نمی‌آید: {hundertzwanzig}.
+n سال‌های ۱۱۰۰ تا ۱۹۹۹ را با صدگان می‌خوانند: {1998} می‌شود {neunzehnhundertachtundneunzig}. از ۲۰۰۰ به بعد مثل عدد معمولی است: {2026} می‌شود {zweitausendsechsundzwanzig}.
+e Die Wohnung kostet neunhundertfünfzig Euro.|اجاره‌ی خانه نهصد و پنجاه یورو است.
+e Ich bin neunzehnhundertachtundneunzig geboren.|من متولد ۱۹۹۸ هستم.
+x hear|dreihundertfünfundvierzig|345|354;453;335|بعد از صدگان، اول یکان می‌آید: fünf (۵) و بعد vierzig (۴۰).
+x hear|sechshundertsiebzehn|617|670;716;627|sechshundert یعنی ۶۰۰ و siebzehn یعنی ۱۷.
+x hear|zweitausendfünfhundert|2.500|5.200;2.050;250|zweitausend یعنی ۲۰۰۰ و fünfhundert یعنی ۵۰۰.
+x hear|vierzigtausend|40.000|14.000;4.000;400.000|vierzig یعنی ۴۰؛ ۱۴ می‌شود vierzehn.
+x hear|achthunderttausend|800.000|80.000;8.000;108.000|achthundert یعنی ۸۰۰، پس هشتصد هزار.
+x hear|neunzehnhundertneunundachtzig|1989|1998;1889;1899|سال‌های قبل از ۲۰۰۰ با صدگان خوانده می‌شوند: neunzehnhundert یعنی ۱۹۰۰.
+x pick|{siebenhundertachtunddreißig} کدام عدد است؟|738|783;837;728|بعد از ۷۰۰ اول یکان می‌آید: acht (۸) و بعد dreißig (۳۰).
+x pick|در آلمان {3.000} یعنی چند؟|سه هزار|سه;سیصد;سی هزار|در آلمانی نقطه هزارگان را جدا می‌کند و ویرگول نشانه‌ی اعشار است.
+x gap|zwei___ (200)|hundert|tausend,zig,zehn|دویست|hundert یعنی صد، پس zweihundert دویست است.
+x gap|fünf___ (5000)|tausend|hundert,zig,zehn|پنج هزار|tausend یعنی هزار، پس fünftausend پنج هزار است.
+x type|___ ({400})|vierhundert|چهارصد|تعداد جلوی hundert می‌آید و به آن می‌چسبد.
+x type|___ ({621})|sechshunderteinundzwanzig|ششصد و بیست و یک|اول sechshundert، بعد einundzwanzig، همه سرِ هم.
+x type|___ ({3.000})|dreitausend|سه هزار|تعداد جلوی tausend می‌آید و به آن می‌چسبد.
+x type|___ ({15.000})|fünfzehntausend|پانزده هزار|fünfzehn و tausend به هم می‌چسبند.
+x order|Das Handy kostet dreihundertzwanzig Euro.|این موبایل سیصد و بیست یورو است.
+@g Millionen und Milliarden|میلیون و میلیارد
+p {Million} و {Milliarde} برخلاف {hundert} و {tausend} **اسم** هستند: با حرف بزرگ و جدا نوشته می‌شوند و از دو به بعد جمع می‌شوند.
+t به آلمانی|عدد
+r eine Million|یک میلیون
+r zwei Millionen|دو میلیون
+r eins Komma fünf Millionen|یک و نیم میلیون
+r zehn Millionen|ده میلیون
+r hundert Millionen|صد میلیون
+r eine Milliarde|یک میلیارد
+r drei Milliarden|سه میلیارد
+p بقیه‌ی عدد بعد از یک فاصله می‌آید: {2.300.000} می‌شود {zwei Millionen dreihunderttausend}.
+n هر دو مؤنث‌اند، برای همین {eine Million} درست است، نه {ein Million}. نام‌ها هم گول‌زننده‌اند: {Milliarde} یعنی میلیارد، ولی {Billion} در آلمانی یعنی **هزار میلیارد**.
+e Berlin hat fast vier Millionen Einwohner.|برلین تقریباً چهار میلیون نفر جمعیت دارد.
+e Das kostet zwei Milliarden Euro.|این دو میلیارد یورو خرج دارد.
+x hear|drei Millionen|3.000.000|300.000;30.000.000;3.000|Million یعنی ۱ با شش صفر.
+x hear|zwölf Millionen|12.000.000|20.000.000;12.000;2.000.000|zwölf یعنی ۱۲؛ ۲۰ می‌شود zwanzig.
+x hear|fünf Milliarden|5.000.000.000|5.000.000;50.000.000;500.000|Milliarde یعنی ۱ با نه صفر.
+x hear|eine Million zweihunderttausend|1.200.000|1.020.000;2.100.000;1.000.200|eine Million یعنی ۱٬۰۰۰٬۰۰۰ و zweihunderttausend یعنی ۲۰۰٬۰۰۰.
+x pick|«هشت میلیون» به آلمانی چه می‌شود؟|acht Millionen|acht Million;achtmillionen;achthundert Millionen|Million اسم است: جدا، با حرف بزرگ و از دو به بعد جمع.
+x pick|{Milliarde} یعنی چه؟|میلیارد|میلیون;هزار میلیارد;صد هزار|میلیون می‌شود Million و هزار میلیارد می‌شود Billion.
+x gap|Hamburg hat fast zwei ___ Einwohner.|Millionen|Million,Tausend,Milliarde|هامبورگ تقریباً دو میلیون نفر جمعیت دارد.|از دو به بعد جمع می‌آید: Millionen.
+x gap|Das Haus kostet ___ Million Euro.|eine|ein,einen,eins|این خانه یک میلیون یورو است.|Million مؤنث است: die Million، پس eine Million.
+x gap|Auf der Erde leben über acht ___ Menschen.|Milliarden|Milliarde,Tausend,Hundert|روی زمین بیش از هشت میلیارد نفر زندگی می‌کنند.|از دو به بعد جمع می‌آید: Milliarden.
+x type|sechs ___ ({6.000.000})|Millionen|شش میلیون|Million اسم است و جمعش Millionen می‌شود.
+x type|vier ___ ({4.000.000.000})|Milliarden|چهار میلیارد|Milliarde اسم است و جمعش Milliarden می‌شود.
+x order|Die Stadt hat drei Millionen Einwohner.|این شهر سه میلیون نفر جمعیت دارد.
 @d اولین روز کلاس|سارا و طارق روز اول دوره‌ی تابستانی کنار هم می‌نشینند.
 f Sara|Hallo! Ist hier noch frei?|سلام! اینجا خالیه؟
 m Tarik|Ja, klar. Ich bin Tarik. Und wie heißt du?|آره، حتماً. من طارقم. اسم تو چیه؟

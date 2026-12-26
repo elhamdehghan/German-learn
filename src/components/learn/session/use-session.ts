@@ -2,31 +2,49 @@
 
 import { useCallback, useEffect, useState } from "react"
 
-import { getProgress } from "@/lib/learn/store"
+import { closeDraft, type Draft, openDraft, saveDraft } from "@/lib/learn/progress"
+import { announceSaved, getProgress, updateQuietly } from "@/lib/learn/store"
 import type { Item } from "@/lib/learn/types"
 
-export type SessionState = { run: number; items: Item[] | null; failed: boolean }
+export type SessionState = { run: number; items: Item[] | null; saved?: Draft; failed: boolean }
 
-/** Builds the questions in the browser, new for every attempt. */
-export function useSession(build: (seed: number) => Promise<Item[]>) {
+/** Goes on with the session left under `draftKey`, or builds new questions. `days` is how long it can be picked up. */
+export function useSession(draftKey: string, build: (seed: number) => Promise<Item[]>, days?: number) {
   const [run, setRun] = useState(0)
   const [state, setState] = useState<SessionState>({ run: 0, items: null, failed: false })
 
   useEffect(() => {
     let alive = true
-    build(Date.now()).then(
-      (items) => {
-        // With microphone exercises switched off there is always something else left to do.
-        const wanted = getProgress().settings.speak ? items : items.filter((item) => item.t !== "speak")
-        if (alive) setState({ run, items: wanted, failed: false })
-      },
+    const saved = openDraft(getProgress(), draftKey, Date.now(), days)
+    const load = async () => {
+      if (saved) return saved.items
+      const items = await build(Date.now())
+      // With microphone exercises switched off there is always something else left to do.
+      return getProgress().settings.speak ? items : items.filter((item) => item.t !== "speak")
+    }
+    load().then(
+      (items) => alive && setState({ run, items, saved, failed: false }),
       () => alive && setState({ run, items: null, failed: true }),
     )
     return () => {
       alive = false
     }
-  }, [build, run])
+  }, [draftKey, build, days, run])
+
+  // Leaving the session is the moment to upload where it stopped.
+  useEffect(() => announceSaved, [])
 
   const again = useCallback(() => setRun((n) => n + 1), [])
-  return { ...(state.run === run ? state : { run, items: null, failed: false }), again }
+  const restart = useCallback(() => {
+    updateQuietly((p) => closeDraft(p, draftKey, Date.now()))
+    again()
+  }, [draftKey, again])
+  const { items } = state
+  const save = useCallback(
+    (at: Pick<Draft, "queue" | "reached" | "replies">) => {
+      if (items) updateQuietly((p) => saveDraft(p, draftKey, { ...at, items, at: Date.now() }))
+    },
+    [draftKey, items],
+  )
+  return { ...(state.run === run ? state : { run, items: null, saved: undefined, failed: false }), again, restart, save }
 }

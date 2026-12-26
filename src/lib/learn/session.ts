@@ -1,3 +1,4 @@
+import { clueOf, type NounIndex, pluralOf, wrongPlurals } from "./nouns"
 import type { WordState } from "./progress"
 import type { Exercise, Grammar, GrammarExercise, Item, Lesson, Phrase, Sound, SoundItem, Step, StepKind, Word } from "./types"
 
@@ -29,7 +30,8 @@ const sample = <T>(list: readonly T[], count: number, rng: Rng) => shuffle(list,
 /** Three wrong options: same kind of word first, never one with the same meaning or spelling. */
 function rivals(word: Word, pool: readonly Word[], field: "de" | "fa", rng: Rng): string[] {
   const seen = new Set([word[field]])
-  const kind = (w: Word) => (w.art ? "noun" : /^(sich )?[a-zäöüß ]+en$|^er /.test(w.de) ? "verb" : "other")
+  // A number carries its digits in the translation; next to other words it would give itself away.
+  const kind = (w: Word) => (/\([۰-۹٬]+\)$/.test(w.fa) ? "number" : w.art ? "noun" : /^(sich )?[a-zäöüß ]+en$|^er /.test(w.de) ? "verb" : "other")
   const usable = shuffle(pool, rng).filter((w) => w.id !== word.id && w.fa !== word.fa && w.de !== word.de)
   usable.sort((a, b) => Number(kind(b) === kind(word)) - Number(kind(a) === kind(word)))
   const out: string[] = []
@@ -92,6 +94,27 @@ export function article(word: Word): Made | null {
     fa: word.fa,
     answer: word.art,
     reveal: word.a,
+  }
+}
+
+/** Singular to plural. One wrong answer keeps the old article, because forgetting "die" is the usual slip. */
+export function plural(word: Word, rng: Rng): Made | null {
+  const form = pluralOf(word)
+  if (!form || !word.art) return null
+  const answer = `die ${form}`
+  const trap = word.art === "die" ? [] : [`${word.art} ${form}`]
+  const wrong = [...trap, ...wrongPlurals(word).map((guess) => `die ${guess}`)].slice(0, 3)
+  if (wrong.length < 2) return null
+  return {
+    t: "choice",
+    wordId: word.id,
+    ask: "جمعش چی می‌شه؟",
+    prompt: word.de,
+    hint: word.fa,
+    reveal: word.fa2,
+    options: shuffle([answer, ...wrong], rng).map((text) => ({ text })),
+    answer,
+    solution: answer,
   }
 }
 
@@ -219,6 +242,17 @@ export function grammarItem(x: GrammarExercise, rng: Rng, topic?: string): Made 
         ask: x.q,
         options: shuffle([x.answer, ...x.options], rng).map((text) => ({ text })),
         answer: x.answer,
+        why: x.why,
+      }
+    case "hear":
+      return {
+        t: "choice",
+        topic,
+        ask: "گوش کن. کدوم عدد رو شنیدی؟",
+        audio: x.a,
+        options: shuffle([x.answer, ...x.options], rng).map((text) => ({ text })),
+        answer: x.answer,
+        solution: `{${x.de}}: {${x.answer}}`,
         why: x.why,
       }
     case "order": {
@@ -413,6 +447,8 @@ type Known = Record<string, WordState>
 
 const SECTION_WORDS = 8
 const SECTION_GRAMMAR = 18
+/** Next to words, so the practice doesn't get too long. */
+const SECTION_GRAMMAR_MIXED = 12
 
 /** The words that need practice most: never asked first, then the weakest. */
 function neediest(words: readonly Word[], known: Known, rng: Rng): Word[] {
@@ -427,14 +463,6 @@ function sectionSession(lesson: Lesson, parts: readonly string[], rng: Rng, know
   const words = lesson.words.filter((_, i) => has(`w${i}`)).flatMap((g) => g.items)
   const items: Item[] = []
 
-  if (topics.length) {
-    const each = Math.ceil(SECTION_GRAMMAR / topics.length)
-    items.push(
-      ...topics
-        .flatMap((topic) => sample(topic.exercises.map((x) => grammarItem(x, rng, topic.fa)).filter(present), each, rng))
-        .sort((a, b) => effort(a) - effort(b)),
-    )
-  }
   // The conversation comes first: its questions need the ear, not the memory.
   if (has("d")) items.push(...dialogSession(lesson, rng))
   if (words.length) {
@@ -447,6 +475,15 @@ function sectionSession(lesson: Lesson, parts: readonly string[], rng: Rng, know
       const [written, spoken] = chosen.filter((w) => !sentences.some((s) => s.wordId === w.id))
       items.push(...sentences, typeWord(written), speakLine(spoken.ex, spoken.exFa, spoken.ea, spoken.id))
     }
+  }
+  // Rules come after the words they are built from.
+  if (topics.length) {
+    const each = Math.ceil((words.length ? SECTION_GRAMMAR_MIXED : SECTION_GRAMMAR) / topics.length)
+    items.push(
+      ...topics
+        .flatMap((topic) => sample(topic.exercises.map((x) => grammarItem(x, rng, topic.fa)).filter(present), each, rng))
+        .sort((a, b) => effort(a) - effort(b)),
+    )
   }
   if (has("a")) {
     const all = lesson.alltag
@@ -488,11 +525,37 @@ export function buildSession(lesson: Lesson, kind: StepKind, index: number, rng:
   }
 }
 
+/** New words of the "لغت" tab: see four, use them at once, then meet all of them again in another way. */
+export function vocabSession(words: readonly Word[], pool: readonly Word[], index: NounIndex, rng: Rng): Item[] {
+  const items: Item[] = []
+  for (let start = 0; start < words.length; start += 4) {
+    const group = words.slice(start, start + 4)
+    items.push(...group.map((word): Item => ({ t: "word", word, clue: clueOf(word, index) ?? undefined })))
+    items.push(...shuffle(group, rng).map((word) => article(word) ?? meaning(word, pool, rng)))
+  }
+  const again = shuffle(words, rng).map((word, i) => (i % 2 || !word.art ? reverse(word, pool, rng) : listenMeaning(word, pool, rng)))
+  const plurals = shuffle(words, rng).map((word) => plural(word, rng)).filter(present).slice(0, 4)
+  items.push(...shuffle([...again, ...plurals], rng))
+  const pairs = sample(distinctMeanings(words), 5, rng)
+  if (pairs.length >= 3) items.push(match(pairs))
+  // Writing comes last, and only for words that are fun to type on a phone.
+  items.push(...shuffle(words, rng).filter((w) => w.de.length <= 16 && !/[ .!?…]/.test(w.noun ?? w.de)).slice(0, 2).map(typeWord))
+  return items
+}
+
+export const DRILL_SIZE = 15
+
+/** One thing only, quickly: der, die, das or the plural. `words` come in order of need. */
+export function drillItems(kind: "article" | "plural", words: readonly Word[], rng: Rng): Made[] {
+  return words.map((word) => (kind === "article" ? article(word) : plural(word, rng))).filter(present).slice(0, DRILL_SIZE)
+}
+
 /** Review: the better a word is known, the harder the question. */
 export function reviewItems(words: readonly { word: Word; box: number }[], pool: readonly Word[], rng: Rng): Made[] {
   return shuffle(words, rng).map(({ word, box }, i) => {
     if (box <= 1) return i % 2 ? listenMeaning(word, pool, rng) : meaning(word, pool, rng)
     if (box === 2) return i % 2 ? (article(word) ?? reverse(word, pool, rng)) : reverse(word, pool, rng)
+    if (box === 3 && i % 2) return plural(word, rng) ?? dictation(word)
     if (box === 3) return order(word.ex, word.exFa, word.ea, rng, word.id) ?? dictation(word)
     return i % 2 ? typeWord(word) : dictation(word)
   })
@@ -504,7 +567,7 @@ export const isTeaching = (item: Item) =>
 export function clipsOf(item: Item): string[] {
   switch (item.t) {
     case "word":
-      return [item.word.a, item.word.ea]
+      return [item.word.a, item.word.fa2, item.word.ea].filter((clip): clip is string => Boolean(clip))
     case "phrase":
       return [item.phrase.a]
     case "dialog":

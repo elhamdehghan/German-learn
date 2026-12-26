@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button"
 import { EmptyState, EmptyStateActions, EmptyStateDescription, EmptyStateIcon, EmptyStateTitle } from "@/components/ui/empty-state"
 import { Skeleton } from "@/components/ui/skeleton"
 import { useNow } from "@/lib/learn/clock"
-import { type DictionaryWord, loadDictionary, stepHref } from "@/lib/learn/course"
+import { type DictionaryWord, loadDictionary, loadVocabulary, stepHref, type Vocabulary } from "@/lib/learn/course"
 import { currentStep, dueWords, weakWords } from "@/lib/learn/progress"
 import { useProgress } from "@/lib/learn/store"
 import type { Word } from "@/lib/learn/types"
@@ -27,6 +27,18 @@ export function useDictionary() {
     }
   }, [])
   return words
+}
+
+export function useVocabulary() {
+  const [vocabulary, setVocabulary] = useState<Vocabulary | null>(null)
+  useEffect(() => {
+    let alive = true
+    loadVocabulary().then((data) => alive && setVocabulary(data)).catch(() => {})
+    return () => {
+      alive = false
+    }
+  }, [])
+  return vocabulary
 }
 
 export function Review() {

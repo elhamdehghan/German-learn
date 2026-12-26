@@ -6,6 +6,7 @@ import { emptyProgress, mergeProgress, parseProgress, type Progress, type Settin
 
 const KEY = "einstieg.progress"
 const DEVICE_KEY = "einstieg.device"
+const OWNER_KEY = "einstieg.owner"
 
 let current: Progress | null = null
 let device = ""
@@ -26,7 +27,8 @@ export function getProgress(): Progress {
     // Another tab saved: join its work with ours instead of overwriting it.
     window.addEventListener("storage", (event) => {
       if (event.key !== KEY) return
-      current = mergeProgress(current ?? emptyProgress(), read())
+      // Removed means signed out over there: nothing of it may come back from here.
+      current = event.newValue === null ? emptyProgress() : mergeProgress(current ?? emptyProgress(), read())
       listeners.forEach((notify) => notify())
     })
   }
@@ -45,6 +47,15 @@ function write(next: Progress) {
 
 export function updateProgress(change: (progress: Progress) => Progress) {
   write(change(getProgress()))
+  announceSaved()
+}
+
+/** Kept on this device at once, but not uploaded after every single answer. */
+export function updateQuietly(change: (progress: Progress) => Progress) {
+  write(change(getProgress()))
+}
+
+export function announceSaved() {
   savedListeners.forEach((notify) => notify())
 }
 
@@ -55,7 +66,28 @@ export function absorbProgress(remote: Progress): Progress {
 }
 
 export function clearProgress() {
-  write(emptyProgress())
+  current = emptyProgress()
+  device = ""
+  try {
+    for (const key of [KEY, DEVICE_KEY, OWNER_KEY]) localStorage.removeItem(key)
+  } catch {}
+  listeners.forEach((notify) => notify())
+}
+
+/** Ties the progress on this device to one account. What belongs to someone else is never mixed in. */
+export function claimProgress(user: string) {
+  try {
+    const owner = localStorage.getItem(OWNER_KEY)
+    if (owner === user) return
+    if (owner) clearProgress()
+    localStorage.setItem(OWNER_KEY, user)
+  } catch {}
+}
+
+export function releaseProgress() {
+  try {
+    localStorage.removeItem(OWNER_KEY)
+  } catch {}
 }
 
 export function onProgressSaved(listener: () => void) {

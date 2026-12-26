@@ -1,3 +1,5 @@
+import type { Clue } from "./nouns"
+
 export type Voice = "m" | "f"
 export type Article = "der" | "die" | "das"
 
@@ -9,6 +11,7 @@ export type Word = {
   /** Plural of a noun, or "er geht, ist gegangen" for a verb. */
   forms?: string
   fa: string
+  /** Empty for a few words of the lists, such as nationalities. */
   ex: string
   exFa: string
   /** Audio clip ids: the word, its example and its forms. */
@@ -29,6 +32,8 @@ export type GrammarExercise =
   | { t: "type"; q: string; answer: string; fa: string; why: string; a?: string }
   | { t: "order"; de: string; fa: string; a: string }
   | { t: "pick"; q: string; answer: string; options: string[]; why: string }
+  /** A spoken number; the options are digits. */
+  | { t: "hear"; de: string; answer: string; options: string[]; why: string; a: string }
 
 export type Grammar = { de: string; fa: string; blocks: GrammarBlock[]; exercises: GrammarExercise[] }
 export type DialogLine = { v: Voice; name: string; de: string; fa: string; a: string }
@@ -47,7 +52,7 @@ export type FormPerson = { text: string; fa: string; values: string[] }
 /** A German form. The first person is the filled-in sample, the others are for practice. */
 export type Form = { de: string; fa: string; labels: FormField[]; people: FormPerson[] }
 /** Several parts of a lesson behind one stop. */
-export type Section = { key: string; kind: "alltag" | "dialog" | "grammar" | "form"; title: string; goal: string; parts: string[] }
+export type Section = { key: string; kind: "words" | "alltag" | "dialog" | "grammar" | "form"; title: string; goal: string; parts: string[] }
 
 export type Lesson = {
   n: number
@@ -89,12 +94,16 @@ export type Step = {
 
 /** One screen of a session. Teaching screens have no right or wrong answer. */
 export type Item =
-  | { t: "word"; word: Word }
+  | { t: "word"; word: Word; clue?: Clue }
   | { t: "phrase"; phrase: Phrase }
   | { t: "explain"; grammar: Grammar }
   | { t: "dialog"; dialog: Dialog }
   | { t: "sound"; sound: Sound }
   | ({ wordId?: string; topic?: string } & Exercise)
+
+/** `null` means it doesn't count: skipped speaking, or a match with slips.
+ * `given`, `line` and `fields` hold the answer itself, to show it again when the learner goes back. */
+export type Reply = { ok: boolean | null; title?: string; note?: string; given?: string; line?: number[]; fields?: string[] }
 
 export type Choice = { text: string; ipa?: string }
 export type Exercise =

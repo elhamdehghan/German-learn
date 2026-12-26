@@ -5,7 +5,7 @@ import { useState } from "react"
 
 import { useNow } from "@/lib/learn/clock"
 import { lessonHref, loadDictionary } from "@/lib/learn/course"
-import { applySession, dueWords, streak, weakWords } from "@/lib/learn/progress"
+import { applySession, closeDraft, dueWords, streak, weakWords } from "@/lib/learn/progress"
 import { match, reviewItems, seeded, shuffle } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
 
@@ -15,6 +15,8 @@ import { Result } from "./result"
 import { useSession } from "./use-session"
 
 const SIZE = 15
+/** Only picked up within a day; after that other words are due. */
+const DRAFT = "review"
 
 async function build(seed: number) {
   const rng = seeded(seed)
@@ -41,7 +43,7 @@ export function ReviewSession() {
   const progress = useProgress()
   const now = useNow()
   const [outcome, setOutcome] = useState<Outcome | null>(null)
-  const session = useSession(build)
+  const session = useSession(DRAFT, build, 1)
 
   if (!progress) return <SessionLoading />
   if (session.failed) return <SessionNotice title="مرور بارگذاری نشد" text="اینترنت را بررسی کن و دوباره امتحان کن." />
@@ -68,9 +70,12 @@ export function ReviewSession() {
     <Player
       key={session.run}
       items={session.items}
+      saved={session.saved}
+      onSave={session.save}
+      onRestart={session.restart}
       onExit={() => router.push("/review")}
       onDone={(result) => {
-        updateProgress((p) => applySession(p, { accuracy: result.accuracy, xp: 10, words: result.words, now: Date.now(), device: deviceId() }))
+        updateProgress((p) => applySession(closeDraft(p, DRAFT, Date.now()), { accuracy: result.accuracy, xp: 10, words: result.words, now: Date.now(), device: deviceId() }))
         setOutcome(result)
       }}
     />

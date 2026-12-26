@@ -15,8 +15,9 @@ import { Card } from "@/components/ui/card"
 import { ControlSizeProvider } from "@/components/ui/control-size"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Toggle } from "@/components/ui/toggle"
-import { stepHref } from "@/lib/learn/course"
-import { isStepDone } from "@/lib/learn/progress"
+import { practiceHref } from "@/lib/learn/course"
+import { useNow } from "@/lib/learn/clock"
+import { isStepDone, openDraft } from "@/lib/learn/progress"
 import { useProgress } from "@/lib/learn/store"
 import type { Dialog, Form, Lesson, Phrase, Step } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
@@ -27,25 +28,25 @@ type Tab = { key: string; label: string; content: ReactNode }
 function tabsOf(lesson: Lesson, parts: readonly string[]): Tab[] {
   const tabs: Tab[] = []
   const topics = lesson.grammar.filter((_, i) => parts.includes(`g${i}`))
-  if (topics.length) {
-    tabs.push({
-      key: "g",
-      label: "گرامر",
-      content: (
-        <div className="flex flex-col gap-10">
-          {topics.map((topic) => (
-            <section key={topic.de} className="flex flex-col gap-4">
-              <h2 className="text-lg leading-snug font-bold"><Rich>{topic.fa}</Rich></h2>
-              <GrammarBlocks blocks={topic.blocks} />
-            </section>
-          ))}
-        </div>
-      ),
-    })
-  }
   for (const key of parts) {
     const group = key.startsWith("w") ? lesson.words[Number(key.slice(1))] : undefined
     if (group) tabs.push({ key, label: group.title, content: <WordList words={group.items} examples /> })
+    if (key.startsWith("g") && !tabs.some((tab) => tab.key === "g")) {
+      tabs.push({
+        key: "g",
+        label: "قاعده‌ها",
+        content: (
+          <div className="flex flex-col gap-10">
+            {topics.map((topic) => (
+              <section key={topic.de} className="flex flex-col gap-4">
+                <h2 className="text-lg leading-snug font-bold"><Rich>{topic.fa}</Rich></h2>
+                <GrammarBlocks blocks={topic.blocks} />
+              </section>
+            ))}
+          </div>
+        ),
+      })
+    }
     if (key === "d") tabs.push({ key, label: "گفت‌وگو", content: <Conversation dialog={lesson.dialog} /> })
     if (key === "a") tabs.push({ key, label: "اصطلاح‌ها", content: <PhraseList phrases={lesson.alltag} /> })
     if (key === "f" && lesson.form) tabs.push({ key, label: "فرم نمونه", content: <SampleForm form={lesson.form} /> })
@@ -69,11 +70,13 @@ function tabsOf(lesson: Lesson, parts: readonly string[]): Tab[] {
 /** Everything a section teaches on one page, with its practice always one tap away. */
 export function SectionPage({ lesson, step }: { lesson: Lesson; step: Step }) {
   const progress = useProgress()
+  const now = useNow()
   const parts = step.parts ?? []
   const tabs = tabsOf(lesson, parts)
   const words = lesson.words.filter((_, i) => parts.includes(`w${i}`)).flatMap((group) => group.items)
 
   const done = progress !== null && isStepDone(progress, step.id)
+  const draft = progress && openDraft(progress, step.id, now)
   const practised = progress ? words.filter((word) => progress.words[word.id]).length : 0
 
   return (
@@ -115,8 +118,8 @@ export function SectionPage({ lesson, step }: { lesson: Lesson; step: Step }) {
             </p>
           )}
           <Button asChild color="primary" fullWidth>
-            <Link href={`${stepHref(step)}/ueben`}>
-              {step.kind === "form" ? "تمرین کن و فرم را پر کن" : done ? "یک دور تمرین دیگر" : "شروع تمرین"}
+            <Link href={practiceHref(step)}>
+              {draft ? "ادامهٔ تمرین" : step.kind === "form" ? "تمرین کن و فرم را پر کن" : done ? "یک دور تمرین دیگر" : "شروع تمرین"}
             </Link>
           </Button>
         </Footer>
