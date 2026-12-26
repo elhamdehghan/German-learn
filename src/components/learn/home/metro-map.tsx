@@ -18,9 +18,10 @@ import {
   DrawerTitle,
 } from "@/components/ui/drawer"
 import { outline, stepHref, stepsOf } from "@/lib/learn/course"
-import { currentStep, isLessonDone, isLessonOpen, isStepDone, lessonProgress, type Progress } from "@/lib/learn/progress"
+import { useNow } from "@/lib/learn/clock"
+import { draftShare, isLessonDone, isLessonOpen, isStepDone, lessonProgress, nextStep, openDraft, type Progress } from "@/lib/learn/progress"
 import type { LessonOutline } from "@/lib/learn/types"
-import { formatNumber } from "@/lib/persian"
+import { formatNumber, formatPercent } from "@/lib/persian"
 import { cn } from "@/lib/utils"
 
 const LINES = [
@@ -29,7 +30,8 @@ const LINES = [
 ] as const
 
 export function MetroMap({ progress }: { progress: Progress }) {
-  const here = currentStep(progress)
+  const now = useNow()
+  const here = nextStep(progress, now)?.step
   const [open, setOpen] = useState<number | null>(here?.lesson ?? null)
   const [asked, setAsked] = useState<LessonOutline | null>(null)
 
@@ -51,6 +53,7 @@ export function MetroMap({ progress }: { progress: Progress }) {
                 lesson={lesson}
                 line={line}
                 progress={progress}
+                now={now}
                 nextStep={here?.lesson === lesson.n ? here.id : undefined}
                 expanded={open === lesson.n}
                 last={i === list.length - 1}
@@ -93,6 +96,7 @@ type StationProps = {
   lesson: LessonOutline
   line: "U1" | "U2"
   progress: Progress
+  now: number
   /** Id of the stop the train waits at, when it is in this lesson. */
   nextStep?: string
   expanded: boolean
@@ -101,7 +105,7 @@ type StationProps = {
   onLocked: () => void
 }
 
-function Station({ lesson, line, progress, nextStep, expanded, last, onToggle, onLocked }: StationProps) {
+function Station({ lesson, line, progress, now, nextStep, expanded, last, onToggle, onLocked }: StationProps) {
   const steps = stepsOf(lesson)
   const done = isLessonDone(progress, lesson.n)
   const current = nextStep !== undefined
@@ -153,6 +157,7 @@ function Station({ lesson, line, progress, nextStep, expanded, last, onToggle, o
           {steps.map((step) => {
             const stepDone = isStepDone(progress, step.id)
             const next = step.id === nextStep
+            const draft = openDraft(progress, step.id, now)
             const accuracy = progress.done[step.id]?.acc
             const row = (
               <>
@@ -172,7 +177,7 @@ function Station({ lesson, line, progress, nextStep, expanded, last, onToggle, o
                   <span className="text-xs font-normal text-muted-foreground">
                     {stepLabel(step)}
                     {accuracy !== undefined && <> · دقت {formatNumber(Math.round(accuracy * 100))}٪</>}
-                    {next && " · ایستگاه بعدی"}
+                    {draft ? ` · نیمه‌کاره، ${formatPercent(draftShare(draft))}` : next && " · ایستگاه بعدی"}
                   </span>
                 </span>
                 {stepDone && <CheckIcon className="size-5 text-success-subtle-foreground" aria-label="تمام شده" />}

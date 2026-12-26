@@ -6,7 +6,7 @@ const AUDIO_LIMIT = 1500
 const ASSET_LIMIT = 400
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(PAGES).then((cache) => cache.addAll(["/", "/review", "/guide", "/profile"])))
+  event.waitUntil(caches.open(PAGES).then((cache) => cache.addAll(["/", "/words", "/review", "/guide", "/profile"])))
   self.skipWaiting()
 })
 

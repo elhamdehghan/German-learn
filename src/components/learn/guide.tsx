@@ -13,7 +13,8 @@ import { SearchField } from "@/components/ui/search-field"
 import { Skeleton } from "@/components/ui/skeleton"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { lineOf, outline } from "@/lib/learn/course"
-import { formatNumber, toSearchKey } from "@/lib/persian"
+import { searchWords } from "@/lib/learn/search"
+import { formatNumber } from "@/lib/persian"
 
 export function Guide() {
   return (
@@ -57,9 +58,6 @@ function GrammarIndex() {
   )
 }
 
-const germanKey = (text: string) =>
-  text.toLowerCase().replace(/ß/g, "ss").replace(/ä|ae/g, "a").replace(/ö|oe/g, "o").replace(/ü|ue/g, "u")
-
 const PAGE = 40
 
 function Dictionary() {
@@ -67,20 +65,7 @@ function Dictionary() {
   const [query, setQuery] = useState("")
   const [limit, setLimit] = useState(PAGE)
   const wanted = useDeferredValue(query.trim())
-  const index = useMemo(
-    () => words?.map((word) => ({ word, de: germanKey(`${word.de} ${word.forms ?? ""}`), fa: toSearchKey(word.fa) })) ?? [],
-    [words],
-  )
-  const found = useMemo(() => {
-    if (!wanted) return index.map((entry) => entry.word)
-    const de = germanKey(wanted)
-    const fa = toSearchKey(wanted)
-    // Matches at the start of a word come first.
-    return index
-      .filter((entry) => entry.de.includes(de) || entry.fa.includes(fa))
-      .sort((a, b) => Number(` ${b.de} ${b.fa}`.includes(` ${de}`)) - Number(` ${a.de} ${a.fa}`.includes(` ${de}`)))
-      .map((entry) => entry.word)
-  }, [index, wanted])
+  const found = useMemo(() => (wanted ? searchWords(words ?? [], wanted) : (words ?? [])), [words, wanted])
 
   return (
     <div className="flex flex-col gap-4">

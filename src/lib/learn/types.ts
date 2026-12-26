@@ -1,3 +1,5 @@
+import type { Clue } from "./nouns"
+
 export type Voice = "m" | "f"
 export type Article = "der" | "die" | "das"
 
@@ -9,6 +11,7 @@ export type Word = {
   /** Plural of a noun, or "er geht, ist gegangen" for a verb. */
   forms?: string
   fa: string
+  /** Empty for a few words of the lists, such as nationalities. */
   ex: string
   exFa: string
   /** Audio clip ids: the word, its example and its forms. */
@@ -91,12 +94,16 @@ export type Step = {
 
 /** One screen of a session. Teaching screens have no right or wrong answer. */
 export type Item =
-  | { t: "word"; word: Word }
+  | { t: "word"; word: Word; clue?: Clue }
   | { t: "phrase"; phrase: Phrase }
   | { t: "explain"; grammar: Grammar }
   | { t: "dialog"; dialog: Dialog }
   | { t: "sound"; sound: Sound }
   | ({ wordId?: string; topic?: string } & Exercise)
+
+/** `null` means it doesn't count: skipped speaking, or a match with slips.
+ * `given`, `line` and `fields` hold the answer itself, to show it again when the learner goes back. */
+export type Reply = { ok: boolean | null; title?: string; note?: string; given?: string; line?: number[]; fields?: string[] }
 
 export type Choice = { text: string; ipa?: string }
 export type Exercise =

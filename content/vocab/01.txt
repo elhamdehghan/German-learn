@@ -1,0 +1,214 @@
+@w فرم و مشخصات
+der Name
+der Vorname
+der Familienname|die Familiennamen|نام فامیل|Mein Familienname ist lang.|نام فامیلم طولانی است.
+der Nachname
+die Straße
+die Hausnummer
+die Postleitzahl
+der Wohnort
+die Adresse
+die E-Mail-Adresse
+die Nationalität
+das Telefon
+die Telefonnummer
+die Vorwahl|die Vorwahlen|پیش‌شماره|Die Vorwahl von Berlin ist 030.|پیش‌شمارهٔ برلین ۰۳۰ است.
+das Handy
+die Handynummer|die Handynummern|شماره موبایل|Hast du meine Handynummer?|شماره موبایلم را داری؟
+@w زبان یاد گرفتن
+die Sprache
+die Muttersprache
+die Zielsprache|die Zielsprachen|زبان مقصد|Meine Zielsprache ist Deutsch.|زبان مقصد من آلمانی است.
+die Sprachschule|die Sprachschulen|آموزشگاه زبان|Die Sprachschule ist im Zentrum.|آموزشگاه زبان در مرکز شهر است.
+das Sprachenzentrum|die Sprachenzentren|مرکز زبان دانشگاه|Das Sprachenzentrum öffnet um neun.|مرکز زبان ساعت نه باز می‌شود.
+der Kurs
+der Intensivkurs|die Intensivkurse|دورهٔ فشرده|Der Intensivkurs dauert vier Wochen.|دورهٔ فشرده چهار هفته طول می‌کشد.
+der Vorbereitungskurs|die Vorbereitungskurse|دورهٔ آمادگی|Der Vorbereitungskurs hilft sehr.|دورهٔ آمادگی خیلی کمک می‌کند.
+der Sommerkurs|die Sommerkurse|دورهٔ تابستانی|Der Sommerkurs beginnt im Juli.|دورهٔ تابستانی در ژوئیه شروع می‌شود.
+der Kursteilnehmer|die Kursteilnehmer|شرکت‌کنندهٔ دوره (مرد)|Ein Kursteilnehmer kommt aus Peru.|یکی از شرکت‌کننده‌ها اهل پرو است.
+die Kursteilnehmerin|die Kursteilnehmerinnen|شرکت‌کنندهٔ دوره (زن)
+der Tandempartner|die Tandempartner|هم‌تمرین زبان (مرد)|Mein Tandempartner lernt Persisch.|هم‌تمرین من فارسی یاد می‌گیرد.
+die Tandempartnerin|die Tandempartnerinnen|هم‌تمرین زبان (زن)
+das Gespräch
+lernen
+verstehen
+sprechen
+fragen
+schreiben|er schreibt, hat geschrieben|نوشتن|Ich schreibe eine E-Mail.|من یک ایمیل می‌نویسم.
+buchstabieren
+@w دانشگاه و رشته‌ها
+die Universität
+der Student
+die Studentin
+der Studierende|die Studierenden|دانشجو (مرد، رسمی)
+die Studierende|die Studierenden|دانشجو (زن، رسمی)
+der Professor|die Professoren|استاد دانشگاه (مرد)|Der Professor hat heute keine Zeit.|استاد امروز وقت ندارد.
+die Professorin|die Professorinnen|استاد دانشگاه (زن)
+das Studienfach|die Studienfächer|رشتهٔ تحصیلی|Mein Studienfach ist Chemie.|رشتهٔ تحصیلی من شیمی است.
+studieren
+die Architektur|(nur Singular)|معماری|Sie studiert Architektur in Wien.|او در وین معماری می‌خواند.
+die Wirtschaft|(nur Singular)|اقتصاد|Die Wirtschaft wächst langsam.|اقتصاد آرام رشد می‌کند.
+die Wirtschaftswissenschaften|(nur Plural)|علوم اقتصادی|Er studiert Wirtschaftswissenschaften.|او علوم اقتصادی می‌خواند.
+die Chemie|(nur Singular)|شیمی|Chemie ist mein Lieblingsfach.|شیمی درس محبوب من است.
+die Elektrotechnik|(nur Singular)|مهندسی برق|Elektrotechnik ist nicht einfach.|مهندسی برق آسان نیست.
+die Germanistik|(nur Singular)|زبان و ادبیات آلمانی|Mina studiert Germanistik.|مینا ادبیات آلمانی می‌خواند.
+die Informatik|(nur Singular)|علوم کامپیوتر|Informatik ist sehr beliebt.|علوم کامپیوتر خیلی پرطرفدار است.
+Jura|(nur Plural)|حقوق (رشته)|Mein Bruder studiert Jura.|برادرم حقوق می‌خواند.
+die Rechtswissenschaften|(nur Plural)|علوم حقوقی
+die Kulturwissenschaften|(nur Plural)|مطالعات فرهنگی
+die Mathematik|(nur Singular)|ریاضی|Mathematik macht mir Spaß.|ریاضی برایم لذت‌بخش است.
+die Medizin|(nur Singular)|پزشکی|Medizin dauert lange.|پزشکی طولانی است.
+die Philosophie|(nur Singular)|فلسفه|Er liebt Philosophie.|او عاشق فلسفه است.
+die Physik|(nur Singular)|فیزیک|Physik beginnt um zehn.|کلاس فیزیک ساعت ده شروع می‌شود.
+@w کار و شغل
+der Lehrer
+die Lehrerin
+der Sprachlehrer|die Sprachlehrer|معلم زبان|Der Sprachlehrer kommt aus Bonn.|معلم زبان اهل بن است.
+der Deutschlehrer|die Deutschlehrer|معلم آلمانی|Unser Deutschlehrer ist lustig.|معلم آلمانی ما بامزه است.
+der Ingenieur|die Ingenieure|مهندس (مرد)|Mein Vater ist Ingenieur.|پدرم مهندس است.
+die Ingenieurin|die Ingenieurinnen|مهندس (زن)
+der Schüler|die Schüler|دانش‌آموز (پسر)|Der Schüler liest laut.|دانش‌آموز بلند می‌خواند.
+die Schülerin|die Schülerinnen|دانش‌آموز (دختر)
+der Schriftsteller|die Schriftsteller|نویسنده (مرد)|Der Schriftsteller lebt in Prag.|نویسنده در پراگ زندگی می‌کند.
+die Schriftstellerin|die Schriftstellerinnen|نویسنده (زن)
+das Praktikum
+arbeiten
+@w اسم‌های دیگر
+das Hobby
+das Auto|die Autos|ماشین|Das Auto ist zu teuer.|این ماشین زیادی گران است.
+das Genie|die Genies|نابغه|Du bist ein Genie!|تو نابغه‌ای!
+die Zahl
+der Nobelpreis|die Nobelpreise|جایزهٔ نوبل|Sie bekommt den Nobelpreis.|او جایزهٔ نوبل می‌گیرد.
+die Million
+die Milliarde
+das Interview|die Interviews|مصاحبه|Das Interview ist kurz.|مصاحبه کوتاه است.
+die Literatur|die Literaturen|ادبیات|Persische Literatur ist sehr alt.|ادبیات فارسی خیلی قدیمی است.
+@w فعل‌ها
+heißen
+kommen
+sich vorstellen
+wohnen
+machen|er macht, hat gemacht|انجام دادن، درست کردن|Was machst du heute?|امروز چه کار می‌کنی؟
+beginnen|er beginnt, hat begonnen|شروع شدن، شروع کردن|Der Film beginnt um acht.|فیلم ساعت هشت شروع می‌شود.
+sein
+@w صفت‌ها
+gut||خوب|Das ist eine gute Idee.|این فکر خوبی است.
+neu
+polyglott||چندزبانه|Meine Tante ist polyglott.|خاله‌ام چندزبانه است.
+international||بین‌المللی|Unser Kurs ist international.|کلاس ما بین‌المللی است.
+beliebt
+nett||مهربان، خوش‌برخورد|Die Nachbarn sind nett.|همسایه‌ها خوش‌برخوردند.
+groß
+sympathisch
+interessant||جالب|Das Buch ist interessant.|کتاب جالب است.
+alt
+@w قیدها و کلمه‌های کوچک
+auch||هم، همچنین|Ich komme auch mit.|من هم می‌آیم.
+noch||هنوز|Er schläft noch.|او هنوز خواب است.
+noch nicht||هنوز نه|Ich bin noch nicht fertig.|هنوز آماده نیستم.
+schon||دیگر، از پیش|Bist du schon da?|رسیده‌ای؟
+dort
+hier||اینجا|Hier ist es ruhig.|اینجا آرام است.
+jetzt
+ein bisschen||یک کم|Ich bin ein bisschen müde.|یک کم خسته‌ام.
+zusammen||با هم|Wir kochen zusammen.|ما با هم آشپزی می‌کنیم.
+Wie?||چطور؟|Wie geht es dir?|حالت چطور است؟
+Wo?||کجا؟|Wo ist mein Handy?|موبایلم کجاست؟
+Woher?||از کجا؟|Woher kommst du?|اهل کجایی؟
+aus||از (اهل جایی)|Ich komme aus Shiraz.|من اهل شیرازم.
+in||در، توی|Sie arbeitet in Köln.|او در کلن کار می‌کند.
+denn||چون، زیرا|Ich bleibe hier, denn es regnet.|اینجا می‌مانم، چون باران می‌آید.
+ja
+@w عبارت‌ها
+Herzlich willkommen!||خوش آمدید!
+Freut mich!||خوشوقتم!
+Viel Spaß!||خوش بگذرد!
+Was fällt auf?||چه چیزی به چشم می‌آید؟
+@w قاره‌ها
+Afrika||آفریقا|Kenia liegt in Afrika.|کنیا در آفریقاست.
+Amerika||آمریکا (قاره)|Kolumbus kam nach Amerika.|کلمب به آمریکا رسید.
+Asien||آسیا|Der Iran liegt in Asien.|ایران در آسیاست.
+Australien||استرالیا|In Australien ist jetzt Sommer.|در استرالیا الان تابستان است.
+Europa||اروپا|Wir reisen durch Europa.|در اروپا سفر می‌کنیم.
+@w کشورها
+Argentinien||آرژانتین
+Brasilien||برزیل
+China||چین
+Deutschland
+Frankreich||فرانسه
+Großbritannien||بریتانیا
+der Irak||عراق|Bagdad liegt im Irak.|بغداد در عراق است.
+Italien||ایتالیا
+Japan||ژاپن
+Kolumbien||کلمبیا
+die Niederlande|(nur Plural)|هلند|Er wohnt in den Niederlanden.|او در هلند زندگی می‌کند.
+Marokko||مراکش
+Polen||لهستان
+Portugal||پرتغال
+Russland||روسیه
+Schweden||سوئد
+Serbien||صربستان
+Spanien||اسپانیا
+die Türkei
+Ungarn||مجارستان
+die USA|(nur Plural)|ایالات متحدهٔ آمریکا|Meine Tante lebt in den USA.|خاله‌ام در آمریکا زندگی می‌کند.
+@w زبان‌ها
+Spanisch||زبان اسپانیایی
+Portugiesisch||زبان پرتغالی
+Chinesisch||زبان چینی
+Deutsch
+Französisch||زبان فرانسوی
+Englisch
+Arabisch||زبان عربی
+Italienisch||زبان ایتالیایی
+Japanisch||زبان ژاپنی
+Niederländisch||زبان هلندی
+Polnisch||زبان لهستانی
+Russisch||زبان روسی
+Schwedisch||زبان سوئدی
+Serbisch||زبان صربی
+Türkisch||زبان ترکی
+Ungarisch||زبان مجاری
+@w ملیت‌ها
+der Argentinier|die Argentinier|مرد آرژانتینی
+die Argentinierin|die Argentinierinnen|زن آرژانتینی
+der Brasilianer|die Brasilianer|مرد برزیلی
+die Brasilianerin|die Brasilianerinnen|زن برزیلی
+der Chinese|die Chinesen|مرد چینی
+die Chinesin|die Chinesinnen|زن چینی
+der Deutsche|die Deutschen|مرد آلمانی
+die Deutsche|die Deutschen|زن آلمانی
+der Franzose|die Franzosen|مرد فرانسوی
+die Französin|die Französinnen|زن فرانسوی
+der Engländer|die Engländer|مرد انگلیسی
+die Engländerin|die Engländerinnen|زن انگلیسی
+der Iraker|die Iraker|مرد عراقی
+die Irakerin|die Irakerinnen|زن عراقی
+der Italiener|die Italiener|مرد ایتالیایی
+die Italienerin|die Italienerinnen|زن ایتالیایی
+der Japaner|die Japaner|مرد ژاپنی
+die Japanerin|die Japanerinnen|زن ژاپنی
+der Kolumbianer|die Kolumbianer|مرد کلمبیایی
+die Kolumbianerin|die Kolumbianerinnen|زن کلمبیایی
+der Niederländer|die Niederländer|مرد هلندی
+die Niederländerin|die Niederländerinnen|زن هلندی
+der Marokkaner|die Marokkaner|مرد مراکشی
+die Marokkanerin|die Marokkanerinnen|زن مراکشی
+der Pole|die Polen|مرد لهستانی
+die Polin|die Polinnen|زن لهستانی
+der Portugiese|die Portugiesen|مرد پرتغالی
+die Portugiesin|die Portugiesinnen|زن پرتغالی
+der Russe|die Russen|مرد روس
+die Russin|die Russinnen|زن روس
+der Schwede|die Schweden|مرد سوئدی
+die Schwedin|die Schwedinnen|زن سوئدی
+der Serbe|die Serben|مرد صرب
+die Serbin|die Serbinnen|زن صرب
+der Spanier|die Spanier|مرد اسپانیایی
+die Spanierin|die Spanierinnen|زن اسپانیایی
+der Türke|die Türken|مرد ترک
+die Türkin|die Türkinnen|زن ترک
+der Ungar|die Ungarn|مرد مجار
+die Ungarin|die Ungarinnen|زن مجار
+der Amerikaner|die Amerikaner|مرد آمریکایی
+die Amerikanerin|die Amerikanerinnen|زن آمریکایی

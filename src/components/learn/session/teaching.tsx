@@ -5,20 +5,19 @@ import { useEffect, useRef, useState } from "react"
 import { ChatIcon, PlayIcon, QuoteIcon, RefreshIcon } from "@/components/icons"
 import { AudioButton } from "@/components/learn/audio-button"
 import { GrammarBlocks } from "@/components/learn/grammar-blocks"
-import { articleTone, De, GermanWord, Ipa, Rich } from "@/components/learn/text"
-import { Badge } from "@/components/ui/badge"
+import { De, GermanWord, Ipa, Rich } from "@/components/learn/text"
+import { WordCard } from "@/components/learn/word-card"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { IconTile } from "@/components/ui/list-row"
 import { Toggle } from "@/components/ui/toggle"
 import { play, stop } from "@/lib/learn/audio"
-import type { Article, Dialog, DialogLine, Grammar, Phrase, Sound, Word } from "@/lib/learn/types"
+import type { Clue } from "@/lib/learn/nouns"
+import type { Dialog, DialogLine, Grammar, Phrase, Sound, Word } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
 import { cn } from "@/lib/utils"
 
 import { Ask, Footer, Screen } from "./frame"
-
-const GENDER: Record<Article, string> = { der: "مذکر", die: "مؤنث", das: "خنثی" }
 
 function Continue({ onNext, label = "ادامه" }: { onNext: () => void; label?: string }) {
   return (
@@ -39,40 +38,13 @@ export function useAutoPlay(clip: string | undefined) {
   }, [clip])
 }
 
-export function WordScreen({ word, onNext }: { word: Word; onNext: () => void }) {
+export function WordScreen({ word, clue, onNext }: { word: Word; clue?: Clue; onNext: () => void }) {
   useAutoPlay(word.a)
   return (
     <>
       <Screen>
         <Ask>کلمهٔ تازه</Ask>
-        <Card className="gap-0 overflow-hidden p-0">
-          <div className="flex flex-col items-center gap-4 px-6 py-8 text-center">
-            {word.art && (
-              <Badge className={articleTone[word.art]}>
-                {GENDER[word.art]}
-              </Badge>
-            )}
-            <GermanWord de={word.de} className="text-3xl leading-snug font-bold text-balance" />
-            <p className="text-lg text-muted-foreground"><Rich>{word.fa}</Rich></p>
-            <AudioButton clip={word.a} label="پخش تلفظ کلمه" />
-          </div>
-          {word.forms && (
-            <div className="flex items-center justify-between gap-3 border-t border-border-subtle px-4 py-2">
-              <span className="text-sm text-muted-foreground">{word.art ? "جمع" : "صرف"}</span>
-              <span className="flex min-w-0 items-center gap-1">
-                <De className="font-medium">{word.forms}</De>
-                {word.fa2 && <AudioButton clip={word.fa2} label="پخش این شکل" />}
-              </span>
-            </div>
-          )}
-          <div className="flex items-center gap-3 border-t border-border-subtle bg-muted px-4 py-4">
-            <div className="flex min-w-0 flex-1 flex-col gap-1">
-              <De className="self-start text-lg leading-snug font-medium">{word.ex}</De>
-              <p className="text-sm text-muted-foreground">{word.exFa}</p>
-            </div>
-            <AudioButton clip={word.ea} label="پخش جملهٔ نمونه" />
-          </div>
-        </Card>
+        <WordCard word={word} clue={clue} />
       </Screen>
       <Continue onNext={onNext} />
     </>

@@ -29,7 +29,7 @@ NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
 
 | Path | What |
 | --- | --- |
-| `content/` | the lessons as text |
+| `content/` | the lessons as text; `content/vocab/` holds the word lists of the «لغت» tab |
 | `src/lib/learn/course.ts` | order of the stops |
 | `src/lib/learn/session.ts` | turns a lesson into questions |
 | `src/lib/learn/answers.ts` | what counts as right |

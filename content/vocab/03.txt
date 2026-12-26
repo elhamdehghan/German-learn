@@ -1,0 +1,202 @@
+@w میوه و سبزی
+der Apfel
+die Weintraube|die Weintrauben|انگور|Die Weintrauben sind süß.|انگورها شیرین‌اند.
+die Orange|die Orangen|پرتقال|Die Orange kommt aus Spanien.|این پرتقال از اسپانیا آمده.
+die Erdbeere
+die Banane
+die Bohne|die Bohnen|لوبیا|Die Bohnen kochen eine Stunde.|لوبیاها یک ساعت می‌پزند.
+die Karotte
+der Champignon|die Champignons|قارچ دکمه‌ای|Pizza mit Champignons, bitte.|پیتزا با قارچ لطفاً.
+die Gurke
+@w گوشت، ماهی و لبنیات
+das Fleisch
+das Hackfleisch|(nur Singular)|گوشت چرخ‌کرده|Für die Soße brauche ich Hackfleisch.|برای سس گوشت چرخ‌کرده لازم دارم.
+das Bio-Fleisch|(nur Singular)|گوشت ارگانیک|Bio-Fleisch ist teurer.|گوشت ارگانیک گران‌تر است.
+das Steak|die Steaks|استیک|Das Steak ist noch roh.|استیک هنوز خام است.
+die Wurst|die Würste|سوسیس، کالباس|Die Wurst liegt auf dem Grill.|سوسیس روی گریل است.
+die Geflügelfleischwurst|die Geflügelfleischwürste|کالباس مرغ
+der Thunfisch|die Thunfische|ماهی تن|Salat mit Thunfisch, bitte.|سالاد با تن ماهی لطفاً.
+das Milchprodukt|die Milchprodukte|فراوردهٔ لبنی|Er isst keine Milchprodukte.|او لبنیات نمی‌خورد.
+der Joghurt|die Joghurts|ماست|Der Joghurt steht im Kühlschrank.|ماست توی یخچال است.
+der Käse
+der Gouda|die Goudas|پنیر گودا|Der Gouda kommt aus Holland.|پنیر گودا هلندی است.
+die Milch
+die Butter
+das Ei
+@w نان و غلات
+das Brot
+das Vollkornbrot|die Vollkornbrote|نان سبوس‌دار|Vollkornbrot ist gesund.|نان سبوس‌دار سالم است.
+das Schwarzbrot|die Schwarzbrote|نان سیاه
+das Brötchen
+die Teigwaren|(nur Plural)|انواع پاستا|Teigwaren findest du in Regal drei.|پاستاها در قفسهٔ سه هستند.
+das Mehl|(nur Singular)|آرد|Das Mehl ist alle.|آرد تمام شده.
+der Reis
+das Müsli|die Müslis|موسلی|Zum Frühstück esse ich Müsli.|برای صبحانه موسلی می‌خورم.
+@w شیرینی، نوشیدنی و ادویه
+der Zucker|(nur Singular)|شکر|Ohne Zucker, bitte.|بدون شکر لطفاً.
+die Marmelade|die Marmeladen|مربا|Die Marmelade ist aus Kirschen.|این مربا از گیلاس است.
+der Keks|die Kekse|بیسکویت|Möchtest du einen Keks?|یک بیسکویت می‌خواهی؟
+die Praline|die Pralinen|شکلات مغزدار|Ich schenke ihr Pralinen.|به او شکلات مغزدار هدیه می‌دهم.
+die Schokolade
+der Tee|die Tees|چای|Der Tee ist zu heiß.|چای زیادی داغ است.
+der Orangensaft|die Orangensäfte|آب پرتقال|Der Orangensaft ist frisch.|آب پرتقال تازه است.
+das Salz|die Salze|نمک|Hier fehlt Salz.|اینجا نمک کم دارد.
+der Pfeffer|(nur Singular)|فلفل|Der Pfeffer ist scharf.|فلفل تند است.
+das Öl|die Öle|روغن|Das Öl ist heiß.|روغن داغ است.
+der Senf|(nur Singular)|خردل|Eine Bratwurst mit Senf, bitte.|یک سوسیس با خردل لطفاً.
+die Kartoffelchips|(nur Plural)|چیپس|Wer hat die Kartoffelchips gegessen?|چیپس‌ها را کی خورده؟
+die Konserve|die Konserven|کنسرو|Konserven halten lange.|کنسروها مدت زیادی می‌مانند.
+die Tiefkühlkost|(nur Singular)|غذای منجمد|Tiefkühlkost ist praktisch.|غذای منجمد کارراه‌انداز است.
+die Mayonnaise|(nur Singular)|سس مایونز|Pommes mit Mayonnaise, bitte.|سیب‌زمینی با مایونز لطفاً.
+@w بسته‌بندی و مقدار
+die Flasche
+das Glas
+der Becher|die Becher|لیوان کاغذی یا پلاستیکی|Ein Becher Joghurt kostet einen Euro.|یک ظرف ماست یک یورو است.
+die Packung
+das Päckchen|die Päckchen|بستهٔ کوچک|Das Päckchen ist für dich.|این بستهٔ کوچک مال توست.
+die Schachtel|die Schachteln|قوطی، جعبهٔ کوچک|In der Schachtel sind Fotos.|در جعبه چند عکس است.
+die Tafel|die Tafeln|تخته (شکلات)|Eine Tafel Schokolade, bitte.|یک تخته شکلات لطفاً.
+der Beutel|die Beutel|کیسه|Der Reis ist im Beutel.|برنج توی کیسه است.
+die Tüte|die Tüten|پاکت، کیسهٔ خرید|Brauchen Sie eine Tüte?|پاکت لازم دارید؟
+die Tube|die Tuben|تیوب|Die Tube ist fast leer.|تیوب تقریباً خالی است.
+die Schale|die Schalen|سبد کوچک، کاسه|Eine Schale Erdbeeren, bitte.|یک سبد توت‌فرنگی لطفاً.
+das Stück
+am Stück||یک‌تکه، برش‌نخورده|Den Käse bitte am Stück.|پنیر را یک‌تکه بدهید لطفاً.
+geschnitten||برش‌خورده|Das Brot bitte geschnitten.|نان را برش‌خورده بدهید لطفاً.
+das Kilo|die Kilos|کیلو|Ein Kilo Tomaten, bitte.|یک کیلو گوجه لطفاً.
+das Gramm|die Gramme|گرم (وزن)|Ich brauche 200 Gramm Käse.|۲۰۰ گرم پنیر لازم دارم.
+das Pfund|die Pfunde|نیم کیلو، پوند|Ein Pfund Kaffee, bitte.|نیم کیلو قهوه لطفاً.
+der Liter|die Liter|لیتر|Kauf bitte einen Liter Milch.|لطفاً یک لیتر شیر بخر.
+@w خرید
+der Supermarkt
+das Lebensmittel|die Lebensmittel|مادهٔ غذایی|Lebensmittel sind teuer geworden.|مواد غذایی گران شده‌اند.
+das Produkt
+die Theke|die Theken|پیشخان|Bitte bestellen Sie an der Theke.|لطفاً جلوی پیشخان سفارش دهید.
+die Frischetheke|die Frischetheken|پیشخان مواد تازه
+die Käsetheke|die Käsetheken|پیشخان پنیر
+die Fleischtheke|die Fleischtheken|پیشخان گوشت
+die Bäckerei
+der Prospekt|die Prospekte|بروشور تبلیغاتی|Im Prospekt steht ein Rabatt.|در بروشور تخفیفی نوشته.
+das Angebot
+der Einkaufszettel|die Einkaufszettel|یادداشت خرید|Der Einkaufszettel liegt zu Hause.|یادداشت خرید در خانه مانده.
+die Einkaufsliste|die Einkaufslisten|فهرست خرید|Milch steht auf der Einkaufsliste.|شیر در فهرست خرید هست.
+der Kunde
+die Kundin|die Kundinnen|مشتری (زن)
+der Verkäufer
+die Verkäuferin|die Verkäuferinnen|فروشنده (زن)
+der Kassierer|die Kassierer|صندوق‌دار (مرد)|Der Kassierer gibt mir das Wechselgeld.|صندوق‌دار بقیهٔ پول را می‌دهد.
+die Kassiererin|die Kassiererinnen|صندوق‌دار (زن)
+@w دیدنی‌ها
+der Hafen
+das Museum
+der Strand
+die Insel
+der Fluss|die Flüsse|رودخانه|Der Fluss ist hier breit.|رودخانه اینجا پهن است.
+der Berg
+die Kirche
+das Denkmal|die Denkmäler|بنای یادبود|Das Denkmal steht am Marktplatz.|بنای یادبود در میدان بازار است.
+der Ausflug
+die Landkarte|die Landkarten|نقشهٔ جغرافیا|Die Landkarte hängt an der Wand.|نقشه به دیوار آویزان است.
+besichtigen
+@w وقت‌های روز
+am Morgen||صبح (وقتِ صبح)|Am Morgen trinke ich Tee.|صبح چای می‌خورم.
+morgens||صبح‌ها|Morgens bin ich müde.|صبح‌ها خسته‌ام.
+am Vormittag||پیش از ظهر|Am Vormittag habe ich Uni.|پیش از ظهر دانشگاه دارم.
+vormittags||پیش از ظهرها
+am Mittag||ظهر|Am Mittag essen wir warm.|ظهر غذای گرم می‌خوریم.
+mittags||ظهرها
+am Nachmittag||بعدازظهر|Am Nachmittag lerne ich.|بعدازظهر درس می‌خوانم.
+nachmittags||بعدازظهرها
+in der Nacht||شب، نیمه‌شب|In der Nacht ist es still.|شب همه‌جا ساکت است.
+nachts||شب‌ها|Nachts arbeitet der Bäcker.|نانوا شب‌ها کار می‌کند.
+@w هوا
+die Sonne scheint||آفتابی است، آفتاب می‌تابد|Heute scheint die Sonne den ganzen Tag.|امروز تمام روز آفتابی است.
+es schneit
+es regnet
+es ist bewölkt||هوا ابری است|In London ist es bewölkt.|هوای لندن ابری است.
+es ist windig||باد می‌آید|Am Meer ist es windig.|کنار دریا باد می‌آید.
+es ist sonnig||هوا آفتابی است|In Rom ist es sonnig.|هوای رم آفتابی است.
+es ist kalt||هوا سرد است|Im Januar ist es kalt.|در ژانویه هوا سرد است.
+es ist warm||هوا گرم است|Im Mai ist es warm.|در ماه مه هوا گرم است.
+@w دانشگاه
+die Vorlesung
+die Klausur
+die Mensa
+die Sprechstunde|die Sprechstunden|ساعت مراجعه|Die Sprechstunde ist am Mittwoch.|ساعت مراجعه چهارشنبه است.
+die Übung
+das Tutorium|die Tutorien|کلاس رفع اشکال|Das Tutorium leitet eine Studentin.|کلاس رفع اشکال را یک دانشجو اداره می‌کند.
+das Referat|die Referate|ارائهٔ کلاسی|Morgen halte ich ein Referat.|فردا ارائه دارم.
+das Semester
+der Termin
+der Gesprächstermin|die Gesprächstermine|قرار گفت‌وگو
+der Kommilitone|die Kommilitonen|هم‌دانشگاهی (مرد)|Mein Kommilitone schreibt alles mit.|هم‌دانشگاهی‌ام همه‌چیز را یادداشت می‌کند.
+die Kommilitonin|die Kommilitoninnen|هم‌دانشگاهی (زن)
+das Stipendium
+der Stundenplan|die Stundenpläne|برنامهٔ کلاسی|Mein Stundenplan ist voll.|برنامهٔ کلاسی‌ام پر است.
+jobben
+@w کار و شغل
+die Bürokraft|die Bürokräfte|کارمند اداری|Die Firma sucht eine Bürokraft.|شرکت دنبال کارمند اداری است.
+der Programmierer|die Programmierer|برنامه‌نویس (مرد)|Der Programmierer findet den Fehler.|برنامه‌نویس خطا را پیدا می‌کند.
+die Programmiererin|die Programmiererinnen|برنامه‌نویس (زن)
+der Sänger|die Sänger|خواننده (مرد)|Der Sänger hat eine tiefe Stimme.|خواننده صدای بمی دارد.
+die Sängerin|die Sängerinnen|خواننده (زن)
+das Zeitmanagement|(nur Singular)|مدیریت زمان|Gutes Zeitmanagement kann man lernen.|مدیریت زمان یادگرفتنی است.
+der Kalender
+der Terminkalender|die Terminkalender|تقویم قرارها|Mein Terminkalender ist leer.|تقویم قرارهایم خالی است.
+@w اسم‌های دیگر
+die Zeit
+die Freizeit
+der Stress|(nur Singular)|استرس|Vor der Prüfung habe ich Stress.|قبل از امتحان استرس دارم.
+die Grippe|(nur Singular)|آنفلوانزا|Er liegt mit Grippe im Bett.|او با آنفلوانزا توی تخت است.
+das Pech|(nur Singular)|بدشانسی|So ein Pech!|چه بدشانسی‌ای!
+das Glück|(nur Singular)|شانس، خوشبختی|Viel Glück!|موفق باشی!
+der Pullover|die Pullover|پلیور|Der Pullover ist aus Wolle.|این پلیور پشمی است.
+die Mahlzeit
+das Frühstück|die Frühstücke|صبحانه|Das Frühstück ist fertig.|صبحانه آماده است.
+das Mittagessen|die Mittagessen|ناهار|Das Mittagessen ist um eins.|ناهار ساعت یک است.
+das Abendessen|die Abendessen|شام|Nach dem Abendessen lese ich.|بعد از شام کتاب می‌خوانم.
+@w فعل‌ها
+treffen
+duschen|er duscht, hat geduscht|دوش گرفتن|Ich dusche immer morgens.|همیشه صبح‌ها دوش می‌گیرم.
+frühstücken
+schlafen
+besuchen
+planen
+halten|er hält, hat gehalten|نگه داشتن، ایستادن|Der Bus hält vor der Schule.|اتوبوس جلوی مدرسه می‌ایستد.
+finden|er findet, hat gefunden|پیدا کردن، به نظر کسی آمدن|Ich finde meine Brille nicht.|عینکم را پیدا نمی‌کنم.
+dauern|er dauert, hat gedauert|طول کشیدن|Der Flug dauert zwei Stunden.|پرواز دو ساعت طول می‌کشد.
+@w صفت‌ها
+lecker
+süß||شیرین، بامزه|Die Melone ist süß.|خربزه شیرین است.
+ausverkauft||تمام‌شده (بلیت، کالا)|Das Konzert ist ausverkauft.|بلیت‌های کنسرت تمام شده.
+billig
+teuer
+stressig||پراسترس|Die Woche war stressig.|هفتهٔ پراسترسی بود.
+langweilig
+krank
+gesund||سالم|Obst ist gesund.|میوه سالم است.
+toll||عالی، محشر|Dein Kleid ist toll!|لباست محشر است!
+früh||زود|Ich stehe früh auf.|زود بیدار می‌شوم.
+@w قیدها و کلمه‌های کوچک
+wirklich||واقعاً|Das ist wirklich schön.|این واقعاً قشنگ است.
+hoffentlich||امیدوارم، ان‌شاءالله|Hoffentlich regnet es nicht.|امیدوارم باران نیاید.
+leider
+zum Glück||خوشبختانه|Zum Glück habe ich den Schlüssel.|خوشبختانه کلید را دارم.
+immer
+meistens
+oft
+manchmal
+selten||به‌ندرت|Wir gehen selten ins Kino.|به‌ندرت سینما می‌رویم.
+nie
+morgen
+wohl||احتمالاً، انگار|Er ist wohl müde.|انگار خسته است.
+Wie viel?||چقدر؟|Wie viel kostet das?|این چقدر است؟
+Wie viele?||چند تا؟|Wie viele Eier brauchst du?|چند تا تخم‌مرغ لازم داری؟
+Wohin?||به کجا؟|Wohin fährst du?|کجا می‌روی؟
+nach||به (شهر و کشور)|Ich fliege nach Teheran.|به تهران پرواز می‌کنم.
+@w عبارت‌ها
+Das ist schade.||حیف شد.
+Gute Besserung!||زود خوب شوی! بلا دور!
+Ich habe viel zu tun.||خیلی کار دارم.
+Tut mir leid.||متأسفم.
+dabeihaben|er hat dabei, hat dabeigehabt|همراه خود داشتن|Hast du einen Stift dabei?|خودکار همراهت هست؟
