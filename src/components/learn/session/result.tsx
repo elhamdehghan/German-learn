@@ -29,13 +29,15 @@ export type ResultProps = {
   again?: { label: string; onClick: () => void }
   next?: { href: string; label: string }
   onRetry?: () => void
+  /** Way on after a failed exam. */
+  skip?: { label: string; onClick: () => void }
   /** Where the quiet button leads; the map by default. */
   back?: { href: string; label: string }
   celebrate?: boolean
 }
 
 export function Result(props: ResultProps) {
-  const { passed, title, text, ticket, accuracy, xp, streak, weakTopics = [], missed = [], missedTitle = "کلمه‌هایی که برمی‌گردند به مرور", again, next, onRetry, celebrate, back = { href: "/", label: "برگشت به نقشه" } } = props
+  const { passed, title, text, ticket, accuracy, xp, streak, weakTopics = [], missed = [], missedTitle = "کلمه‌هایی که برمی‌گردند به مرور", again, next, onRetry, skip, celebrate, back = { href: "/", label: "برگشت به نقشه" } } = props
 
   useEffect(() => {
     if (!passed) return
@@ -95,6 +97,7 @@ export function Result(props: ResultProps) {
         <footer className="sticky bottom-0 border-t border-border-subtle bg-background">
           <div className="mx-auto flex w-full max-w-xl flex-col gap-2 px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
             {onRetry && !passed && <Button color="primary" fullWidth onClick={onRetry}>دوباره امتحان می‌کنم</Button>}
+            {skip && !passed && <Button variant="outline" fullWidth onClick={skip.onClick}>{skip.label}</Button>}
             {again && passed && <Button color="primary" fullWidth onClick={again.onClick}>{again.label}</Button>}
             {next && passed && (
               <Button asChild color="primary" fullWidth>

@@ -1,11 +1,14 @@
 "use client"
 
+import Link from "next/link"
 import { useRouter } from "next/navigation"
 import { useCallback, useState } from "react"
 
+import { StepIcon } from "@/components/learn/step-icon"
+import { Button } from "@/components/ui/button"
 import { useNow } from "@/lib/learn/clock"
 import { course, findStep, lessonOutline, lineOf, loadLesson, stepHref } from "@/lib/learn/course"
-import { applySession, closeDraft, isStepDone, isStepOpen, streak } from "@/lib/learn/progress"
+import { applySession, closeDraft, isStepDone, skipExam, streak } from "@/lib/learn/progress"
 import { buildStep, seeded } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
 
@@ -23,7 +26,9 @@ export function StepSession({ id }: { id: string }) {
   const progress = useProgress()
   const now = useNow()
   const [done, setDone] = useState<{ outcome: Outcome; xp: number; passed: boolean; missed: { de: string; fa: string }[] } | null>(null)
+  const [started, setStarted] = useState(false)
   const exam = step.kind === "exam"
+  const nextStop = course[course.indexOf(step) + 1]
 
   const build = useCallback(
     async (seed: number) => {
@@ -35,11 +40,16 @@ export function StepSession({ id }: { id: string }) {
   const session = useSession(id, build)
 
   if (!progress) return <SessionLoading />
-  if (!done && !isStepOpen(progress, id)) {
-    return <SessionNotice title="این درس هنوز بسته است" text="اول آزمون درس قبل را قبول شو، یا از نقشه آزمون پرش بده." />
-  }
   if (session.failed) {
     return <SessionNotice title="درس بارگذاری نشد" text="اینترنت را بررسی کن و دوباره وارد این درس شو." />
+  }
+
+  const skip = {
+    label: nextStop ? `بدون آزمون برو به درس ${nextStop.lesson.toLocaleString("fa-IR")}` : "دوره را بدون آزمون تمام کن",
+    onClick: () => {
+      updateProgress((p) => skipExam(p, step.lesson, Date.now()))
+      router.push(nextStop ? stepHref(nextStop) : "/")
+    },
   }
 
   async function onDone(outcome: Outcome) {
@@ -92,6 +102,7 @@ export function StepSession({ id }: { id: string }) {
         weakTopics={done.outcome.weakTopics}
         missed={done.missed}
         next={following && { href: stepHref(following), label: newCity ? `حرکت به سمت درس ${following.lesson.toLocaleString("fa-IR")}` : "ایستگاه بعدی" }}
+        skip={exam ? skip : undefined}
         onRetry={() => {
           setDone(null)
           session.again()
@@ -100,5 +111,21 @@ export function StepSession({ id }: { id: string }) {
     )
   }
   if (!session.items) return <SessionLoading />
+  if (exam && !started) {
+    return (
+      <SessionNotice
+        icon={<StepIcon kind="exam" />}
+        title={`آزمون درس ${lesson.n.toLocaleString("fa-IR")}`}
+        text={`${session.items.length.toLocaleString("fa-IR")} سؤال از همهٔ درس. با ۸۰٪ جواب درست قبول می‌شوی. اگر نمی‌خواهی آزمون بدهی، می‌توانی از آن بگذری.`}
+        actions={
+          <div className="flex w-full flex-col gap-2">
+            <Button color="primary" fullWidth onClick={() => setStarted(true)}>{session.saved ? "ادامهٔ آزمون" : "شروع آزمون"}</Button>
+            <Button variant="outline" fullWidth onClick={skip.onClick}>{skip.label}</Button>
+            <Button asChild variant="ghost" fullWidth><Link href="/">برگشت به نقشه</Link></Button>
+          </div>
+        }
+      />
+    )
+  }
   return <Player key={session.run} items={session.items} saved={session.saved} onSave={session.save} onRestart={session.restart} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
 }

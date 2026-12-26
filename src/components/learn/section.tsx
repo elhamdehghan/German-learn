@@ -8,7 +8,6 @@ import { AudioButton } from "@/components/learn/audio-button"
 import { GrammarBlocks } from "@/components/learn/grammar-blocks"
 import { WordList } from "@/components/learn/review"
 import { Footer, Screen } from "@/components/learn/session/frame"
-import { SessionNotice } from "@/components/learn/session/loading"
 import { DialogLines, SoundList, useDialogPlayer } from "@/components/learn/session/teaching"
 import { De, Rich } from "@/components/learn/text"
 import { Button } from "@/components/ui/button"
@@ -18,7 +17,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Toggle } from "@/components/ui/toggle"
 import { practiceHref } from "@/lib/learn/course"
 import { useNow } from "@/lib/learn/clock"
-import { isStepDone, isStepOpen, openDraft } from "@/lib/learn/progress"
+import { isStepDone, openDraft } from "@/lib/learn/progress"
 import { useProgress } from "@/lib/learn/store"
 import type { Dialog, Form, Lesson, Phrase, Step } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
@@ -76,9 +75,6 @@ export function SectionPage({ lesson, step }: { lesson: Lesson; step: Step }) {
   const tabs = tabsOf(lesson, parts)
   const words = lesson.words.filter((_, i) => parts.includes(`w${i}`)).flatMap((group) => group.items)
 
-  if (progress && !isStepOpen(progress, step.id)) {
-    return <SessionNotice title="این درس هنوز بسته است" text="اول آزمون درس قبل را قبول شو، یا از نقشه آزمون پرش بده." />
-  }
   const done = progress !== null && isStepDone(progress, step.id)
   const draft = progress && openDraft(progress, step.id, now)
   const practised = progress ? words.filter((word) => progress.words[word.id]).length : 0
