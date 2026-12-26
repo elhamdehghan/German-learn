@@ -5,6 +5,7 @@ import { course, loadLesson, outline, stepsOf } from "@/lib/learn/course"
 import {
   applySession,
   applySkip,
+  closeDraft,
   currentStep,
   dayKey,
   dueWords,
@@ -13,7 +14,10 @@ import {
   isStepDone,
   isStepOpen,
   mergeProgress,
+  nextStep,
+  openDraft,
   parseProgress,
+  saveDraft,
   streak,
   totalXp,
   xpOn,
@@ -197,6 +201,32 @@ describe("progress", () => {
     expect(mergeProgress(laptop, phone)).toEqual(merged)
     expect(mergeProgress(merged, phone)).toEqual(merged)
     expect(totalXp(merged)).toBe(35)
+  })
+
+  it("goes on where a session was left", async () => {
+    const items = buildStep(await loadLesson(1), stepsOf(outline[0])[2], seeded(1))
+    const draft = { at: NOW, items, queue: [...items.keys(), 0], reached: 4, replies: { 0: { ok: false }, 1: { ok: true, given: "bin" } } }
+    let p = finish(emptyProgress(), { stepId: "1.hallo" })
+    expect(nextStep(p, NOW)?.step.id).toBe("1.kurs")
+    p = saveDraft(p, "1.grammatik", draft)
+    expect(nextStep(p, NOW)).toMatchObject({ step: { id: "1.grammatik" }, draft: { reached: 4 } })
+    expect(parseProgress(JSON.parse(JSON.stringify(p)))).toEqual(p)
+    expect(openDraft(p, "1.grammatik", NOW + 31 * DAY)).toBeUndefined()
+    // Finished on one device: the old copy of the other one doesn't bring it back.
+    const closed = closeDraft(p, "1.grammatik", NOW + 1)
+    for (const merged of [mergeProgress(p, closed), mergeProgress(closed, p)]) {
+      expect(openDraft(merged, "1.grammatik", NOW + 2)).toBeUndefined()
+      expect(nextStep(merged, NOW + 2)?.step.id).toBe("1.kurs")
+    }
+    // Practising a finished stop again doesn't move the train back.
+    expect(nextStep(saveDraft(closed, "1.hallo", draft), NOW)?.step.id).toBe("1.kurs")
+    for (let i = 0; i < 6; i++) p = saveDraft(p, `2.w${i}`, { ...draft, at: NOW + i })
+    expect(Object.values(p.drafts).filter((d) => d.items)).toHaveLength(3)
+  })
+
+  it("drops a damaged unfinished session", () => {
+    const broken = { at: 1, items: [{ t: "choice" }], queue: [0, 7], reached: 0, replies: {} }
+    expect(parseProgress({ v: 1, drafts: { "1.x": broken, "1.d": { at: 1 } } }).drafts).toEqual({ "1.d": { at: 1 } })
   })
 
   it("survives damaged storage", () => {

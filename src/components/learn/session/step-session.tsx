@@ -5,7 +5,7 @@ import { useCallback, useState } from "react"
 
 import { useNow } from "@/lib/learn/clock"
 import { course, findStep, lessonOutline, lineOf, loadLesson, stepHref } from "@/lib/learn/course"
-import { applySession, isStepDone, isStepOpen, streak } from "@/lib/learn/progress"
+import { applySession, closeDraft, isStepDone, isStepOpen, streak } from "@/lib/learn/progress"
 import { buildStep, seeded } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
 
@@ -32,7 +32,7 @@ export function StepSession({ id }: { id: string }) {
     },
     [id],
   )
-  const session = useSession(build)
+  const session = useSession(id, build)
 
   if (!progress) return <SessionLoading />
   if (!done && !isStepOpen(progress, id)) {
@@ -47,7 +47,7 @@ export function StepSession({ id }: { id: string }) {
     const repeat = isStepDone(getProgress(), id)
     const xp = passed ? (repeat ? 5 : exam ? 20 : 10) + (outcome.accuracy === 1 ? 5 : 0) : 5
     updateProgress((p) =>
-      applySession(p, {
+      applySession(closeDraft(p, id, Date.now()), {
         stepId: passed ? id : undefined,
         accuracy: outcome.accuracy,
         xp,
@@ -62,7 +62,9 @@ export function StepSession({ id }: { id: string }) {
   }
 
   if (done) {
-    const following = course[course.indexOf(step) + 1]
+    const later = course.slice(course.indexOf(step) + 1)
+    // Stops of this lesson that were already done out of order are passed over.
+    const following = later.find((s) => s.lesson === step.lesson && !isStepDone(progress, s.id)) ?? later[0]
     const nextLesson = following && lessonOutline(following.lesson)
     const newCity = exam && nextLesson && nextLesson.n !== lesson.n
     return (
@@ -98,5 +100,5 @@ export function StepSession({ id }: { id: string }) {
     )
   }
   if (!session.items) return <SessionLoading />
-  return <Player key={session.run} items={session.items} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
+  return <Player key={session.run} items={session.items} saved={session.saved} onSave={session.save} onRestart={session.restart} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
 }

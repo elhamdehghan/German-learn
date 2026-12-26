@@ -48,6 +48,8 @@ export const course: Step[] = outline.flatMap(stepsOf)
 export const lessonOutline = (n: number) => outline.find((lesson) => lesson.n === n)
 export const findStep = (id: string) => course.find((step) => step.id === id)
 export const stepHref = (step: Step) => `/lernen/${step.lesson}/${step.key}`
+/** The questions of a stop; a section has a page to read in front of them. */
+export const practiceHref = (step: Step) => (step.parts ? `${stepHref(step)}/ueben` : stepHref(step))
 /** Where lesson n starts. */
 export const lessonHref = (n: number) => stepHref(course.find((step) => step.lesson === n) ?? course[0])
 export const lineOf = (lesson: Pick<LessonOutline, "level">) => (lesson.level === "A1" ? "U1" : "U2")

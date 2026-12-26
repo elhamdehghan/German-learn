@@ -16,8 +16,9 @@ import { Card } from "@/components/ui/card"
 import { ControlSizeProvider } from "@/components/ui/control-size"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Toggle } from "@/components/ui/toggle"
-import { stepHref } from "@/lib/learn/course"
-import { isStepDone, isStepOpen } from "@/lib/learn/progress"
+import { practiceHref } from "@/lib/learn/course"
+import { useNow } from "@/lib/learn/clock"
+import { isStepDone, isStepOpen, openDraft } from "@/lib/learn/progress"
 import { useProgress } from "@/lib/learn/store"
 import type { Dialog, Form, Lesson, Phrase, Step } from "@/lib/learn/types"
 import { formatNumber } from "@/lib/persian"
@@ -70,6 +71,7 @@ function tabsOf(lesson: Lesson, parts: readonly string[]): Tab[] {
 /** Everything a section teaches on one page, with its practice always one tap away. */
 export function SectionPage({ lesson, step }: { lesson: Lesson; step: Step }) {
   const progress = useProgress()
+  const now = useNow()
   const parts = step.parts ?? []
   const tabs = tabsOf(lesson, parts)
   const words = lesson.words.filter((_, i) => parts.includes(`w${i}`)).flatMap((group) => group.items)
@@ -78,6 +80,7 @@ export function SectionPage({ lesson, step }: { lesson: Lesson; step: Step }) {
     return <SessionNotice title="این درس هنوز بسته است" text="اول آزمون درس قبل را قبول شو، یا از نقشه آزمون پرش بده." />
   }
   const done = progress !== null && isStepDone(progress, step.id)
+  const draft = progress && openDraft(progress, step.id, now)
   const practised = progress ? words.filter((word) => progress.words[word.id]).length : 0
 
   return (
@@ -119,8 +122,8 @@ export function SectionPage({ lesson, step }: { lesson: Lesson; step: Step }) {
             </p>
           )}
           <Button asChild color="primary" fullWidth>
-            <Link href={`${stepHref(step)}/ueben`}>
-              {step.kind === "form" ? "تمرین کن و فرم را پر کن" : done ? "یک دور تمرین دیگر" : "شروع تمرین"}
+            <Link href={practiceHref(step)}>
+              {draft ? "ادامهٔ تمرین" : step.kind === "form" ? "تمرین کن و فرم را پر کن" : done ? "یک دور تمرین دیگر" : "شروع تمرین"}
             </Link>
           </Button>
         </Footer>

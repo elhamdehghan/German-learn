@@ -96,6 +96,10 @@ export type Item =
   | { t: "sound"; sound: Sound }
   | ({ wordId?: string; topic?: string } & Exercise)
 
+/** `null` means it doesn't count: skipped speaking, or a match with slips.
+ * `given`, `line` and `fields` hold the answer itself, to show it again when the learner goes back. */
+export type Reply = { ok: boolean | null; title?: string; note?: string; given?: string; line?: number[]; fields?: string[] }
+
 export type Choice = { text: string; ipa?: string }
 export type Exercise =
   | {

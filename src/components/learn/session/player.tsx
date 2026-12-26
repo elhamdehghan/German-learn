@@ -5,22 +5,13 @@ import { useEffect, useRef, useState } from "react"
 import { CheckCircleIcon, ChevronStartIcon, CircleXIcon, InfoIcon, XIcon } from "@/components/icons"
 import { AudioButton } from "@/components/learn/audio-button"
 import { Auto, Rich } from "@/components/learn/text"
-import {
-  AlertDialog,
-  AlertDialogAction,
-  AlertDialogCancel,
-  AlertDialogContent,
-  AlertDialogDescription,
-  AlertDialogFooter,
-  AlertDialogHeader,
-  AlertDialogTitle,
-} from "@/components/ui/alert-dialog"
 import { Button } from "@/components/ui/button"
 import { ControlSizeProvider } from "@/components/ui/control-size"
 import { Progress } from "@/components/ui/progress"
 import { chime, play, preload, stop, unlockAudio } from "@/lib/learn/audio"
 import { clipsOf, isTeaching } from "@/lib/learn/session"
-import type { Exercise, Item } from "@/lib/learn/types"
+import type { Draft } from "@/lib/learn/progress"
+import type { Exercise, Item, Reply } from "@/lib/learn/types"
 
 import { Footer } from "./frame"
 import {
@@ -28,7 +19,6 @@ import {
   ChoiceQuestion,
   MatchQuestion,
   OrderQuestion,
-  type Reply,
   SpeakQuestion,
   TypeQuestion,
 } from "./questions"
@@ -50,6 +40,10 @@ type PlayerProps = {
   items: Item[]
   /** Tests ask every question once; lessons bring missed ones back at the end. */
   test?: boolean
+  /** Where this session was left, to go on from there. */
+  saved?: Draft
+  onSave: (state: Pick<Draft, "queue" | "reached" | "replies">) => void
+  onRestart: () => void
   onDone: (outcome: Outcome) => void
   onExit: () => void
 }
@@ -59,20 +53,23 @@ const RETURNS = 2
 
 const PRAISE = ["آفرین!", "عالی بود!", "درسته!", "همینه!", "دقیقاً!"]
 
-export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
-  const [queue, setQueue] = useState(() => items.map((_, i) => i))
+export function Player({ items, test = false, saved, onSave, onRestart, onDone, onExit }: PlayerProps) {
+  const [queue, setQueue] = useState(() => saved?.queue ?? items.map((_, i) => i))
   // The screen on show, and the furthest one opened so far; "back" only moves the first.
-  const [position, setPosition] = useState(0)
-  const [reached, setReached] = useState(0)
+  const [position, setPosition] = useState(saved?.reached ?? 0)
+  const [reached, setReached] = useState(saved?.reached ?? 0)
   // By position, so an answered question comes back with its answer and can't be answered again.
-  const [replies, setReplies] = useState<Record<number, Reply>>({})
-  const [leaving, setLeaving] = useState(false)
-  // First answer per question; repeats don't change the score.
-  const first = useRef(new Map<number, boolean | null>())
+  const [replies, setReplies] = useState<Record<number, Reply>>(saved?.replies ?? {})
+  const opened = useRef(replies)
   const index = queue[position]
   const item = items[index]
   const reply = replies[position] ?? null
   const repeat = position >= items.length
+
+  // Every step is kept, so closing the app at any moment loses nothing.
+  useEffect(() => {
+    if (reached > (saved?.reached ?? 0) || replies !== opened.current) onSave({ queue, reached, replies })
+  }, [queue, reached, replies, saved, onSave])
 
   useEffect(() => {
     void preload(queue.slice(position, position + 6).flatMap((i) => clipsOf(items[i])))
@@ -103,7 +100,6 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
 
   function onReply(next: Reply) {
     if (reply) return
-    if (!first.current.has(index)) first.current.set(index, next.ok)
     setReplies((all) => ({ ...all, [position]: next }))
     if (next.ok === false) {
       if (!test) setQueue((q) => (q.filter((i) => i === index).length > RETURNS ? q : [...q, index]))
@@ -122,7 +118,7 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
       setReached(Math.max(reached, position + 1))
       return
     }
-    onDone(score(items, first.current))
+    onDone(score(items, firstAnswers(queue, replies)))
   }
 
   function back() {
@@ -150,12 +146,18 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
               value={position + (reply ? 1 : 0)}
               max={queue.length}
             />
-            <Button size="icon-lg" variant="ghost" aria-label="بستن تمرین" onClick={() => (reached > 0 ? setLeaving(true) : onExit())}>
+            <Button size="icon-lg" variant="ghost" aria-label="بستن تمرین" onClick={onExit}>
               <XIcon className="size-6" />
             </Button>
           </div>
         </header>
         <div key={key} className="flex flex-1 animate-screen flex-col">
+          {saved && position === saved.reached && (
+            <div className="mx-auto flex w-full max-w-xl items-center justify-between gap-3 px-4">
+              <p className="text-sm font-medium text-muted-foreground">از همان‌جا که مانده بودی ادامه بده</p>
+              <Button variant="ghost" color="primary" onClick={onRestart}>از اول</Button>
+            </div>
+          )}
           {repeat && !reply && (
             <p className="mx-auto w-full max-w-xl px-4 text-sm font-medium text-warning-subtle-foreground">یک بار دیگه، این‌بار درستش کن</p>
           )}
@@ -173,20 +175,6 @@ export function Player({ items, test = false, onDone, onExit }: PlayerProps) {
           {item.t === "speak" && <SpeakQuestion item={item} {...shared} />}
         </div>
         {reply && !isTeaching(item) && <Feedback item={item as Exercise} reply={reply} praise={PRAISE[position % PRAISE.length]} onNext={next} />}
-        <AlertDialog open={leaving} onOpenChange={setLeaving}>
-          <AlertDialogContent>
-            <AlertDialogHeader>
-              <AlertDialogTitle>وسط راه پیاده می‌شی؟</AlertDialogTitle>
-              <AlertDialogDescription>جواب‌های این تمرین ذخیره نمی‌شوند و باید از اولش شروع کنی.</AlertDialogDescription>
-            </AlertDialogHeader>
-            <ControlSizeProvider size="xl" asChild>
-              <AlertDialogFooter>
-                <AlertDialogCancel>ادامه می‌دم</AlertDialogCancel>
-                <AlertDialogAction onClick={onExit}>خروج از تمرین</AlertDialogAction>
-              </AlertDialogFooter>
-            </ControlSizeProvider>
-          </AlertDialogContent>
-        </AlertDialog>
       </div>
     </ControlSizeProvider>
   )
@@ -235,6 +223,16 @@ function solutionOf(item: Exercise): string | undefined {
     default:
       return undefined
   }
+}
+
+/** First answer per question; repeats don't change the score. */
+function firstAnswers(queue: number[], replies: Record<number, Reply>): Map<number, boolean | null> {
+  const first = new Map<number, boolean | null>()
+  queue.forEach((index, position) => {
+    const reply = replies[position]
+    if (reply && !first.has(index)) first.set(index, reply.ok)
+  })
+  return first
 }
 
 function score(items: Item[], first: Map<number, boolean | null>): Outcome {
