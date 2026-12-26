@@ -77,10 +77,10 @@ arbeiten
 das Hobby
 das Auto|die Autos|ماشین|Das Auto ist zu teuer.|این ماشین زیادی گران است.
 das Genie|die Genies|نابغه|Du bist ein Genie!|تو نابغه‌ای!
-die Zahl|die Zahlen|عدد|Die Zahl sieben bringt Glück.|عدد هفت شانس می‌آورد.
+die Zahl
 der Nobelpreis|die Nobelpreise|جایزهٔ نوبل|Sie bekommt den Nobelpreis.|او جایزهٔ نوبل می‌گیرد.
-die Million|die Millionen|میلیون|Die Stadt hat eine Million Einwohner.|شهر یک میلیون نفر جمعیت دارد.
-die Milliarde|die Milliarden|میلیارد|Eine Milliarde hat neun Nullen.|یک میلیارد نه تا صفر دارد.
+die Million
+die Milliarde
 das Interview|die Interviews|مصاحبه|Das Interview ist kurz.|مصاحبه کوتاه است.
 die Literatur|die Literaturen|ادبیات|Persische Literatur ist sehr alt.|ادبیات فارسی خیلی قدیمی است.
 @w فعل‌ها
