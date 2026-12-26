@@ -1,0 +1,123 @@
+@w رفت‌وآمد
+das Verkehrsmittel|die Verkehrsmittel|وسیلهٔ نقلیه|Das Rad ist mein liebstes Verkehrsmittel.|دوچرخه وسیلهٔ محبوب من است.
+die Bahn|die Bahnen|قطار، راه‌آهن|Ich nehme lieber die Bahn.|ترجیح می‌دهم با قطار بروم.
+das Fahrrad
+das Velo|die Velos|دوچرخه (در سوئیس)|In Bern fahre ich Velo.|در برن دوچرخه‌سواری می‌کنم.
+die Straßenbahn
+die Tram|die Trams|تراموا (در آلمان)|Die Tram kommt in drei Minuten.|تراموا سه دقیقهٔ دیگر می‌آید.
+das Tram|die Trams|تراموا (در سوئیس)
+zu Fuß gehen
+abbiegen
+aussteigen
+umsteigen
+der Bahnhof
+die Fahrkarte
+die Tageskarte|die Tageskarten|بلیت یک‌روزه|Eine Tageskarte, bitte.|یک بلیت یک‌روزه لطفاً.
+der Fahrkartenautomat|die Fahrkartenautomaten|دستگاه فروش بلیت|Der Fahrkartenautomat nimmt nur Münzen.|دستگاه بلیت فقط سکه می‌گیرد.
+@w شهر و دیدنی‌ها
+der Ort|die Orte|مکان، آبادی|Der Ort ist klein und ruhig.|آبادی کوچک و آرامی است.
+der Standort|die Standorte|محل فعلی، محل استقرار|Die Karte zeigt meinen Standort.|نقشه جایم را نشان می‌دهد.
+die Ecke
+die Touristeninformation|die Touristeninformationen|دفتر اطلاعات گردشگری|Die Touristeninformation hat Stadtpläne.|دفتر گردشگری نقشهٔ شهر دارد.
+die Attraktion|die Attraktionen|جاذبه|Der Zoo ist die größte Attraktion.|باغ‌وحش بزرگ‌ترین جاذبه است.
+die Sehenswürdigkeit
+die Führung
+das Gebäude
+die Glocke|die Glocken|ناقوس، زنگ|Die Glocke läutet um zwölf.|ناقوس ساعت دوازده می‌زند.
+das Glockenspiel|die Glockenspiele|ساز ناقوسی برج|Das Glockenspiel hört man weit.|صدای ناقوس‌ها تا دور می‌رود.
+die Kuppel|die Kuppeln|گنبد|Die Kuppel ist aus Glas.|گنبد شیشه‌ای است.
+das Münster|die Münster|کلیسای جامع|Das Münster hat einen hohen Turm.|کلیسای جامع برج بلندی دارد.
+das Parlament|die Parlamente|پارلمان|Das Parlament tagt heute.|پارلمان امروز جلسه دارد.
+die Regierung|die Regierungen|دولت|Die Regierung plant ein Gesetz.|دولت قانونی در نظر دارد.
+das Tor|die Tore|دروازه، گل|Das Tor ist aus Eisen.|دروازه آهنی است.
+der Turm
+der Stadtplan
+die Gasse|die Gassen|کوچه|Die Gasse ist sehr eng.|کوچه خیلی باریک است.
+der Weg
+die Kreuzung
+einzeichnen|er zeichnet ein, hat eingezeichnet|روی نقشه کشیدن|Zeichnen Sie bitte den Weg ein.|لطفاً مسیر را روی نقشه بکشید.
+@w مسیر
+geradeaus
+weiter geradeaus||همین‌طور مستقیم|Gehen Sie immer weiter geradeaus.|همین‌طور مستقیم بروید.
+rechts
+links
+bis zur Kreuzung||تا چهارراه|Fahren Sie bis zur Kreuzung.|تا چهارراه بروید.
+über die Kreuzung||از چهارراه رد شدن|Gehen Sie über die Kreuzung.|از چهارراه رد شوید.
+@w هنر
+die Kunstakademie|die Kunstakademien|آکادمی هنر|Die Kunstakademie nimmt nur wenige auf.|آکادمی هنر تعداد کمی را می‌پذیرد.
+die Kunstschule|die Kunstschulen|مدرسهٔ هنر|Sie geht auf eine Kunstschule.|او به مدرسهٔ هنر می‌رود.
+die Malerei
+@w مهمانی و آدم‌ها
+der Appetit|(nur Singular)|اشتها|Guten Appetit!|نوش جان!
+die Blume
+der Dank|(nur Singular)|تشکر|Vielen Dank für die Blumen!|خیلی ممنون برای گل‌ها!
+das Ehepaar|die Ehepaare|زن و شوهر|Das Ehepaar tanzt im Garten.|زن و شوهر در باغ می‌رقصند.
+die Einladung
+das Geschenk
+die Grillparty|die Grillpartys|مهمانی کباب|Zur Grillparty kommen zwanzig Leute.|بیست نفر به مهمانی کباب می‌آیند.
+die Stimmung
+die Sitte|die Sitten|رسم|Das ist hier eine alte Sitte.|اینجا این یک رسم قدیمی است.
+@w زمان و زندگی
+das Ende|die Enden|پایان|Das Ende ist traurig.|پایانش غم‌انگیز است.
+die Gegenwart|(nur Singular)|زمان حال، اکنون|Leb in der Gegenwart!|در لحظه زندگی کن!
+die Vergangenheit|(nur Singular)|گذشته|Er spricht nie über die Vergangenheit.|او هیچ‌وقت از گذشته حرف نمی‌زند.
+die Zukunft
+das Leben|die Leben|زندگی|Das Leben ist schön.|زندگی زیباست.
+der Moment|die Momente|لحظه|Einen Moment, bitte.|یک لحظه لطفاً.
+im Moment||در حال حاضر|Im Moment habe ich keine Zeit.|الان وقت ندارم.
+die Geschichte|die Geschichten|داستان، تاریخ|Oma kennt viele Geschichten.|مادربزرگ داستان‌های زیادی بلد است.
+die Biografie|die Biografien|زندگی‌نامه|Ich lese eine Biografie über Mozart.|زندگی‌نامهٔ موتسارت را می‌خوانم.
+die Ideologie|die Ideologien|ایدئولوژی
+@w اسم‌های دیگر
+der Bär|die Bären|خرس|Der Bär ist das Symbol von Bern.|خرس نماد برن است.
+der Eingang
+der Haupteingang|die Haupteingänge|ورودی اصلی|Wir treffen uns am Haupteingang.|جلوی ورودی اصلی هم را می‌بینیم.
+die Hauptsehenswürdigkeit|die Hauptsehenswürdigkeiten|دیدنی اصلی شهر
+das Einkaufszentrum|die Einkaufszentren|مرکز خرید|Das Einkaufszentrum ist sonntags zu.|مرکز خرید یکشنبه‌ها بسته است.
+der Fehler
+die Region|die Regionen|منطقه|Die Region ist für Käse bekannt.|این منطقه به پنیر معروف است.
+die Reihenfolge|die Reihenfolgen|ترتیب|Die Reihenfolge ist falsch.|ترتیب غلط است.
+die Reise
+der Reiseführer|die Reiseführer|راهنمای سفر|Der Reiseführer empfiehlt dieses Café.|کتاب راهنما این کافه را پیشنهاد می‌کند.
+die Steuer|die Steuern|مالیات|Die Steuern sind hoch.|مالیات‌ها بالاست.
+das Symbol|die Symbole|نماد|Das Herz ist ein Symbol für Liebe.|قلب نماد عشق است.
+@w فعل‌ها
+danken
+entlassen|er entlässt, hat entlassen|اخراج کردن، مرخص کردن|Die Firma entlässt zehn Leute.|شرکت ده نفر را اخراج می‌کند.
+erhalten|er erhält, hat erhalten|دریافت کردن|Sie erhalten morgen einen Brief.|فردا نامه‌ای دریافت می‌کنید.
+gehören|er gehört, hat gehört|تعلق داشتن|Das Rad gehört mir.|دوچرخه مال من است.
+grillen
+schmecken
+sterben|er stirbt, ist gestorben|مردن|Der Dichter ist jung gestorben.|شاعر جوان مُرد.
+tippen|er tippt, hat getippt|تایپ کردن|Er tippt sehr schnell.|او خیلی تند تایپ می‌کند.
+eintippen|er tippt ein, hat eingetippt|تایپ کردن در کادر|Tippen Sie den Code ein.|کد را بزنید.
+zurückgehen|er geht zurück, ist zurückgegangen|برگشتن (پیاده)|Wir gehen zum Hotel zurück.|به هتل برمی‌گردیم.
+@w صفت‌ها
+astronomisch||نجومی|Die Preise sind astronomisch.|قیمت‌ها نجومی است.
+abstrakt||انتزاعی|Das Bild ist abstrakt.|این تابلو انتزاعی است.
+aggressiv||پرخاشگر|Der Hund ist nicht aggressiv.|سگ پرخاشگر نیست.
+berühmt
+direkt||مستقیم، بی‌واسطه|Der Bus fährt direkt zum See.|اتوبوس مستقیم به دریاچه می‌رود.
+einfach||ساده، آسان|Die Aufgabe ist einfach.|تمرین ساده است.
+fröhlich||شاد|Die Kinder sind fröhlich.|بچه‌ها شادند.
+lustig
+original||اصلی، اصیل|Das Rezept ist original aus Bern.|این دستور پخت اصل برن است.
+peinlich
+total||کاملاً، به‌کل|Ich bin total müde.|به‌کل خسته‌ام.
+traurig
+verärgert||دلخور، عصبانی|Der Kunde ist verärgert.|مشتری دلخور است.
+voll||پر|Der Zug ist voll.|قطار پر است.
+weit
+@w قیدها و کلمه‌های کوچک
+bestimmt||حتماً|Er kommt bestimmt.|حتماً می‌آید.
+alle
+etwas
+nichts
+für||برای|Das ist für dich.|این برای توست.
+durch||از میانِ|Wir gehen durch den Park.|از میان پارک می‌رویم.
+um … herum||دورِ|Wir laufen um den See herum.|دور دریاچه می‌دویم.
+von … bis||از … تا|Der Markt geht von acht bis zwölf.|بازار از هشت تا دوازده است.
+@w عبارت‌ها
+das nächste Mal||دفعهٔ بعد|Das nächste Mal zahle ich.|دفعهٔ بعد من حساب می‌کنم.
+Das gefällt mir gut.||از این خوشم می‌آید.
+Das gefällt mir nicht.||از این خوشم نمی‌آید.

@@ -8,7 +8,7 @@ import { StepIcon } from "@/components/learn/step-icon"
 import { Button } from "@/components/ui/button"
 import { useNow } from "@/lib/learn/clock"
 import { course, findStep, lessonOutline, lineOf, loadLesson, stepHref } from "@/lib/learn/course"
-import { applySession, isStepDone, skipExam, streak } from "@/lib/learn/progress"
+import { applySession, closeDraft, isStepDone, skipExam, streak } from "@/lib/learn/progress"
 import { buildStep, seeded } from "@/lib/learn/session"
 import { deviceId, getProgress, updateProgress, useProgress } from "@/lib/learn/store"
 
@@ -28,7 +28,7 @@ export function StepSession({ id }: { id: string }) {
   const [done, setDone] = useState<{ outcome: Outcome; xp: number; passed: boolean; missed: { de: string; fa: string }[] } | null>(null)
   const [started, setStarted] = useState(false)
   const exam = step.kind === "exam"
-  const following = course[course.indexOf(step) + 1]
+  const nextStop = course[course.indexOf(step) + 1]
 
   const build = useCallback(
     async (seed: number) => {
@@ -37,7 +37,7 @@ export function StepSession({ id }: { id: string }) {
     },
     [id],
   )
-  const session = useSession(build)
+  const session = useSession(id, build)
 
   if (!progress) return <SessionLoading />
   if (session.failed) {
@@ -45,10 +45,10 @@ export function StepSession({ id }: { id: string }) {
   }
 
   const skip = {
-    label: following ? `بدون آزمون برو به درس ${following.lesson.toLocaleString("fa-IR")}` : "دوره را بدون آزمون تمام کن",
+    label: nextStop ? `بدون آزمون برو به درس ${nextStop.lesson.toLocaleString("fa-IR")}` : "دوره را بدون آزمون تمام کن",
     onClick: () => {
       updateProgress((p) => skipExam(p, step.lesson, Date.now()))
-      router.push(following ? stepHref(following) : "/")
+      router.push(nextStop ? stepHref(nextStop) : "/")
     },
   }
 
@@ -57,7 +57,7 @@ export function StepSession({ id }: { id: string }) {
     const repeat = isStepDone(getProgress(), id)
     const xp = passed ? (repeat ? 5 : exam ? 20 : 10) + (outcome.accuracy === 1 ? 5 : 0) : 5
     updateProgress((p) =>
-      applySession(p, {
+      applySession(closeDraft(p, id, Date.now()), {
         stepId: passed ? id : undefined,
         accuracy: outcome.accuracy,
         xp,
@@ -72,6 +72,9 @@ export function StepSession({ id }: { id: string }) {
   }
 
   if (done) {
+    const later = course.slice(course.indexOf(step) + 1)
+    // Stops of this lesson that were already done out of order are passed over.
+    const following = later.find((s) => s.lesson === step.lesson && !isStepDone(progress, s.id)) ?? later[0]
     const nextLesson = following && lessonOutline(following.lesson)
     const newCity = exam && nextLesson && nextLesson.n !== lesson.n
     return (
@@ -116,7 +119,7 @@ export function StepSession({ id }: { id: string }) {
         text={`${session.items.length.toLocaleString("fa-IR")} سؤال از همهٔ درس. با ۸۰٪ جواب درست قبول می‌شوی. اگر نمی‌خواهی آزمون بدهی، می‌توانی از آن بگذری.`}
         actions={
           <div className="flex w-full flex-col gap-2">
-            <Button color="primary" fullWidth onClick={() => setStarted(true)}>شروع آزمون</Button>
+            <Button color="primary" fullWidth onClick={() => setStarted(true)}>{session.saved ? "ادامهٔ آزمون" : "شروع آزمون"}</Button>
             <Button variant="outline" fullWidth onClick={skip.onClick}>{skip.label}</Button>
             <Button asChild variant="ghost" fullWidth><Link href="/">برگشت به نقشه</Link></Button>
           </div>
@@ -124,5 +127,5 @@ export function StepSession({ id }: { id: string }) {
       />
     )
   }
-  return <Player key={session.run} items={session.items} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
+  return <Player key={session.run} items={session.items} saved={session.saved} onSave={session.save} onRestart={session.restart} test={exam} onDone={(o) => void onDone(o)} onExit={() => router.push(step.parts ? stepHref(step) : "/")} />
 }

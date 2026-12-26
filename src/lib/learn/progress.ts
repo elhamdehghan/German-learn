@@ -1,4 +1,5 @@
 import { course, findStep, outline, stepsOf } from "./course"
+import type { Item, Reply, Step } from "./types"
 
 /** Everything that is saved about the learner. Kept in localStorage and, with an account, in Supabase. */
 export type WordState = {
@@ -12,6 +13,19 @@ export type WordState = {
 }
 /** XP per device, so two devices used on the same day add up when they are merged. */
 export type DayState = Record<string, number>
+/** A session that was left halfway: its questions and every answer so far, enough to go on at the same screen. */
+export type Draft = {
+  at: number
+  items: Item[]
+  /** Order of the questions, with missed ones added again at the end. */
+  queue: number[]
+  /** The furthest screen opened. */
+  reached: number
+  /** By position in the queue. */
+  replies: Record<number, Reply>
+}
+/** Without questions it only says when the session ended, so an old copy from another device doesn't bring it back. */
+export type DraftEntry = Draft | { at: number; items?: undefined }
 export type Settings = { goal: number; sound: boolean; speak: boolean; at: number }
 export type Progress = {
   v: 1
@@ -20,6 +34,8 @@ export type Progress = {
   skipped: Record<string, number>
   words: Record<string, WordState>
   days: Record<string, DayState>
+  /** By stop id, or "review" and "sprung.5" for the sessions outside the course. */
+  drafts: Record<string, DraftEntry>
   settings: Settings
 }
 
@@ -31,6 +47,7 @@ export const emptyProgress = (): Progress => ({
   skipped: {},
   words: {},
   days: {},
+  drafts: {},
   settings: { goal: 20, sound: true, speak: true, at: 0 },
 })
 
@@ -106,6 +123,43 @@ export const isLessonDone = (p: Progress, n: number) => Boolean(p.skipped[n] || 
 /** The stop the train waits at: the first one still to do. A passed or skipped exam leaves the whole lesson behind. */
 export const currentStep = (p: Progress) => course.find((step) => !isLessonDone(p, step.lesson) && !isStepDone(p, step.id))
 
+const DRAFT_DAYS = 30
+const OPEN_DRAFTS = 3
+
+export function openDraft(p: Progress, key: string, now: number, days = DRAFT_DAYS): Draft | undefined {
+  const draft = p.drafts[key]
+  return draft?.items && now - draft.at < days * DAY ? draft : undefined
+}
+
+export function saveDraft(p: Progress, key: string, draft: Draft): Progress {
+  const drafts: Progress["drafts"] = { [key]: draft }
+  let open = 1
+  // Only the latest few keep their questions, so the saved state stays small.
+  for (const [id, entry] of Object.entries(p.drafts).sort((a, b) => b[1].at - a[1].at)) {
+    if (id === key || draft.at - entry.at > 2 * DRAFT_DAYS * DAY) continue
+    drafts[id] = entry.items && ++open > OPEN_DRAFTS ? { at: entry.at } : entry
+  }
+  return { ...p, drafts }
+}
+
+export const closeDraft = (p: Progress, key: string, now: number): Progress =>
+  p.drafts[key] ? { ...p, drafts: { ...p.drafts, [key]: { at: now } } } : p
+
+export const draftShare = (draft: Draft) => draft.reached / draft.queue.length
+
+/** Where "continue" leads: the unfinished stop worked on last, or else the first one still to do. */
+export function nextStep(p: Progress, now: number): { step: Step; draft?: Draft } | undefined {
+  let found: { step: Step; draft: Draft } | undefined
+  for (const id of Object.keys(p.drafts)) {
+    const step = findStep(id)
+    const draft = openDraft(p, id, now)
+    if (!step || !draft || isStepDone(p, id) || isLessonDone(p, step.lesson)) continue
+    if (!found || draft.at > found.draft.at) found = { step, draft }
+  }
+  const step = currentStep(p)
+  return found ?? (step && { step })
+}
+
 export function lessonProgress(p: Progress, n: number): { done: number; total: number } {
   const lesson = outline.find((l) => l.n === n)
   const steps = lesson ? stepsOf(lesson) : []
@@ -167,6 +221,10 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
       for (const [device, xp] of Object.entries(day)) sum[device] = Math.max(sum[device] ?? 0, xp)
       out.days[key] = sum
     }
+    for (const [key, draft] of Object.entries(source.drafts)) {
+      const have = out.drafts[key]
+      if (!have || draft.at > have.at || (draft.at === have.at && !draft.items)) out.drafts[key] = draft
+    }
   }
   out.settings = b.settings.at > a.settings.at ? b.settings : a.settings
   return out
@@ -174,6 +232,23 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
+
+function isDraftEntry(entry: unknown): boolean {
+  if (!isRecord(entry) || !Number.isFinite(entry.at)) return false
+  const { items, queue, reached, replies } = entry
+  if (items === undefined) return true
+  return (
+    Array.isArray(items) &&
+    items.every((item) => isRecord(item) && typeof item.t === "string") &&
+    Array.isArray(queue) &&
+    queue.every((i) => Number.isInteger(i) && i >= 0 && i < items.length) &&
+    Number.isInteger(reached) &&
+    Number(reached) >= 0 &&
+    Number(reached) < queue.length &&
+    isRecord(replies) &&
+    Object.values(replies).every(isRecord)
+  )
+}
 
 /** Accepts only what this version understands; anything else falls back to an empty part. */
 export function parseProgress(value: unknown): Progress {
@@ -195,6 +270,7 @@ export function parseProgress(value: unknown): Progress {
     skipped: part("skipped", (entry) => Number.isFinite(entry)),
     words: part("words", numbers("b", "due", "at", "miss")),
     days: part("days", (entry) => isRecord(entry) && Object.values(entry).every(Number.isFinite)),
+    drafts: part("drafts", isDraftEntry),
     settings: {
       goal: GOALS.find((goal) => goal === settings.goal) ?? empty.settings.goal,
       sound: settings.sound !== false,

@@ -29,6 +29,18 @@ Only lesson 1 has sections so far.
 `scripts/build-content.mjs` names the file and line of anything that doesn't fit, such as a missing field, an
 option equal to the answer, or an Arabic ي or ك.
 
+## Vocabulary lists
+
+`vocab/01.txt` to `vocab/08.txt` hold the words of the «لغت» tab (A1). `@w` title starts a group. A line is one of:
+
+| Line | When |
+| --- | --- |
+| `der Apfel` | the word is already taught in a course lesson; everything else is taken from there |
+| `German\|forms\|Persian` | a new word; `forms` is the full plural (`die Äpfel`), `(nur Singular)` or `(nur Plural)`, or the verb forms |
+| `German\|forms\|Persian\|example\|translation` | a new word with an example sentence |
+
+Which rule explains an article (`-ung`, `-chen`, compounds, …) is worked out in `src/lib/learn/nouns.ts`, not written here.
+
 ## Voices
 
 `scripts/build-audio.py VOICES_DIR SHARD SHARDS` reads `audio.json` with [Piper](https://github.com/OHF-Voice/piper1-gpl)

@@ -1,0 +1,141 @@
+@w ورزش
+der Sport
+Sport treiben|er treibt Sport, hat Sport getrieben|ورزش کردن|Wir treiben zusammen Sport.|با هم ورزش می‌کنیم.
+der Mannschaftssport|(nur Singular)|ورزش تیمی|Handball ist ein Mannschaftssport.|هندبال یک ورزش تیمی است.
+der Individualsport|(nur Singular)|ورزش انفرادی|Tennis ist ein Individualsport.|تنیس یک ورزش انفرادی است.
+die Mannschaft
+die Fußballmannschaft|die Fußballmannschaften|تیم فوتبال|Unsere Fußballmannschaft sucht einen Torwart.|تیم فوتبال ما دنبال دروازه‌بان است.
+fit sein|er ist fit, ist fit gewesen|روی فرم بودن|Mit siebzig ist sie noch fit.|در هفتادسالگی هنوز روی فرم است.
+die Fitness|(nur Singular)|آمادگی جسمانی|Fitness ist ihm wichtig.|آمادگی جسمانی برایش مهم است.
+der Fitness-Mix|(nur Singular)|کلاس ورزش ترکیبی
+das Fitness-Studio|die Fitness-Studios|باشگاه بدن‌سازی|Das Fitness-Studio öffnet um sechs.|باشگاه ساعت شش باز می‌شود.
+das Spiel
+der Spieler|die Spieler|بازیکن (مرد)|Der Spieler ist verletzt.|بازیکن مصدوم است.
+die Spielerin|die Spielerinnen|بازیکن (زن)
+mitspielen|er spielt mit, hat mitgespielt|هم‌بازی شدن|Darf ich mitspielen?|من هم بازی؟
+der Profi|die Profis|حرفه‌ای|Sie spielt wie ein Profi.|او مثل حرفه‌ای‌ها بازی می‌کند.
+der Fan|die Fans|طرفدار|Die Fans singen laut.|طرفدارها بلند می‌خوانند.
+das Training
+das Kombinationstraining|die Kombinationstrainings|تمرین ترکیبی
+das Probetraining|die Probetrainings|تمرین آزمایشی|Das Probetraining ist kostenlos.|تمرین آزمایشی رایگان است.
+das Fitnesstraining|die Fitnesstrainings|تمرین بدن‌سازی
+trainieren
+der Muskelkater
+der Triathlon|die Triathlons|ورزش سه‌گانه|Der Triathlon beginnt im Wasser.|سه‌گانه از توی آب شروع می‌شود.
+der Triathlet|die Triathleten|ورزشکار سه‌گانه (مرد)
+die Triathletin|die Triathletinnen|ورزشکار سه‌گانه (زن)
+der Start|die Starts|شروع، استارت|Der Start ist am Rathaus.|استارت جلوی شهرداری است.
+starten|er startet, ist gestartet|شروع کردن، راه افتادن|Wir starten um neun.|ساعت نه راه می‌افتیم.
+das Startgeld|die Startgelder|هزینهٔ شرکت در مسابقه|Das Startgeld kostet zehn Euro.|هزینهٔ شرکت ده یورو است.
+das Ziel
+der Sieg|die Siege|پیروزی|Der Sieg war knapp.|پیروزی لب‌مرزی بود.
+der Sieger|die Sieger|برنده (مرد)|Der Sieger bekommt einen Pokal.|برنده جام می‌گیرد.
+die Siegerin|die Siegerinnen|برنده (زن)
+der Rekord|die Rekorde|رکورد|Das ist ein neuer Rekord!|این یک رکورد تازه است!
+der Streckenrekord|die Streckenrekorde|رکورد مسیر
+@w رشته‌های ورزشی
+joggen|er joggt, ist gejoggt|آهسته دویدن|Ich jogge im Park.|در پارک می‌دوم.
+laufen
+Rad fahren
+Mountainbike fahren|er fährt Mountainbike, ist Mountainbike gefahren|دوچرخهٔ کوهستان سوار شدن
+Wirbelsäulengymnastik machen|er macht Wirbelsäulengymnastik, hat Wirbelsäulengymnastik gemacht|حرکات اصلاحی کمر انجام دادن
+Pilates machen|er macht Pilates, hat Pilates gemacht|پیلاتس کار کردن
+rudern|er rudert, ist gerudert|پارو زدن|Sie rudern auf dem Rhein.|روی راین پارو می‌زنند.
+reiten
+schwimmen
+tauchen
+Badminton spielen|er spielt Badminton, hat Badminton gespielt|بدمینتون بازی کردن
+Fußball spielen|er spielt Fußball, hat Fußball gespielt|فوتبال بازی کردن|Die Kinder spielen Fußball.|بچه‌ها فوتبال بازی می‌کنند.
+Handball spielen|er spielt Handball, hat Handball gespielt|هندبال بازی کردن
+Tennis spielen|er spielt Tennis, hat Tennis gespielt|تنیس بازی کردن|Spielst du Tennis?|تنیس بازی می‌کنی؟
+Tischtennis spielen|er spielt Tischtennis, hat Tischtennis gespielt|پینگ‌پنگ بازی کردن
+Fallschirm springen|er springt Fallschirm, ist Fallschirm gesprungen|با چتر پریدن
+Rugby spielen|er spielt Rugby, hat Rugby gespielt|راگبی بازی کردن
+turnen|er turnt, hat geturnt|ژیمناستیک کار کردن|Meine Tochter turnt seit März.|دخترم از مارس ژیمناستیک کار می‌کند.
+@w وقت آزاد
+ins Theater gehen|er geht ins Theater, ist ins Theater gegangen|به تئاتر رفتن|Heute gehen wir ins Theater.|امروز می‌رویم تئاتر.
+ins Kino gehen|er geht ins Kino, ist ins Kino gegangen|به سینما رفتن|Gehst du mit ins Kino?|می‌آیی برویم سینما؟
+in die Oper gehen|er geht in die Oper, ist in die Oper gegangen|به اپرا رفتن
+Fernsehen schauen|er schaut Fernsehen, hat Fernsehen geschaut|پای تلویزیون نشستن
+fernsehen
+Musik hören
+im Internet surfen|er surft im Internet, hat im Internet gesurft|در اینترنت گشتن|Abends surfe ich im Internet.|شب‌ها در اینترنت می‌گردم.
+Gitarre spielen|er spielt Gitarre, hat Gitarre gespielt|گیتار زدن|Mein Freund spielt Gitarre.|دوستم گیتار می‌زند.
+Klavier spielen|er spielt Klavier, hat Klavier gespielt|پیانو زدن|Sie spielt seit Jahren Klavier.|سال‌هاست پیانو می‌زند.
+Schach spielen
+tanzen
+die Tour|die Touren|گردش، تور|Die Tour geht durch den Wald.|مسیر گردش از جنگل می‌گذرد.
+eine Radtour machen|er macht eine Radtour, hat eine Radtour gemacht|به دوچرخه‌سواری رفتن|Im Mai machen wir eine Radtour.|در ماه مه می‌رویم دوچرخه‌سواری.
+@w دانشگاه و کار
+der Hochschulsport|(nur Singular)|ورزش دانشگاهی|Der Hochschulsport ist günstig.|ورزش دانشگاهی ارزان است.
+das Schwarze Brett|(nur Singular)|تابلوی اعلانات|Am Schwarzen Brett hängen viele Zettel.|روی تابلوی اعلانات کاغذهای زیادی هست.
+der Mitarbeiter
+die Mitarbeiterin|die Mitarbeiterinnen|کارمند، همکار (زن)
+@w اسم‌های دیگر
+die Zeitung
+die Anzeige
+der Zeitungsartikel|die Zeitungsartikel|مقالهٔ روزنامه|Der Zeitungsartikel ist lang.|مقالهٔ روزنامه طولانی است.
+der Flyer|die Flyer|تراکت|Der Flyer ist bunt.|این تراکت رنگارنگ است.
+das Buch
+die Überschrift|die Überschriften|تیتر، عنوان متن|Die Überschrift ist zu lang.|تیتر زیادی طولانی است.
+das Publikum|(nur Singular)|تماشاگران|Das Publikum lacht.|تماشاگرها می‌خندند.
+das Sportangebot|die Sportangebote|برنامهٔ ورزشی|Das Sportangebot ist groß.|برنامهٔ ورزشی متنوع است.
+der Applaus|(nur Singular)|تشویق، دست زدن|Der Applaus hört nicht auf.|تشویق تمام نمی‌شود.
+die Anmeldung
+der Rabatt|die Rabatte|تخفیف|Studierende bekommen Rabatt.|دانشجوها تخفیف می‌گیرند.
+die Sporthalle|die Sporthallen|سالن ورزشی|Die Sporthalle ist geschlossen.|سالن ورزشی بسته است.
+das Gefühl
+das Interesse|die Interessen|علاقه|Sie hat viele Interessen.|او علاقه‌های زیادی دارد.
+der Kilometer|die Kilometer|کیلومتر|Noch zwei Kilometer!|دو کیلومتر دیگر!
+der Kontakt|die Kontakte|تماس، ارتباط|Wir haben noch Kontakt.|هنوز با هم در تماسیم.
+der Organisator|die Organisatoren|برگزارکننده|Der Organisator begrüßt alle.|برگزارکننده به همه خوشامد می‌گوید.
+die Distanz|die Distanzen|فاصله|Die Distanz ist kurz.|فاصله کم است.
+die Strecke|die Strecken|مسیر|Die Strecke führt am See entlang.|مسیر از کنار دریاچه می‌رود.
+der Platz
+die Sache|die Sachen|چیز، موضوع|Pack deine Sachen!|وسایلت را جمع کن!
+das Sofa|die Sofas|کاناپه|Die Katze schläft auf dem Sofa.|گربه روی کاناپه خوابیده.
+der Vorteil
+der Nachteil
+der Langschläfer|die Langschläfer|آدم خوش‌خواب (مرد)|Mein Bruder ist ein Langschläfer.|برادرم خوش‌خواب است.
+die Langschläferin|die Langschläferinnen|آدم خوش‌خواب (زن)
+@w فعل‌ها
+anfangen
+aufstehen
+anrufen
+ausprobieren
+erlauben|er erlaubt, hat erlaubt|اجازه دادن|Mein Chef erlaubt das nicht.|رئیسم این را اجازه نمی‌دهد.
+fahren
+feiern
+klappen|es klappt, hat geklappt|جور شدن، جواب دادن|Morgen klappt es leider nicht.|متأسفانه فردا جور نمی‌شود.
+mitkommen
+mitmachen|er macht mit, hat mitgemacht|شرکت کردن|Mach doch mit!|تو هم بیا توی کار!
+motivieren|er motiviert, hat motiviert|انگیزه دادن|Der Trainer motiviert uns.|مربی به ما انگیزه می‌دهد.
+organisieren|er organisiert, hat organisiert|برگزار کردن، سامان دادن|Wir organisieren ein Fest.|جشنی برگزار می‌کنیم.
+passieren
+schaffen
+schauen|er schaut, hat geschaut|نگاه کردن|Schau mal!|نگاه کن!
+sehen
+stattfinden
+stürzen|er stürzt, ist gestürzt|زمین خوردن، افتادن|Er ist vom Rad gestürzt.|از دوچرخه افتاد.
+suchen
+wissen
+wünschen
+@w صفت‌ها
+anstrengend
+begeistert
+glücklich
+zufrieden
+unzufrieden||ناراضی|Der Gast ist unzufrieden.|مهمان ناراضی است.
+intensiv||فشرده، پرقدرت|Das Training war intensiv.|تمرین فشرده بود.
+optimal||بهینه، ایده‌آل|Das Wetter ist optimal.|هوا ایده‌آل است.
+wunderbar
+blöd
+@w قیدها و کلمه‌های کوچک
+einmal||یک بار|Ich trainiere einmal pro Woche.|هفته‌ای یک بار تمرین می‌کنم.
+gern
+lieber
+wieder
+per||به‌وسیلهٔ (ایمیل، پیامک)|Schick es mir per Mail.|با ایمیل برایم بفرست.
+ab||از (به بعد)|Ab Montag bin ich im Urlaub.|از دوشنبه در مرخصی‌ام.
+beim||هنگامِ|Beim Kochen höre ich Musik.|موقع آشپزی موسیقی گوش می‌دهم.
+Auf keinen Fall!||به هیچ وجه!

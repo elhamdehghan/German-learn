@@ -28,7 +28,7 @@ export function Profile() {
   if (!progress || !now) {
     return (
       <main className="mx-auto flex w-full max-w-2xl flex-col gap-6 px-4 pt-2">
-        <h1 className="text-2xl leading-snug font-bold">من</h1>
+        <h1 className="text-2xl leading-snug font-bold">پیشرفت و تنظیمات</h1>
         <Skeleton className="h-24 rounded-xl" />
         <Skeleton className="h-64 rounded-xl" />
       </main>
@@ -38,7 +38,7 @@ export function Profile() {
   const { goal, sound, speak } = progress.settings
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-col gap-8 px-4 pt-2">
-      <h1 className="text-2xl leading-snug font-bold">من</h1>
+      <h1 className="text-2xl leading-snug font-bold">پیشرفت و تنظیمات</h1>
 
       <section className="flex flex-col gap-4">
         <h2 className="text-lg font-bold">این هفته</h2>

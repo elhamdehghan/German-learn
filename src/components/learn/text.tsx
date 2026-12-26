@@ -1,6 +1,7 @@
 import type { ComponentProps, ReactNode } from "react"
 
-import type { Article } from "@/lib/learn/types"
+import { pluralParts } from "@/lib/learn/nouns"
+import type { Article, Word } from "@/lib/learn/types"
 import { cn } from "@/lib/utils"
 
 /** German text inside the Persian interface: own font, own direction, right pronunciation in screen readers. */
@@ -69,6 +70,18 @@ export function GermanWord({ de, className }: { de: string; className?: string }
   return (
     <De className={className}>
       <span className={articleText[article[1] as Article]}>{article[1]}</span> {article[2]}
+    </De>
+  )
+}
+
+/** The plural with its article, and the letters that are new compared with the singular in bold. */
+export function PluralWord({ word, className }: { word: Word; className?: string }) {
+  return (
+    <De className={className}>
+      <span className={articleText.die}>die</span>{" "}
+      {pluralParts(word).map((part, i) =>
+        part.changed ? <strong key={i} className="font-bold text-foreground underline decoration-2 underline-offset-4">{part.text}</strong> : <span key={i}>{part.text}</span>,
+      )}
     </De>
   )
 }
