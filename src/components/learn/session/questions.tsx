@@ -4,7 +4,7 @@ import { type ReactNode, useEffect, useRef, useState } from "react"
 
 import { CheckIcon, MicIcon, PlayIcon, StopIcon, XIcon } from "@/components/icons"
 import { AudioButton, ListenPad } from "@/components/learn/audio-button"
-import { articleTone, Auto, De, GapSentence, GermanWord, Ipa, isPersian, Rich } from "@/components/learn/text"
+import { articleText, articleTone, Auto, De, GapSentence, GermanWord, Ipa, isPersian, Rich } from "@/components/learn/text"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { checkTyped, speechScore } from "@/lib/learn/answers"
@@ -134,7 +134,7 @@ export function ArticleQuestion({ item, reply, onReply }: Props<"article">) {
       <Ask>{item.ask}</Ask>
       <div className="flex flex-col items-center gap-2 py-6 text-center">
         <De className="text-3xl leading-snug font-bold">
-          <span className={cn("me-2 inline-block min-w-14 border-b-2", picked ? "border-success text-success-subtle-foreground" : "border-input")}>
+          <span className={cn("me-2 inline-block min-w-14 border-b-2", picked ? cn("border-current", articleText[item.answer]) : "border-input")}>
             {picked ? item.answer : "\u00a0"}
           </span>
           {item.noun}

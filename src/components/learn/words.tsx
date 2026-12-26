@@ -39,7 +39,7 @@ const isArticle = (kind: WordKind): kind is Article => kind !== "verb" && kind !
 const SHELF_TEXT: Record<Article, string> = {
   der: "هر چه اینجاست آبی است. قانون هر گروه را یاد بگیر تا لازم نباشد تک‌تک حفظ کنی.",
   die: "هر چه اینجاست صورتی است. جمعِ همهٔ اسم‌ها هم {die} می‌گیرد، حتی {der} و {das}.",
-  das: "هر چه اینجاست نارنجی است. جمعشان {die} می‌شود: {das Kind}، {die Kinder}.",
+  das: "هر چه اینجاست سبز است. جمعشان {die} می‌شود: {das Kind}، {die Kinder}.",
 }
 
 const LIMIT = 40
@@ -69,15 +69,7 @@ export function Words() {
     setOpen(word)
     setShown(true)
   }
-  const total = vocabulary?.all.length ?? 0
-  const header = (
-    <header className="flex flex-col gap-1">
-      <h1 className="text-2xl leading-snug font-bold">لغت</h1>
-      <p className="leading-relaxed text-muted-foreground">
-        {total ? `${formatNumber(total)} لغت` : "لغت‌های"} هشت درس اول <De>A1</De>، هر اسم با رنگ آرتیکل و جمعش.
-      </p>
-    </header>
-  )
+  const header = <h1 className="text-2xl leading-snug font-bold">لغت</h1>
 
   if (!vocabulary || !progress) {
     return (
@@ -208,7 +200,7 @@ function Shelves({ lesson, index, kind, onKind, onOpen }: {
               "min-w-0 gap-1 px-0",
               value === "der" && "data-[state=active]:bg-primary-subtle data-[state=active]:text-primary-subtle-foreground dark:data-[state=active]:bg-primary-subtle",
               value === "die" && "data-[state=active]:bg-pink-subtle data-[state=active]:text-pink-subtle-foreground dark:data-[state=active]:bg-pink-subtle",
-              value === "das" && "data-[state=active]:bg-orange-subtle data-[state=active]:text-orange-subtle-foreground dark:data-[state=active]:bg-orange-subtle",
+              value === "das" && "data-[state=active]:bg-success-subtle data-[state=active]:text-success-subtle-foreground dark:data-[state=active]:bg-success-subtle",
             )}
           >
             {isArticle(value) ? <De className="font-bold">{label}</De> : <span>{label}</span>}

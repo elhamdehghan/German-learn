@@ -64,7 +64,7 @@ heute||امروز|Heute ist Dienstag.|امروز سه‌شنبه است.
 früher||قبلاً، در گذشته|Früher hatte ich ein altes Handy.|قبلاً یک موبایل قدیمی داشتم.
 viel||زیاد|Wir haben viel Arbeit.|ما کار زیادی داریم.
 @g Artikel: der, das, die|حرف تعریف و جنس اسم
-p هر اسم آلمانی یک جنس دارد: مذکر {der}، خنثی {das} یا مؤنث {die}. جنس معمولاً منطق ندارد، پس **هر اسم را همیشه با آرتیکلش حفظ کن**. در اپ، {der} آبی، {die} صورتی و {das} نارنجی است.
+p هر اسم آلمانی یک جنس دارد: مذکر {der}، خنثی {das} یا مؤنث {die}. جنس معمولاً منطق ندارد، پس **هر اسم را همیشه با آرتیکلش حفظ کن**. در اپ، {der} آبی، {die} صورتی و {das} سبز است.
 t M|N|F|Plural|نوع
 r der Computer|das Telefon|die Kamera|die Fotos|معین
 r ein Computer|ein Telefon|eine Kamera|Fotos|نامعین
