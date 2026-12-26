@@ -26,11 +26,13 @@ export type ResultProps = {
   missed?: { de: string; fa: string }[]
   next?: { href: string; label: string }
   onRetry?: () => void
+  /** Way on after a failed exam. */
+  skip?: { label: string; onClick: () => void }
   celebrate?: boolean
 }
 
 export function Result(props: ResultProps) {
-  const { passed, title, text, ticket, accuracy, xp, streak, weakTopics = [], missed = [], next, onRetry, celebrate } = props
+  const { passed, title, text, ticket, accuracy, xp, streak, weakTopics = [], missed = [], next, onRetry, skip, celebrate } = props
 
   useEffect(() => {
     if (!passed) return
@@ -90,6 +92,7 @@ export function Result(props: ResultProps) {
         <footer className="sticky bottom-0 border-t border-border-subtle bg-background">
           <div className="mx-auto flex w-full max-w-xl flex-col gap-2 px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
             {onRetry && !passed && <Button color="primary" fullWidth onClick={onRetry}>دوباره امتحان می‌کنم</Button>}
+            {skip && !passed && <Button variant="outline" fullWidth onClick={skip.onClick}>{skip.label}</Button>}
             {next && passed && (
               <Button asChild color="primary" fullWidth>
                 <Link href={next.href}>{next.label}</Link>

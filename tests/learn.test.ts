@@ -4,16 +4,15 @@ import { checkTyped, speechScore } from "@/lib/learn/answers"
 import { course, loadLesson, outline, stepsOf } from "@/lib/learn/course"
 import {
   applySession,
-  applySkip,
   currentStep,
   dayKey,
   dueWords,
   emptyProgress,
   gradeWord,
   isStepDone,
-  isStepOpen,
   mergeProgress,
   parseProgress,
+  skipExam,
   streak,
   totalXp,
   xpOn,
@@ -145,28 +144,19 @@ describe("progress", () => {
   const finish = (p = emptyProgress(), over = {}) =>
     applySession(p, { stepId: "1.w0", accuracy: 0.9, xp: 15, words: {}, now: NOW, device: "a", ...over })
 
-  it("opens every stop of a lesson at once", () => {
-    let p = emptyProgress()
-    for (const step of stepsOf(outline[0])) expect(isStepOpen(p, step.id)).toBe(true)
-    expect(isStepOpen(p, "2.alltag")).toBe(false)
-    expect(isStepOpen(p, "1.nope")).toBe(false)
-    p = finish(p, { stepId: "1.grammatik" })
+  it("moves on after the exam, even with stops left out", () => {
+    let p = finish(emptyProgress(), { stepId: "1.grammatik" })
     expect(currentStep(p)?.id).toBe("1.hallo")
+    p = finish(p, { stepId: "1.x" })
+    expect(currentStep(p)?.lesson).toBe(2)
   })
 
-  it("opens the next lesson with the exam, even with stops left out", () => {
-    const p = finish(emptyProgress(), { stepId: "1.x" })
-    for (const step of stepsOf(outline[1])) expect(isStepOpen(p, step.id)).toBe(true)
-    expect(isStepOpen(p, "3.alltag")).toBe(false)
-    expect(currentStep(p)?.id).toBe("2.alltag")
-  })
-
-  it("opens a lesson with a skip test", () => {
-    const p = applySkip(emptyProgress(), 5, NOW)
-    expect(currentStep(p)?.id).toBe("5.alltag")
-    expect(isStepOpen(p, "2.dialog")).toBe(true)
-    expect(isStepOpen(p, "5.grammatik")).toBe(true)
-    expect(isStepOpen(p, "6.alltag")).toBe(false)
+  it("moves on after a skipped exam without marking its stops as done", () => {
+    const p = skipExam(emptyProgress(), 1, NOW)
+    expect(currentStep(p)?.lesson).toBe(2)
+    for (const step of stepsOf(outline[0])) expect(isStepDone(p, step.id)).toBe(false)
+    const passed = finish(emptyProgress(), { stepId: "1.x" })
+    expect(skipExam(passed, 1, NOW)).toBe(passed)
   })
 
   it("keeps work done before lessons had sections", () => {

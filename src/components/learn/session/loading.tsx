@@ -1,6 +1,7 @@
 import Link from "next/link"
+import type { ReactNode } from "react"
 
-import { LockIcon } from "@/components/icons"
+import { InfoIcon } from "@/components/icons"
 import { Button } from "@/components/ui/button"
 import { ControlSizeProvider } from "@/components/ui/control-size"
 import { EmptyState, EmptyStateActions, EmptyStateDescription, EmptyStateIcon, EmptyStateTitle } from "@/components/ui/empty-state"
@@ -16,16 +17,26 @@ export function SessionLoading() {
   )
 }
 
-export function SessionNotice({ title, text, href = "/", action = "برگشت به نقشه" }: { title: string; text: string; href?: string; action?: string }) {
+type SessionNoticeProps = {
+  title: string
+  text: string
+  href?: string
+  action?: string
+  icon?: ReactNode
+  /** Buttons in place of the single link. */
+  actions?: ReactNode
+}
+
+export function SessionNotice({ title, text, href = "/", action = "برگشت به نقشه", icon = <InfoIcon />, actions }: SessionNoticeProps) {
   return (
     <ControlSizeProvider size="xl" asChild>
       <main className="flex min-h-dvh items-center justify-center p-4">
         <EmptyState>
-          <EmptyStateIcon><LockIcon /></EmptyStateIcon>
+          <EmptyStateIcon>{icon}</EmptyStateIcon>
           <EmptyStateTitle>{title}</EmptyStateTitle>
           <EmptyStateDescription>{text}</EmptyStateDescription>
           <EmptyStateActions>
-            <Button asChild color="primary"><Link href={href}>{action}</Link></Button>
+            {actions ?? <Button asChild color="primary"><Link href={href}>{action}</Link></Button>}
           </EmptyStateActions>
         </EmptyState>
       </main>
