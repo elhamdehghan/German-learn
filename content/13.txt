@@ -1,4 +1,8 @@
 @lesson 13|A2|Gesund und munter|سالم و سرحال|به دکتر بگو کجات درد می‌کنه، نسخه رو بفهم و توصیه بده|Dresden
+@section alltag|alltag|سالم ماندن و حرف‌های روزمره|از استراحت و نگرانی می‌گویی و اصطلاح‌های حال خوب و بد را می‌فهمی.|w3,a,s
+@section dialog|dialog|در مطب|به دکتر می‌گویی کجایت درد می‌کند و نسخه را می‌فهمی.|d,w0,w2
+@section grammatik|grammar|گرامر|با چهار قانون از بیماری و توصیه می‌گویی: {seitdem} و {bis}، {brauchen}، {deshalb} و فعل‌های مودال.|g0,g1,g2,g3
+@section formular|form|فرم پذیرش مطب|بیماری‌ها را نام می‌بری و فرم بیمار جدید را کامل پر می‌کنی.|f,w1
 @w بدن
 der Körper|die Körper|بدن|Der Körper braucht Schlaf.|بدن به خواب نیاز دارد.
 der Kopf|die Köpfe|سر|Mein Kopf tut weh.|سرم درد می‌کند.
@@ -86,12 +90,12 @@ x gap|Ich gehe zum Arzt, ___ ich Schmerzen habe.|weil|deshalb,denn,darum|پیش 
 x pick|کدام جمله درست است؟|Es regnet, darum nehme ich den Bus.|Es regnet, darum ich nehme den Bus.;Es regnet, darum ich den Bus nehme.|darum جایگاه ۱ است و بعدش فعل می‌آید.
 @g Modalverben: Bedeutungen|معنی‌های ظریف فعل‌های مودال
 p {sollen} یعنی کسی دیگر گفته: {Der Arzt sagt, ich soll viel trinken.} و {sollte} توصیه‌ی دوستانه است: {Du solltest zum Arzt gehen.}
-t فعل|معنی|مثال
-r müssen|اجبار|Ich muss Tabletten nehmen.
-r sollen|دیگری گفته|Ich soll Tee trinken.
-r dürfen|اجازه|Darf ich aufstehen?
-r nicht dürfen|ممنوع|Sie dürfen nicht rauchen.
-r sollte|توصیه|Du solltest mehr schlafen.
+t فعل|مثال|معنی
+r müssen|Ich muss Tabletten nehmen.|اجبار
+r sollen|Ich soll Tee trinken.|دیگری گفته
+r dürfen|Darf ich aufstehen?|اجازه
+r nicht dürfen|Sie dürfen nicht rauchen.|ممنوع
+r sollte|Du solltest mehr schlafen.|توصیه
 x gap|Der Arzt sagt, ich ___ im Bett bleiben.|soll|darf,will,kann|دکتر می‌گوید باید در تخت بمانم.|حرف شخص دیگر: soll
 x gap|Mit Fieber ___ du nicht zur Arbeit gehen.|darfst|musst,willst,möchtest|با تب نباید سر کار بروی.|ممنوعیت: nicht dürfen
 x type|Du ___ zum Arzt gehen. (sollen، توصیه)|solltest|بهتر است پیش دکتر بروی.|توصیه: solltest
@@ -122,3 +126,19 @@ der Tropfen|ˈtʁɔpfn̩|قطره
 die Apotheke|apoˈteːkə|داروخانه
 der Husten|ˈhuːstn̩|سرفه
 die Krankheit|ˈkʁaŋkhaɪ̯t|بیماری
+@f Anmeldebogen für neue Patienten|فرم پذیرش بیمار جدید
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Geburtsdatum|تاریخ تولد|text
+l Krankenkasse|بیمه‌ی درمانی|text
+l Beschwerden|ناراحتی|text
+l Seit wann?|از کِی؟|text
+l Allergie gegen|حساسیت به|text
+l Medikament|داروی فعلی|text
+l Telefonnummer|شماره تلفن|tel
+p Guten Tag, ich heiße Kamran Kazemi und bin am 2. August 1984 geboren. Meine Krankenkasse ist die AOK. Ich habe seit drei Tagen Halsschmerzen. Ich habe eine Allergie gegen Penicillin. Zurzeit nehme ich nur Hustensaft. Meine Telefonnummer ist 0171 3920044.|روز بخیر، اسم من کامران کاظمی است و متولد ۲ اوت ۱۹۸۴ هستم. بیمه‌ی درمانی‌ام {AOK} است. سه روز است گلودرد دارم. به پنی‌سیلین حساسیت دارم. فعلاً فقط شربت سرفه می‌خورم. شماره تلفنم {0171 3920044} است.
+v Kamran|Kazemi|2. August 1984|AOK|Halsschmerzen|seit drei Tagen|Penicillin|Hustensaft|0171 3920044
+p Guten Morgen, mein Name ist Birgit Thoma. Mir geht es nicht gut. Der Hals ist in Ordnung, aber ich habe seit einer Woche Rückenschmerzen. Deshalb nehme ich abends Schmerztabletten. Penicillin ist kein Problem, aber ich habe eine Allergie gegen Nüsse. Ich bin bei der Barmer versichert, das ist meine Krankenkasse. Mein Geburtsdatum ist der 14. Dezember 1972. Sie erreichen mich unter 0171 3920045.|صبح بخیر، نام من بیرگیت توما است. حالم خوب نیست. گلویم مشکلی ندارد، ولی یک هفته است کمردرد دارم. برای همین شب‌ها قرص مسکن می‌خورم. پنی‌سیلین مشکلی نیست، ولی به آجیل حساسیت دارم. بیمه‌ی درمانی‌ام {Barmer} است. تاریخ تولدم ۱۴ دسامبر ۱۹۷۲ است. شماره‌ام {0171 3920045} است.
+v Birgit|Thoma|14. Dezember 1972|Barmer|Rückenschmerzen|seit einer Woche|Nüsse|Schmerztabletten|0171 3920045
+p Hallo, ich bin zum ersten Mal in Ihrer Praxis. Ich heiße Samira Haddad, geboren am 28. Februar 1998. Ich habe seit gestern hohes Fieber und huste auch ein bisschen, aber das Fieber ist das Problem. Ich habe eine Katze, obwohl ich weiß, dass ich eine Allergie gegen Katzen habe! Dagegen nehme ich jeden Tag Nasenspray. Meine Krankenkasse ist die TK. Rufen Sie mich bitte an: 0171 3920046.|سلام، اولین بار است به مطب شما می‌آیم. اسمم سمیرا حداد است، متولد ۲۸ فوریه‌ی ۱۹۹۸. از دیروز تب بالا دارم و کمی هم سرفه می‌کنم، ولی مشکل اصلی تب است. گربه دارم، با اینکه می‌دانم به گربه حساسیت دارم! برای همین هر روز اسپری بینی می‌زنم. بیمه‌ی درمانی‌ام {TK} است. لطفاً به من زنگ بزنید: {0171 3920046}.
+v Samira|Haddad|28. Februar 1998|TK|Fieber|seit gestern|Katzen|Nasenspray|0171 3920046

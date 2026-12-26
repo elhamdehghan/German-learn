@@ -66,13 +66,24 @@ describe("course", () => {
     }
   })
 
-  it("groups lesson 1 into four sections and an exam", async () => {
-    const steps = stepsOf(outline[0])
-    expect(steps.map((s) => s.key)).toEqual(["hallo", "kurs", "grammatik", "formular", "x"])
-    const lesson = await loadLesson(1)
-    const form = buildStep(lesson, steps[3], seeded(1)).at(-1)
-    expect(form?.t).toBe("form")
-    if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+  it("groups every lesson into four sections and an exam, ending in a form to fill in", async () => {
+    for (const entry of outline) {
+      const steps = stepsOf(entry)
+      expect(steps.map((s) => s.kind), `lesson ${entry.n}`).toEqual(["alltag", "dialog", "grammar", "form", "exam"])
+      const lesson = await loadLesson(entry.n)
+      const form = buildStep(lesson, steps[3], seeded(1)).at(-1)
+      expect(form?.t).toBe("form")
+      if (form?.t === "form") expect(form.person).not.toBe(lesson.form?.people[0])
+    }
+  })
+
+  it("keeps grammar tables readable from left to right, Persian last", async () => {
+    for (const { n } of outline) {
+      for (const block of (await loadLesson(n)).grammar.flatMap((topic) => topic.blocks)) {
+        if (block.t !== "t") continue
+        for (const row of block.rows) for (const cell of row.slice(0, -1)) expect(cell, `lesson ${n}`).not.toMatch(/[\u0600-\u06FF]/)
+      }
+    }
   })
 
   it("asks new words of a section before known ones", async () => {
@@ -137,7 +148,7 @@ describe("progress", () => {
   it("opens every stop of a lesson at once", () => {
     let p = emptyProgress()
     for (const step of stepsOf(outline[0])) expect(isStepOpen(p, step.id)).toBe(true)
-    expect(isStepOpen(p, "2.w0")).toBe(false)
+    expect(isStepOpen(p, "2.alltag")).toBe(false)
     expect(isStepOpen(p, "1.nope")).toBe(false)
     p = finish(p, { stepId: "1.grammatik" })
     expect(currentStep(p)?.id).toBe("1.hallo")
@@ -146,19 +157,19 @@ describe("progress", () => {
   it("opens the next lesson with the exam, even with stops left out", () => {
     const p = finish(emptyProgress(), { stepId: "1.x" })
     for (const step of stepsOf(outline[1])) expect(isStepOpen(p, step.id)).toBe(true)
-    expect(isStepOpen(p, "3.w0")).toBe(false)
-    expect(currentStep(p)?.id).toBe("2.w0")
+    expect(isStepOpen(p, "3.alltag")).toBe(false)
+    expect(currentStep(p)?.id).toBe("2.alltag")
   })
 
   it("opens a lesson with a skip test", () => {
     const p = applySkip(emptyProgress(), 5, NOW)
-    expect(currentStep(p)?.id).toBe("5.w0")
-    expect(isStepOpen(p, "2.d")).toBe(true)
-    expect(isStepOpen(p, "5.g0")).toBe(true)
-    expect(isStepOpen(p, "6.w0")).toBe(false)
+    expect(currentStep(p)?.id).toBe("5.alltag")
+    expect(isStepOpen(p, "2.dialog")).toBe(true)
+    expect(isStepOpen(p, "5.grammatik")).toBe(true)
+    expect(isStepOpen(p, "6.alltag")).toBe(false)
   })
 
-  it("keeps work done before lesson 1 had sections", () => {
+  it("keeps work done before lessons had sections", () => {
     let p = emptyProgress()
     for (const key of ["g0", "g1"]) p = finish(p, { stepId: `1.${key}` })
     expect(isStepDone(p, "1.grammatik")).toBe(false)

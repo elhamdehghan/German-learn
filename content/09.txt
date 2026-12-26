@@ -1,4 +1,8 @@
 @lesson 9|A2|Feste feiern, wie sie fallen|جشن‌ها رو باید جشن گرفت|از جشن‌ها بگو، کادو بده و دعوت‌ها رو قبول یا رد کن|Nürnberg
+@section alltag|alltag|هدیه و تبریک|هدیه می‌دهی، تبریک می‌گویی و جمله‌های مهمانی را یاد می‌گیری.|w1,a,s
+@section dialog|dialog|دعوت به شب سال نو|جشن‌های آلمانی را می‌شناسی، دعوت می‌کنی و دعوت را قبول می‌کنی.|d,w0,w3
+@section grammatik|grammar|گرامر|با سه قانون می‌گویی چه چیزی را به چه کسی می‌دهی: داتیو، ترتیب دو مفعول و اسم‌های ضعیف.|g0,g1,g2
+@section formular|form|فرم جواب دعوت|دعوت را قبول یا رد می‌کنی و کارت جواب یک جشن را کامل پر می‌کنی.|f,w2
 @w جشن‌ها
 das Fest|die Feste|جشن|Das Fest beginnt um acht.|جشن ساعت هشت شروع می‌شود.
 das Weihnachten|die Weihnachten|کریسمس|Frohe Weihnachten!|کریسمس مبارک!
@@ -38,7 +42,7 @@ das Gästezimmer|die Gästezimmer|اتاق مهمان|Das Gästezimmer ist frei.
 der Nachbar|die Nachbarn|همسایه مرد|Kennst du den neuen Nachbarn?|همسایه‌ی جدید را می‌شناسی؟
 unbedingt||حتماً|Das musst du unbedingt sehen!|این را حتماً باید ببینی!
 wahrscheinlich||احتمالاً|Wahrscheinlich komme ich später.|احتمالاً دیرتر می‌آیم.
-@w طبیعت و کلمه‌های دیگر
+@w طبیعت و توصیف
 das Dorf|die Dörfer|روستا|Das Dorf hat nur 300 Einwohner.|این روستا فقط ۳۰۰ نفر جمعیت دارد.
 der Garten|die Gärten|باغ، حیاط|Wir feiern im Garten.|در حیاط جشن می‌گیریم.
 der Himmel|die Himmel|آسمان|Der Himmel ist voller Sterne.|آسمان پر از ستاره است.
@@ -68,10 +72,10 @@ x type|Gefällt ___ die Stadt? (Sie)|Ihnen|از شهر خوشتان می‌آی�
 x order|Kannst du mir kurz helfen?|می‌توانی یک لحظه کمکم کنی؟
 @g Dativ + Akkusativ im Satz|اول به کی، بعد چی
 p فعل‌هایی مثل {geben}، {schenken}، {zeigen} و {bringen} دو مفعول دارند: شخص (داتیو) و چیز (آکوزاتیو). ترتیب معمول: **اول داتیو، بعد آکوزاتیو**. ولی اگر مفعول آکوزاتیو ضمیر باشد، جلو می‌پرد.
-t حالت|مثال
-r اسم + اسم|Ich schenke meiner Mutter ein Buch.
-r ضمیر + اسم|Ich schenke ihr ein Buch.
-r ضمیر آکوزاتیو جلو|Ich schenke es ihr.
+t مثال|حالت
+r Ich schenke meiner Mutter ein Buch.|اسم + اسم
+r Ich schenke ihr ein Buch.|ضمیر + اسم
+r Ich schenke es ihr.|ضمیر آکوزاتیو جلو
 n راه حفظ کردن: ضمیر کوتاه همیشه زودتر می‌آید.
 x order|Ich schenke meinem Bruder ein Buch.|به برادرم کتاب هدیه می‌دهم.
 x order|Zeig mir bitte das Foto!|لطفاً عکس را نشانم بده!
@@ -114,3 +118,18 @@ die Kirche|ˈkɪʁçə|کلیسا
 der Tag|taːk|روز
 der Mond|moːnt|ماه
 die Bräuche|ˈbʁɔʏ̯çə|رسم‌ها
+@f Antwort auf die Einladung|جواب دعوت‌نامه
+l Name|نام|text
+l Fest|جشن|text
+l Antwort|جواب|text
+l Personen|تعداد نفرات|number
+l Ankunft|ساعت رسیدن|text
+l Mitbringen|چیزی که می‌آوری|text
+l Übernachtung|شب ماندن|text
+l Telefonnummer|شماره تلفن|tel
+p Liebe Julia, danke für deine Einladung zu Silvester! Hier kommt meine Antwort: Zusage! Ich bringe meine Freundin mit, wir sind also 2 Personen. Wir kommen um 20 Uhr und machen einen Salat. Eine Übernachtung brauchen wir nicht, also nein. Meine Telefonnummer ist 0171 3920034. Dein Milad Azadi|یولیای عزیز، ممنون از دعوتت برای شب سال نو! این هم جواب من: قبول! دوست‌دخترم را هم می‌آورم، پس دو نفریم. ساعت ۲۰ می‌رسیم و سالاد درست می‌کنیم. جای خواب لازم نداریم، پس نه. شماره تلفنم {0171 3920034} است. میلاد آزادی
+v Milad Azadi|Silvester|Zusage|2|20 Uhr|Salat|nein|0171 3920034
+p Liebe Familie Schmidt, Sie feiern Ostern im Garten und wir dürfen kommen, wie schön! Das ist eine Zusage. Mein Mann, unsere Kinder und ich sind zusammen 5 Personen. Wir fahren früh los und sind um 11 Uhr da. Ich backe einen Kuchen. Können wir im Gästezimmer übernachten? Wenn es geht: ja, sehr gern! Sie erreichen mich unter 0171 3920035. Ihre Anna Weiß|خانواده‌ی محترم اشمیت، عید پاک را در باغ جشن می‌گیرید و ما هم می‌توانیم بیاییم، چه خوب! جوابمان مثبت است. من و شوهرم و بچه‌هایمان با هم ۵ نفریم. زود راه می‌افتیم و ساعت ۱۱ می‌رسیم. من کیک می‌پزم. می‌توانیم در اتاق مهمان بمانیم؟ اگر بشود: بله، با کمال میل! شماره‌ام {0171 3920035} است. آنا وایس
+v Anna Weiß|Ostern|Zusage|5|11 Uhr|Kuchen|ja|0171 3920035
+p Hallo Lukas, zu deinem Geburtstag komme ich unbedingt! Zuerst wollte ich absagen, aber mein Chef hat mir freigegeben. Jetzt ist es also eine Zusage. Mein Bruder kann leider nicht, ich komme allein, also 1 Person. Vor 19 Uhr schaffe ich es nicht, aber dann bin ich da. Ich schenke dir nichts Großes, aber ich bringe Blumen mit. Darf ich bei euch auf dem Sofa schlafen? Du hast ja gesagt, also schreibe ich hier: ja. Meine Nummer ist 0171 3920036. Bis bald, Reza Tehrani|سلام لوکاس، تولدت را حتماً می‌آیم! اول می‌خواستم رد کنم، ولی رئیسم بهم مرخصی داد. پس حالا جوابم مثبت است. برادرم متأسفانه نمی‌تواند، تنها می‌آیم، یعنی یک نفر. قبل از ساعت ۱۹ نمی‌رسم، ولی آن موقع آنجا هستم. هدیه‌ی بزرگی نمی‌دهم، ولی گل می‌آورم. می‌توانم خانه‌ی شما روی مبل بخوابم؟ خودت بله گفتی، پس اینجا می‌نویسم: بله. شماره‌ام {0171 3920036} است. تا بعد، رضا تهرانی
+v Reza Tehrani|Geburtstag|Zusage|1|19 Uhr|Blumen|ja|0171 3920036

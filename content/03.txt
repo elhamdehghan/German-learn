@@ -1,4 +1,8 @@
 @lesson 3|A1|Studentenleben|زندگی دانشجویی|قرار بذار، ساعت رو بگو و توی سوپرمارکت خرید کن|Leipzig
+@section alltag|alltag|زندگی دانشجویی|از دانشگاه و برنامه‌ی روزت می‌گویی و حرف‌های کوتاه مغازه و دوست‌ها را یاد می‌گیری.|w2,a,s
+@section dialog|dialog|خرید در سوپرمارکت|خوراکی‌ها را نام می‌بری، مقدار می‌گویی و قیمت می‌پرسی.|d,w0,w1
+@section grammatik|grammar|گرامر|با چهار قانون قرار می‌گذاری و از دیروز می‌گویی: {war} و {hatte}، زمان، ضمیر مفعولی و جای فعل.|g0,g1,g2,g3
+@section formular|form|ثبت‌نام گردش دانشجویی|از هوا و مقصد می‌گویی و فرم ثبت‌نام یک گردش را کامل پر می‌کنی.|f,w3
 @w خوراکی‌ها
 der Apfel|die Äpfel|سیب|Ein Kilo Äpfel, bitte.|یک کیلو سیب لطفاً.
 die Banane|die Bananen|موز|Die Bananen sind noch grün.|موزها هنوز سبزند.
@@ -77,11 +81,11 @@ x type|Ich ___ gestern eine Klausur. (haben, گذشته)|hatte|دیروز امت
 x order|Am Sonntag waren wir am Strand.|یکشنبه در ساحل بودیم.
 @g Zeitangaben: am, um, von ... bis|کِی؟ حرف اضافه‌های زمان
 p برای روز و بخش‌های روز {am}، برای ساعت دقیق {um} و برای بازه {von ... bis} می‌آید. تنها استثنا شب است: {in der Nacht}.
-t حرف اضافه|برای|مثال
-r am|روز، بخش روز|am Montag, am Abend
-r um|ساعت|um halb drei
-r von ... bis|بازه|von neun bis elf
-r in der|شب|in der Nacht
+t حرف اضافه|مثال|برای
+r am|am Montag, am Abend|روز، بخش روز
+r um|um halb drei|ساعت
+r von ... bis|von neun bis elf|بازه
+r in der|in der Nacht|شب
 n دام معروف: {halb drei} یعنی **دو و نیم**، نه سه و نیم! آلمانی‌ها می‌گویند «نیمی از ساعتِ سه». {Viertel nach zwei} می‌شود دو و ربع و {Viertel vor drei} یک ربع به سه.
 e Der Kurs ist am Montag um neun Uhr.|کلاس دوشنبه ساعت نه است.
 e Hast du am Freitag um halb acht Zeit?|جمعه ساعت هفت و نیم وقت داری؟
@@ -141,3 +145,19 @@ die Butter|ˈbʊtɐ|کره
 die Zeit|tsaɪ̯t|زمان
 billig|ˈbɪlɪç|ارزان
 die Uhr|uːɐ̯|ساعت
+@f Anmeldung zum Semesterausflug|ثبت‌نام گردش دانشجویی
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Ziel|مقصد|text
+l Tag|روز|text
+l Uhrzeit|ساعت حرکت|text
+l Essen|خوراکی همراه|text
+l Getränk|نوشیدنی همراه|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Hallo, ich bin Jonas Richter. Ich möchte an den Strand, am liebsten auf die Insel Rügen. Am Samstag habe ich Zeit. Der Bus fährt um 8 Uhr. Ich bringe Brötchen und Milch mit. Meine Telefonnummer ist 0171 3920014, meine E-Mail-Adresse ist jonas@example.com.|سلام، من یوناس ریشتر هستم. می‌خواهم بروم ساحل، از همه بهتر جزیره‌ی روگن. شنبه وقت دارم. اتوبوس ساعت ۸ حرکت می‌کند. نان بروتشن و شیر با خودم می‌آورم. شماره تلفنم {0171 3920014} و ایمیلم {jonas@example.com} است.
+v Jonas|Richter|Insel Rügen|Samstag|8 Uhr|Brötchen|Milch|0171 3920014|jonas@example.com
+p Hi! Mein Vorname ist Aylin, mein Nachname ist Kaya. Am Meer ist es oft kalt, also fahre ich in den Harz. Dort sind die Berge schön. Am Sonntag um 9 Uhr geht es los. Ich kaufe Äpfel für alle und zum Trinken nehme ich Tee mit. Mein Handy: 0171 3920015. Meine E-Mail-Adresse: aylin@example.com.|سلام! نام کوچکم آیلین و نام خانوادگی‌ام کایا است. کنار دریا اغلب سرد است، پس می‌روم هارتس. کوه‌های آنجا قشنگ‌اند. یکشنبه ساعت ۹ حرکت می‌کنیم. برای همه سیب می‌خرم و برای نوشیدن چای می‌آورم. موبایلم {0171 3920015} و ایمیلم {aylin@example.com} است.
+v Aylin|Kaya|Harz|Sonntag|9 Uhr|Äpfel|Tee|0171 3920015|aylin@example.com
+p Guten Tag, ich heiße Omid Rezaei. Am Wochenende habe ich leider keine Zeit, aber am Freitag scheint die Sonne! Ich fahre gern nach Dresden. Der Zug fährt um 7 Uhr, das ist sehr früh. Ich mache Kuchen und bringe auch Saft mit. Meine E-Mail-Adresse ist omid@example.com und meine Telefonnummer ist 0171 3920016.|روز بخیر، اسم من امید رضایی است. آخر هفته متأسفانه وقت ندارم، ولی جمعه هوا آفتابی است! دوست دارم بروم درسدن. قطار ساعت ۷ حرکت می‌کند، خیلی زود است. کیک درست می‌کنم و آبمیوه هم می‌آورم. ایمیلم {omid@example.com} و شماره تلفنم {0171 3920016} است.
+v Omid|Rezaei|Dresden|Freitag|7 Uhr|Kuchen|Saft|0171 3920016|omid@example.com

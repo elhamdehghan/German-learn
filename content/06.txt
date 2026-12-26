@@ -1,4 +1,8 @@
 @lesson 6|A1|Endlich ein Zimmer|بالاخره یه اتاق!|دنبال اتاق بگرد، بگو چی کجاست و با هم‌خونه‌ای‌ها کنار بیا|Freiburg
+@section alltag|alltag|زندگی با هم‌خانه‌ها|کارهای خانه را تقسیم می‌کنی و جمله‌های هر روزه‌ی خانه‌ی اشتراکی را یاد می‌گیری.|w2,a,s
+@section dialog|dialog|تماس برای اتاق|زنگ می‌زنی، اجاره را می‌پرسی و وقت بازدید می‌گیری.|d,w0,w3
+@section grammatik|grammar|گرامر|با سه قانون می‌گویی چه شد و چی کجاست: پرفکت بی‌قاعده، مکان با داتیو و دوباره پرسیدن.|g0,g1,g2
+@section formular|form|فرم درخواست اتاق|وسیله‌های اتاق را نام می‌بری و فرم درخواست یک اتاق را کامل پر می‌کنی.|f,w1
 @w خانه و اجاره
 das Haus|die Häuser|خانه|Das Haus hat drei Etagen.|این خانه سه طبقه دارد.
 die Wohnung|die Wohnungen|آپارتمان|Die Wohnung ist hell und ruhig.|آپارتمان روشن و آرام است.
@@ -76,15 +80,15 @@ x type|Er ist im Mai ___. (einziehen)|eingezogen|او در ماه مه به ای
 x order|Ich habe das Zimmer bekommen.|اتاق را گرفتم.
 @g Wo? + Dativ|کجا؟ حرف اضافه‌های مکان با داتیو
 p وقتی می‌پرسیم {Wo?} و چیزی **سر جایش** است، بعد از حرف اضافه «داتیو» می‌آید: {der/das → dem}، {die → der} و جمع {den} (اسم هم -n می‌گیرد).
-t حرف اضافه|معنی|مثال
-r an|روی سطح عمودی، کنار|an der Wand
-r auf|روی|auf dem Tisch
-r in|داخل|im Schrank
-r unter|زیر|unter dem Bett
-r über|بالای|über dem Tisch
-r neben|کنار|neben der Tür
-r vor / hinter|جلوی / پشت|vor dem Haus
-r zwischen|بین|zwischen den Stühlen
+t حرف اضافه|مثال|معنی
+r an|an der Wand|روی سطح عمودی، کنار
+r auf|auf dem Tisch|روی
+r in|im Schrank|داخل
+r unter|unter dem Bett|زیر
+r über|über dem Tisch|بالای
+r neben|neben der Tür|کنار
+r vor / hinter|vor dem Haus|جلوی / پشت
+r zwischen|zwischen den Stühlen|بین
 n کوتاه‌شده‌ها: {in dem = im} و {an dem = am}. فعل‌ها: {stehen} ایستاده، {liegen} خوابیده، {hängen} آویزان، {sitzen} نشسته.
 e Die Katze liegt unter dem Sofa.|گربه زیر مبل خوابیده است.
 x gap|Das Handy liegt auf ___ Tisch.|dem|den,der,das|موبایل روی میز است.|Tisch مذکر، داتیو: dem
@@ -95,11 +99,11 @@ x type|Die Milch ist ___ Kühlschrank. (in dem)|im|شیر در یخچال است
 x order|Der Schlüssel liegt neben dem Laptop.|کلید کنار لپ‌تاپ است.
 @g Nachfragen|وقتی خوب نشنیدی، دوباره بپرس
 p اگر بخشی از حرف را نفهمیدی، همان بخش را با کلمه‌ی سؤال بپرس. این جمله‌ها از همان روز اول نجاتت می‌دهند.
-t موقعیت|جمله
-r نشنیدم|Wie bitte?
-r تکرار|Können Sie das bitte wiederholen?
-r آهسته‌تر|Können Sie bitte langsamer sprechen?
-r چقدر؟|Wie hoch ist die Miete, sagten Sie?
+t جمله|موقعیت
+r Wie bitte?|نشنیدم
+r Können Sie das bitte wiederholen?|تکرار
+r Können Sie bitte langsamer sprechen?|آهسته‌تر
+r Wie hoch ist die Miete, sagten Sie?|چقدر؟
 e Entschuldigung, ich habe Sie nicht verstanden.|ببخشید، متوجه نشدم.
 x order|Können Sie das bitte wiederholen?|می‌شود لطفاً تکرار کنید؟
 x order|Können Sie bitte langsamer sprechen?|می‌شود لطفاً آرام‌تر صحبت کنید؟
@@ -131,3 +135,20 @@ liegen|ˈliːɡn̩|قرار داشتن
 klein|klaɪ̯n|کوچک
 der Spiegel|ˈʃpiːɡl̩|آینه
 einziehen|ˈaɪ̯nˌtsiːən|اسباب آوردن
+@f Fragebogen für das WG-Zimmer|فرم درخواست اتاق در خانه‌ی اشتراکی
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Alter|سن|number
+l Beruf|شغل|text
+l Einzug|تاریخ ورود|text
+l Miete bis|سقف اجاره (یورو)|number
+l Möbel|مبلمان لازم|text
+l Hobby|سرگرمی|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Hallo, ich heiße Navid Karimi. Ich bin 26 Jahre alt und Student. Ich möchte am 1. April einziehen. Ich kann bis 400 Euro Miete zahlen. Ich brauche noch ein Bett, alles andere habe ich. Mein Hobby ist Kochen. Meine Telefonnummer ist 0171 3920024 und meine E-Mail-Adresse ist navid@example.com.|سلام، اسم من نوید کریمی است. ۲۶ سال دارم و دانشجو هستم. می‌خواهم اول آوریل بیایم. تا ۴۰۰ یورو می‌توانم اجاره بدهم. فقط یک تخت لازم دارم، بقیه را دارم. سرگرمی‌ام آشپزی است. شماره تلفنم {0171 3920024} و ایمیلم {navid@example.com} است.
+v Navid|Karimi|26|Student|1. April|400|Bett|Kochen|0171 3920024|navid@example.com
+p Hi! Ich bin Marie Vogel, 29 Jahre alt, und arbeite als Lehrerin. Ich habe schon ein Bett und einen Tisch gekauft, aber ich habe keinen Schrank. Mein Hobby ist Musik, aber ich spiele nur leise! Meine Miete darf höchstens 520 Euro kosten. Ich kann ab dem 15. Mai kommen. Meine E-Mail-Adresse ist marie@example.com, mein Handy ist 0171 3920025.|سلام! من ماری فوگل هستم، ۲۹ ساله، و معلمم. تخت و میز خریده‌ام، ولی کمد ندارم. سرگرمی‌ام موسیقی است، ولی فقط آرام می‌نوازم! اجاره‌ام باید حداکثر ۵۲۰ یورو باشد. از ۱۵ مه می‌توانم بیایم. ایمیلم {marie@example.com} و موبایلم {0171 3920025} است.
+v Marie|Vogel|29|Lehrerin|15. Mai|520|Schrank|Musik|0171 3920025|marie@example.com
+p Guten Tag, mein Name ist Emre Yilmaz. Ich habe eure Anzeige gelesen. Ich bin Koch von Beruf und 33 Jahre alt. In meinem alten Zimmer waren alle Möbel da, jetzt habe ich nur einen Stuhl. Ich brauche also einen Schreibtisch. Am 1. Oktober möchte ich einziehen. Bis 450 Euro ist die Miete okay. In der Freizeit gehe ich zum Fußball, das ist mein Hobby. Telefonnummer: 0171 3920026, E-Mail-Adresse: emre@example.com.|روز بخیر، نام من امره ییلماز است. آگهی‌تان را خواندم. شغلم آشپزی است و ۳۳ سال دارم. در اتاق قبلی‌ام همه‌ی مبلمان بود، الان فقط یک صندلی دارم. پس یک میز تحریر لازم دارم. اول اکتبر می‌خواهم بیایم. اجاره تا ۴۵۰ یورو خوب است. وقت آزادم می‌روم فوتبال، این سرگرمی‌ام است. تلفن: {0171 3920026}، ایمیل: {emre@example.com}.
+v Emre|Yilmaz|33|Koch|1. Oktober|450|Schreibtisch|Fußball|0171 3920026|emre@example.com

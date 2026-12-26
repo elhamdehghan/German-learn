@@ -1,4 +1,8 @@
 @lesson 8|A1|Grüezi in der Schweiz|سلام از سوئیس|مسیر بپرس، سوار ترام شو و توی مهمونی تشکر و عذرخواهی کن|Bern
+@section alltag|alltag|مهمانی و حرف‌های روزمره|در مهمانی تشکر و عذرخواهی می‌کنی و چند کلمه‌ی سوئیسی یاد می‌گیری.|w3,a,s
+@section dialog|dialog|راه موزه|مسیر می‌پرسی، سوار ترام و اتوبوس می‌شوی و راه را پیدا می‌کنی.|d,w1,w0
+@section grammatik|grammar|گرامر|با چهار قانون از مسیر و مقصد می‌گویی: حرف اضافه با آکوزاتیو، با داتیو، {in} و {man}.|g0,g1,g2,g3
+@section formular|form|ثبت‌نام تور شهر|دیدنی‌ها را می‌شناسی و فرم یک تور راهنما را کامل پر می‌کنی.|f,w2
 @w رفت‌وآمد
 der Bahnhof|die Bahnhöfe|ایستگاه قطار|Wie komme ich zum Bahnhof?|چطور به ایستگاه بروم؟
 die Straßenbahn|die Straßenbahnen|ترام|Die Straßenbahn kommt alle zehn Minuten.|ترام هر ده دقیقه می‌آید.
@@ -133,3 +137,19 @@ die Kreuzung|ˈkʁɔʏ̯tsʊŋ|چهارراه
 lustig|ˈlʊstɪç|بامزه
 der Eingang|ˈaɪ̯nˌɡaŋ|ورودی
 heute|ˈhɔʏ̯tə|امروز
+@f Anmeldung zur Stadtführung|ثبت‌نام تور شهر
+l Name|نام|text
+l Datum|تاریخ|text
+l Uhrzeit|ساعت|text
+l Personen|تعداد نفرات|number
+l Sprache|زبان تور|text
+l Sehenswürdigkeit|جای دیدنی|text
+l Treffpunkt|محل قرار|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Grüezi, mein Name ist Urs Keller. Ich möchte am 8. August um 11 Uhr eine Führung machen. Wir sind 4 Personen und sprechen Deutsch. Wir möchten das Museum besichtigen. Treffpunkt ist der Bahnhof. Meine Telefonnummer ist 0171 3920031, meine E-Mail-Adresse ist urs@example.com.|سلام، نام من اورس کلر است. می‌خواهم ۸ اوت ساعت ۱۱ در یک تور شرکت کنم. چهار نفریم و آلمانی حرف می‌زنیم. می‌خواهیم از موزه بازدید کنیم. محل قرار ایستگاه قطار است. شماره تلفنم {0171 3920031} و ایمیلم {urs@example.com} است.
+v Urs Keller|8. August|11 Uhr|4|Deutsch|Museum|Bahnhof|0171 3920031|urs@example.com
+p Guten Tag, ich heiße Leila Amini. Ich komme mit meinem Mann nach Bern, wir sind also 2 Personen. Wir verstehen ein bisschen Deutsch, aber die Führung machen wir lieber auf Englisch. Am 20. Juni um 15 Uhr passt es gut. Der alte Turm gefällt mir sehr, den möchte ich besichtigen. Wir warten an der Brücke. Mein Handy: 0171 3920032. Meine E-Mail-Adresse: leila@example.com.|روز بخیر، اسم من لیلا امینی است. با شوهرم به برن می‌آیم، پس دو نفریم. کمی آلمانی می‌فهمیم، ولی تور را ترجیحاً به انگلیسی می‌خواهیم. ۲۰ ژوئن ساعت ۱۵ خوب است. از برج قدیمی خیلی خوشم می‌آید و می‌خواهم از آن بازدید کنم. کنار پل منتظر می‌مانیم. موبایلم {0171 3920032} و ایمیلم {leila@example.com} است.
+v Leila Amini|20. Juni|15 Uhr|2|Englisch|Turm|Brücke|0171 3920032|leila@example.com
+p Hallo! Hier ist Marco Rossi. Ich fahre mit meiner Klasse in die Schweiz. Wir sind 18 Personen und kommen mit dem Zug. Am 2. September möchten wir die Kirche besichtigen. Das Museum hat an dem Tag leider zu. Wir treffen uns um 10 Uhr am Eingang. Gibt es die Führung auch auf Italienisch? Meine E-Mail-Adresse ist marco@example.com und meine Telefonnummer ist 0171 3920033.|سلام! من مارکو روسی هستم. با کلاسم به سوئیس می‌روم. ۱۸ نفریم و با قطار می‌آییم. ۲ سپتامبر می‌خواهیم از کلیسا بازدید کنیم. موزه آن روز متأسفانه بسته است. ساعت ۱۰ جلوی ورودی همدیگر را می‌بینیم. تور به ایتالیایی هم هست؟ ایمیلم {marco@example.com} و شماره تلفنم {0171 3920033} است.
+v Marco Rossi|2. September|10 Uhr|18|Italienisch|Kirche|Eingang|0171 3920033|marco@example.com

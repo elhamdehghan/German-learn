@@ -5,6 +5,7 @@ import { AudioButton } from "@/components/learn/audio-button"
 import { Auto, De, Rich } from "@/components/learn/text"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import type { GrammarBlock } from "@/lib/learn/types"
+import { cn } from "@/lib/utils"
 
 export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
   return (
@@ -23,20 +24,23 @@ export function GrammarBlocks({ blocks }: { blocks: GrammarBlock[] }) {
           case "t": {
             // Headed 1, 2, …: the first column is part of the sentence, not a label.
             const positions = /^\d/.test(block.head[0])
+            // The quiet column is the Persian one at the end, or else the label the row starts with.
+            const last = block.head.length - 1
+            const quiet = block.rows.every((row) => /[\u0600-\u06FF]/.test(row[last])) ? last : positions ? -1 : 0
             // Every table is about German, so its columns run left to right, also with Persian in it.
             return (
               <div key={i} dir="ltr" className="overflow-hidden rounded-xl border border-border bg-card">
                 <Table>
                   <TableHeader>
                     <TableRow>
-                      {block.head.map((cell, c) => <TableHead key={c}><span dir="auto"><Auto>{cell}</Auto></span></TableHead>)}
+                      {block.head.map((cell, c) => <TableHead key={c} className="whitespace-normal"><span dir="auto"><Auto>{cell}</Auto></span></TableHead>)}
                     </TableRow>
                   </TableHeader>
                   <TableBody>
                     {block.rows.map((row, r) => (
                       <TableRow key={r}>
                         {row.map((cell, c) => (
-                          <TableCell key={c} className={c === 0 && !positions ? "text-muted-foreground" : "font-medium"}>
+                          <TableCell key={c} className={cn("whitespace-normal", c === quiet ? "text-muted-foreground" : "font-medium")}>
                             <span dir="auto"><Auto>{cell}</Auto></span>
                           </TableCell>
                         ))}

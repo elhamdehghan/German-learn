@@ -1,4 +1,8 @@
 @lesson 17|A2|Praktikum und Büro|کارآموزی و اداره|رزومه بفرست، مصاحبه بده و بگو چیزها چطور ساخته می‌شن|Berlin
+@section alltag|alltag|حرف‌های روزمره‌ی اداره|جمله‌های کوتاه همکارها را می‌فهمی و از کارت تعریف می‌کنی.|w3,a,s
+@section dialog|dialog|مصاحبه‌ی کارآموزی|شرکت و وظیفه‌ها را می‌شناسی و به سؤال‌های مصاحبه جواب می‌دهی.|d,w1,w2
+@section grammatik|grammar|گرامر|با سه قانون می‌گویی چیزها چطور ساخته می‌شوند: مجهول حال، مجهول گذشته و فعل با حرف اضافه.|g0,g1,g2
+@section formular|form|فرم درخواست کارآموزی|مدارک درخواست کار را می‌شناسی و فرم کارآموزی را کامل پر می‌کنی.|f,w0
 @w درخواست کار
 die Bewerbung|die Bewerbungen|درخواست کار|Ich habe zehn Bewerbungen geschrieben.|ده تا درخواست کار نوشته‌ام.
 sich bewerben|er bewirbt sich, hat sich beworben|درخواست کار دادن|Ich bewerbe mich um ein Praktikum.|برای کارآموزی درخواست می‌دهم.
@@ -117,3 +121,20 @@ das Vorstellungsgespräch|ˈfoːɐ̯ʃtɛlʊŋsɡəˌʃpʁɛːç|مصاحبه
 die Verpackung|fɛɐ̯ˈpakʊŋ|بسته‌بندی
 üblich|ˈyːplɪç|معمول
 die Fabrik|faˈbʁiːk|کارخانه
+@f Bewerbung um ein Praktikum|درخواست کارآموزی
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Studienfach|رشته|text
+l Abteilung|بخش|text
+l Beginn|تاریخ شروع|text
+l Dauer|مدت|text
+l Sprachen|زبان‌ها|text
+l Erfahrung|تجربه|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Sehr geehrter Herr Vogt, ich bewerbe mich um ein Praktikum. Ich heiße Maryam Rahimi und studiere Chemie. Ich interessiere mich für die Abteilung Produktion. Ich könnte am 1. März anfangen und drei Monate bleiben. Ich spreche Persisch und Deutsch. Erfahrung habe ich durch ein Laborprojekt. Meine Telefonnummer ist 0171 3920058, meine E-Mail-Adresse ist maryam@example.com.|آقای فوگت محترم، برای کارآموزی درخواست می‌دهم. اسم من مریم رحیمی است و شیمی می‌خوانم. به بخش تولید علاقه دارم. می‌توانم اول مارس شروع کنم و سه ماه بمانم. فارسی و آلمانی حرف می‌زنم. تجربه‌ام از یک پروژه‌ی آزمایشگاهی است. شماره تلفنم {0171 3920058} و ایمیلم {maryam@example.com} است.
+v Maryam|Rahimi|Chemie|Produktion|1. März|drei Monate|Persisch und Deutsch|Laborprojekt|0171 3920058|maryam@example.com
+p Sehr geehrte Damen und Herren, mein Name ist Felix Baumann. Im Studium konzentriere ich mich auf Design, das ist mein Studienfach. Die Produktion kenne ich schon, jetzt möchte ich in die Abteilung Marketing. In Ihrer Firma werden Verpackungen entwickelt, die mir sehr gefallen. Ich spreche Deutsch und Englisch. Meine Erfahrung: ein Nebenjob in einem Laden. Ab dem 15. Juli bin ich frei und kann sechs Wochen arbeiten. Meine E-Mail-Adresse ist felix@example.com, mein Handy ist 0171 3920059.|با سلام و احترام، نام من فلیکس باومان است. در دانشگاه روی طراحی تمرکز دارم، این رشته‌ام است. تولید را می‌شناسم، حالا می‌خواهم به بخش بازاریابی بروم. در شرکت شما بسته‌بندی‌هایی طراحی می‌شود که خیلی دوست دارم. آلمانی و انگلیسی حرف می‌زنم. تجربه‌ام یک کار پاره‌وقت در مغازه است. از ۱۵ ژوئیه آزادم و می‌توانم شش هفته کار کنم. ایمیلم {felix@example.com} و موبایلم {0171 3920059} است.
+v Felix|Baumann|Design|Marketing|15. Juli|sechs Wochen|Deutsch und Englisch|Nebenjob|0171 3920059|felix@example.com
+p Sehr geehrte Frau Dr. Stein, ich habe Ihre Anzeige gelesen und möchte mich bewerben. Ich heiße Olga Petrova. Zuerst wurde ich in Moskau zur Übersetzerin ausgebildet, deshalb spreche ich Russisch und Deutsch. Heute studiere ich Psychologie und möchte die Arbeit in der Personalabteilung kennenlernen. Letztes Jahr habe ich an einer Weiterbildung teilgenommen, das ist meine wichtigste Erfahrung. Das Praktikum soll ein Jahr dauern. Im September bereite ich mich auf eine Prüfung vor, aber der 1. Oktober wäre für den Beginn perfekt. Meine Unterlagen schicke ich von olga@example.com. Telefonnummer: 0171 3920061.|خانم دکتر اشتاین محترم، آگهی‌تان را خواندم و می‌خواهم درخواست بدهم. اسم من اولگا پترووا است. اول در مسکو دوره‌ی مترجمی گذراندم، برای همین روسی و آلمانی حرف می‌زنم. امروز روان‌شناسی می‌خوانم و می‌خواهم با کار بخش منابع انسانی آشنا شوم. پارسال در یک دوره‌ی آموزش تکمیلی شرکت کردم که مهم‌ترین تجربه‌ام است. کارآموزی یک سال طول بکشد. سپتامبر برای امتحان آماده می‌شوم، ولی اول اکتبر برای شروع عالی است. مدارکم را از {olga@example.com} می‌فرستم. تلفن: {0171 3920061}.
+v Olga|Petrova|Psychologie|Personalabteilung|1. Oktober|ein Jahr|Russisch und Deutsch|Weiterbildung|0171 3920061|olga@example.com

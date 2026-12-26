@@ -1,4 +1,8 @@
 @lesson 11|A2|Neu in Köln|تازه‌وارد کلن|بگو چرا اینجایی، قوانین خونه رو بفهم و از احساست بگو|Köln
+@section alltag|alltag|شهر و حرف‌های کلنی|از شهر و فرهنگش می‌گویی و اصطلاح‌های کلن را می‌فهمی.|w3,a,s
+@section dialog|dialog|قوانین خانه‌ی اشتراکی|نوبت نظافت و قوانین خانه را می‌فهمی و از احساست می‌گویی.|d,w1,w2
+@section grammatik|grammar|گرامر|با چهار قانون دلیل و نظر می‌گویی: {weil} و {dass}، فعل انعکاسی، پسوند صفت و زمان.|g0,g1,g2,g3
+@section formular|form|فرم کارت کتابخانه|از رشته و دانشگاهت می‌گویی و فرم کارت کتابخانه را کامل پر می‌کنی.|f,w0
 @w زندگی دانشجویی
 das Studium|die Studien|تحصیل دانشگاهی|Das Studium dauert drei Jahre.|تحصیل سه سال طول می‌کشد.
 die Hochschule|die Hochschulen|مدرسه عالی، دانشگاه|Die Hochschule hat einen guten Ruf.|این دانشگاه خوش‌نام است.
@@ -25,7 +29,7 @@ die Haustür|die Haustüren|درِ ورودی ساختمان|Die Haustür ist na
 die Regel|die Regeln|قانون|Unsere WG hat wenige Regeln.|خانه‌ی ما قانون کمی دارد.
 abwechselnd||نوبتی|Wir putzen abwechselnd.|نوبتی تمیز می‌کنیم.
 wichtig||مهم|Das ist nicht so wichtig.|خیلی مهم نیست.
-@w احساس و خود (فعل‌های انعکاسی)
+@w احساس‌ها
 sich freuen|er freut sich, hat sich gefreut|خوشحال شدن|Ich freue mich auf das Wochenende.|برای آخر هفته ذوق دارم.
 sich interessieren|er interessiert sich, hat sich interessiert|علاقه داشتن|Interessierst du dich für Kunst?|به هنر علاقه داری؟
 sich fühlen|er fühlt sich, hat sich gefühlt|احساس داشتن|Ich fühle mich hier wohl.|اینجا احساس راحتی می‌کنم.
@@ -127,3 +131,21 @@ das Hochdeutsch|ˈhoːxˌdɔʏ̯tʃ|آلمانی معیار
 die Erfahrung|ɛɐ̯ˈfaːʁʊŋ|تجربه
 sympathisch|zʏmˈpaːtɪʃ|دلنشین
 die Gebühr|ɡəˈbyːɐ̯|هزینه
+@f Antrag auf einen Bibliotheksausweis|درخواست کارت کتابخانه
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Geburtsdatum|تاریخ تولد|text
+l Hochschule|دانشگاه|text
+l Studienfach|رشته|text
+l Semester|ترم|number
+l Straße|خیابان|text
+l Hausnummer|شماره پلاک|number
+l Postleitzahl|کد پستی|number
+l Wohnort|محل سکونت|text
+l E-Mail-Adresse|نشانی ایمیل|email
+p Hallo, ich heiße Nima Jafari und bin am 4. Mai 2001 geboren. Ich studiere an der Universität Köln. Mein Fach ist Biologie und ich bin im 3. Semester. Ich wohne im Lindenweg 7 in 50937 Köln. Meine E-Mail-Adresse ist nima@example.com.|سلام، اسم من نیما جعفری است و متولد ۴ مه ۲۰۰۱ هستم. در دانشگاه کلن درس می‌خوانم. رشته‌ام زیست‌شناسی است و ترم سومم. در لیندن‌وگ پلاک ۷، کد پستی ۵۰۹۳۷ کلن زندگی می‌کنم. ایمیلم {nima@example.com} است.
+v Nima|Jafari|4. Mai 2001|Universität Köln|Biologie|3|Lindenweg|7|50937|Köln|nima@example.com
+p Guten Tag, ich brauche einen Ausweis, weil ich viele Bücher ausleihen möchte. Mein Name ist Hanna Schreiber, mein Geburtsdatum ist der 19. Januar 2003. Ich bin im 1. Semester an der Musikhochschule. Ich wohne in Bonn, weil die Zimmer dort billiger sind: Rosenstraße 24, 53111 Bonn. Mein Fach ist Klavier. Schreiben Sie mir bitte an hanna@example.com.|روز بخیر، کارت لازم دارم، چون می‌خواهم کتاب‌های زیادی امانت بگیرم. نام من هانا شرایبر و تاریخ تولدم ۱۹ ژانویه‌ی ۲۰۰۳ است. ترم اول دانشکده‌ی موسیقی هستم. در بُن زندگی می‌کنم، چون اتاق‌های آنجا ارزان‌ترند: روزن‌اشتراسه ۲۴، کد پستی ۵۳۱۱۱ بُن. رشته‌ام پیانو است. لطفاً به {hanna@example.com} بنویسید.
+v Hanna|Schreiber|19. Januar 2003|Musikhochschule|Klavier|1|Rosenstraße|24|53111|Bonn|hanna@example.com
+p Guten Tag! Ich komme aus dem Ausland und bin seit März in Deutschland. Ich heiße Carlos Medina. Geboren bin ich am 30. November 1999. Zuerst habe ich Physik studiert, aber jetzt ist mein Fach Informatik. Ich bin schon im 5. Semester, und meine Hochschule heißt Technische Hochschule Köln. Meine Wohnung liegt in der Parkstraße. Die Hausnummer ist 112, die Postleitzahl 50676 und der Wohnort Köln. Ich hoffe, dass Sie mir bald antworten: carlos@example.com.|روز بخیر! من از خارج آمده‌ام و از مارس در آلمانم. اسمم کارلوس مدینا است. متولد ۳۰ نوامبر ۱۹۹۹ هستم. اول فیزیک می‌خواندم، ولی حالا رشته‌ام کامپیوتر است. ترم پنجمم و اسم دانشگاهم دانشگاه فنی کلن است. خانه‌ام در پارک‌اشتراسه است. پلاک ۱۱۲، کد پستی ۵۰۶۷۶ و محل سکونت کلن. امیدوارم زود جواب بدهید: {carlos@example.com}.
+v Carlos|Medina|30. November 1999|Technische Hochschule Köln|Informatik|5|Parkstraße|112|50676|Köln|carlos@example.com

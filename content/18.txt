@@ -1,4 +1,8 @@
 @lesson 18|A2|Von den Alpen bis ans Meer|از آلپ تا دریا|تعطیلات رو برنامه‌ریزی کن، مقایسه کن و بگو کجا قشنگ‌ترینه|Bodensee
+@section alltag|alltag|توصیف و حرف‌های روزمره|جاها را توصیف می‌کنی و معروف‌ترین اصطلاح‌های آلمانی را یاد می‌گیری.|w3,a,s
+@section dialog|dialog|کوه یا دریا؟|طبیعت و تفریح‌ها را مقایسه می‌کنی و سر مقصد توافق می‌کنی.|d,w0,w2
+@section grammatik|grammar|گرامر|با چهار قانون مقایسه می‌کنی: تر و ترین، {wie} و {als}، {werden} و {was für ein}.|g0,g1,g2,g3
+@section formular|form|فرم رزرو تعطیلات|از سفر و اقامت می‌گویی و فرم رزرو اتاق را کامل پر می‌کنی.|f,w1
 @w طبیعت
 die Alpen|(nur Plural)|کوه‌های آلپ|Im Winter fahren wir in die Alpen.|زمستان به آلپ می‌رویم.
 das Meer|die Meere|دریا|Das Meer ist heute ruhig.|دریا امروز آرام است.
@@ -73,10 +77,10 @@ x type|Am ___ esse ich Pizza. (gern)|liebsten|از همه بیشتر پیتزا 
 x order|Das Meer ist schöner als der See.|دریا قشنگ‌تر از دریاچه است.
 @g so ... wie / als|مثلِ یا از؟
 p اگر دو چیز برابرند: {(genau)so + صفت + wie}. اگر فرق دارند: {Komparativ + als}. خیلی از خود آلمانی‌ها هم به اشتباه {besser wie} می‌گویند، تو نگو!
-t رابطه|مثال
-r برابر|Berlin ist so laut wie Teheran.
-r نابرابر|Berlin ist grüner als Teheran.
-r منفی|Der See ist nicht so kalt wie das Meer.
+t مثال|رابطه
+r Berlin ist so laut wie Teheran.|برابر
+r Berlin ist grüner als Teheran.|نابرابر
+r Der See ist nicht so kalt wie das Meer.|منفی
 x gap|Mia ist genauso groß ___ Ben.|wie|als,so,dass|میا هم‌قد بن است.|برابر: wie
 x gap|Fliegen ist teurer ___ Zugfahren.|als|wie,so,dass|پرواز گران‌تر از قطار است.|نابرابر: als
 x order|Hier ist es nicht so teuer wie in Zürich.|اینجا به گرانی زوریخ نیست.
@@ -128,3 +132,20 @@ die Ruhe|ˈʁuːə|آرامش
 das Flugzeug|ˈfluːkˌtsɔʏ̯k|هواپیما
 der Hafen|ˈhaːfn̩|بندر
 am schönsten|ˈʃøːnstn̩|قشنگ‌ترین
+@f Buchungsformular für den Urlaub|فرم رزرو تعطیلات
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Anreise|تاریخ رسیدن|text
+l Abreise|تاریخ رفتن|text
+l Personen|تعداد نفرات|number
+l Zimmer|نوع اتاق|text
+l Verpflegung|وعده‌ی غذا|text
+l Wunsch|خواسته‌ی ویژه|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, ich heiße Eva Neumann. Ich möchte ein Doppelzimmer mit Halbpension buchen. Wir sind 2 Personen. Wir kommen am 3. August und fahren am 10. August wieder ab. Ich habe noch einen Wunsch: Wir hätten gern einen Balkon. Meine Telefonnummer ist 0171 3920062, meine E-Mail-Adresse ist eva@example.com.|روز بخیر، اسم من اوا نویمان است. می‌خواهم یک اتاق دونفره با دو وعده غذا رزرو کنم. دو نفریم. ۳ اوت می‌آییم و ۱۰ اوت برمی‌گردیم. یک خواسته هم دارم: بالکن می‌خواهیم. شماره تلفنم {0171 3920062} و ایمیلم {eva@example.com} است.
+v Eva|Neumann|3. August|10. August|2|Doppelzimmer|Halbpension|Balkon|0171 3920062|eva@example.com
+p Hallo, mein Name ist Mani Sohrabi. Im Juli war es am See zu voll, im September ist es viel ruhiger. Deshalb komme ich am 5. September an. Am 12. September muss ich leider schon wieder abreisen. Ich reise allein, also 1 Person, und brauche nur ein Einzelzimmer. Abends esse ich lieber im Hafen, deshalb reicht mir Frühstück. Mein größter Wunsch ist Seeblick! Mein Handy: 0171 3920063. Meine E-Mail-Adresse: mani@example.com.|سلام، نام من مانی سهرابی است. ژوئیه دریاچه خیلی شلوغ بود، سپتامبر خیلی آرام‌تر است. برای همین ۵ سپتامبر می‌رسم. ۱۲ سپتامبر متأسفانه باید برگردم. تنها سفر می‌کنم، یعنی یک نفر، و فقط یک اتاق یک‌نفره لازم دارم. شب‌ها ترجیح می‌دهم در بندر غذا بخورم، برای همین صبحانه کافی است. بزرگ‌ترین خواسته‌ام چشم‌انداز دریاچه است! موبایلم {0171 3920063} و ایمیلم {mani@example.com} است.
+v Mani|Sohrabi|5. September|12. September|1|Einzelzimmer|Frühstück|Seeblick|0171 3920063|mani@example.com
+p Guten Tag! Wir sind eine große Familie und lieben die Alpen genauso wie das Meer. Ich heiße Sabine Kröger. Ein Doppelzimmer ist für uns zu klein, wir nehmen lieber das Familienzimmer. Wir sind nämlich 4 Personen. Am 27. Dezember kommen wir mit dem Wohnmobil an, und am 2. Januar geht es wieder nach Hause. Die Kinder werden schnell hungrig, deshalb buchen wir Vollpension. Haben Sie auch einen Parkplatz? Das wäre unser einziger Wunsch. Meine E-Mail-Adresse ist sabine@example.com und meine Telefonnummer ist 0171 3920064.|روز بخیر! ما خانواده‌ی بزرگی هستیم و آلپ را به اندازه‌ی دریا دوست داریم. اسم من زابینه کروگر است. اتاق دونفره برای ما کوچک است، ترجیحاً اتاق خانوادگی می‌گیریم. آخر چهار نفریم. ۲۷ دسامبر با ماشین کمپر می‌رسیم و ۲ ژانویه برمی‌گردیم خانه. بچه‌ها زود گرسنه می‌شوند، برای همین سه وعده غذا رزرو می‌کنیم. جای پارک هم دارید؟ این تنها خواسته‌ی ماست. ایمیلم {sabine@example.com} و شماره تلفنم {0171 3920064} است.
+v Sabine|Kröger|27. Dezember|2. Januar|4|Familienzimmer|Vollpension|Parkplatz|0171 3920064|sabine@example.com

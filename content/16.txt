@@ -1,4 +1,8 @@
 @lesson 16|A2|Berufe! Aber welcher?|این همه شغل! ولی کدوم؟|از تحصیل و شغل آینده بگو، توصیه بده و مؤدبانه درخواست کن|Stuttgart
+@section alltag|alltag|توصیف و حرف‌های روزمره|خودت و کارت را توصیف می‌کنی و جمله‌های امتحان و ایمیل رسمی را یاد می‌گیری.|w3,a,s
+@section dialog|dialog|مشاوره‌ی شغلی|از علاقه‌ات می‌گویی، راهنمایی می‌خواهی و برای آینده برنامه می‌ریزی.|d,w1,w2
+@section grammatik|grammar|گرامر|با سه قانون مؤدب و دقیق حرف می‌زنی: کنیونکتیو دو، جمله‌ی موصولی و گنیتیو.|g0,g1,g2
+@section formular|form|فرم وقت مشاوره|از مدرسه و مدرکت می‌گویی و فرم مشاوره‌ی شغلی را کامل پر می‌کنی.|f,w0
 @w مدرسه و آموزش
 die Ausbildung|die Ausbildungen|آموزش حرفه‌ای|Er macht eine Ausbildung als Koch.|او دوره‌ی آموزش آشپزی می‌گذراند.
 der Azubi|die Azubis|کارآموز رسمی|Der Azubi arbeitet drei Tage pro Woche.|کارآموز سه روز در هفته کار می‌کند.
@@ -38,7 +42,7 @@ vorbeikommen|er kommt vorbei, ist vorbeigekommen|سر زدن|Komm doch mal vorbe
 sich bewegen|er bewegt sich, hat sich bewegt|حرکت کردن، تحرک داشتن|Du musst dich mehr bewegen.|باید بیشتر تحرک داشته باشی.
 erstellen|er erstellt, hat erstellt|تهیه کردن، ساختن|Ich erstelle einen Plan.|یک برنامه تهیه می‌کنم.
 führen|er führt, hat geführt|هدایت کردن، اداره کردن|Sie führt ein kleines Hotel.|او هتل کوچکی را اداره می‌کند.
-@w صفت‌ها و کلمه‌های دیگر
+@w توصیف
 geduldig||صبور|Ein Lehrer muss geduldig sein.|معلم باید صبور باشد.
 gestresst||پراسترس|Vor Prüfungen bin ich gestresst.|قبل از امتحان استرس دارم.
 zuständig||مسئول|Wer ist dafür zuständig?|مسئول این کار کیست؟
@@ -118,3 +122,20 @@ der Job|dʒɔp|کار
 das Zeugnis|ˈtsɔʏ̯knɪs|کارنامه
 der Beruf|bəˈʁuːf|شغل
 die Präsentation|pʁɛzɛntaˈtsi̯oːn|ارائه
+@f Anmeldung zur Berufsberatung|ثبت‌نام مشاوره‌ی شغلی
+l Vorname|نام کوچک|text
+l Nachname|نام خانوادگی|text
+l Alter|سن|number
+l Schulabschluss|مدرک تحصیلی|text
+l Lieblingsfach|درس محبوب|text
+l Traumberuf|شغل رویایی|text
+l Erfahrung|تجربه|text
+l Termin|وقت مشاوره|text
+l Telefonnummer|شماره تلفن|tel
+l E-Mail-Adresse|نشانی ایمیل|email
+p Guten Tag, ich heiße Sina Farahani und bin 19 Jahre alt. Ich habe das Abitur gemacht. Mein Lieblingsfach war Biologie. Mein Traumberuf ist Physiotherapeut. Ich habe schon ein Praktikum gemacht. Hätten Sie am 6. Mai einen Termin? Meine Telefonnummer ist 0171 3920055, meine E-Mail-Adresse ist sina@example.com.|روز بخیر، اسم من سینا فراهانی است و ۱۹ سال دارم. دیپلم گرفته‌ام. درس محبوبم زیست‌شناسی بود. شغل رویایی‌ام فیزیوتراپی است. یک کارآموزی هم گذرانده‌ام. ۶ مه وقت دارید؟ شماره تلفنم {0171 3920055} و ایمیلم {sina@example.com} است.
+v Sina|Farahani|19|Abitur|Biologie|Physiotherapeut|Praktikum|6. Mai|0171 3920055|sina@example.com
+p Hallo, mein Name ist Lara Winkler. Ich bin 16 Jahre alt und habe gerade den Realschulabschluss geschafft. In Mathematik war mein Zeugnis nicht so gut, aber Kunst war immer mein Lieblingsfach. Ich wäre gern Fotografin, das ist mein Traumberuf. Richtig gearbeitet habe ich noch nicht, ich habe nur einen Ferienjob als Erfahrung. Könnte ich am 17. September kommen? Meine E-Mail-Adresse ist lara@example.com, mein Handy ist 0171 3920056.|سلام، نام من لارا وینکلر است. ۱۶ سال دارم و تازه مدرک رئال‌شوله را گرفته‌ام. نمره‌ی ریاضی‌ام در کارنامه خیلی خوب نبود، ولی هنر همیشه درس محبوبم بود. دلم می‌خواهد عکاس باشم، این شغل رویایی‌ام است. هنوز درست‌وحسابی کار نکرده‌ام، تجربه‌ام فقط یک کار تابستانی است. می‌توانم ۱۷ سپتامبر بیایم؟ ایمیلم {lara@example.com} و موبایلم {0171 3920056} است.
+v Lara|Winkler|16|Realschulabschluss|Kunst|Fotografin|Ferienjob|17. September|0171 3920056|lara@example.com
+p Guten Tag, ich bin Yusuf Aydin. Ich habe eine Ausbildung zum Koch gemacht, aber der Beruf, den ich wirklich möchte, ist ein anderer: Mein Traumberuf wäre Lehrer. Ich bin schon 28 Jahre alt. Mein Schulabschluss ist das Fachabitur. In der Schule war Geschichte das Fach, das ich am liebsten hatte. Erfahrung mit Kindern habe ich durch Nachhilfe, die ich seit zwei Jahren gebe. Am 1. März habe ich eine Prüfung, aber am 9. März hätte ich Zeit für einen Termin. Sie erreichen mich unter 0171 3920057 oder yusuf@example.com.|روز بخیر، من یوسف آیدین هستم. دوره‌ی آشپزی گذرانده‌ام، ولی شغلی که واقعاً می‌خواهم چیز دیگری است: شغل رویایی‌ام معلمی است. ۲۸ سال دارم. مدرک مدرسه‌ام دیپلم فنی است. در مدرسه تاریخ درسی بود که از همه بیشتر دوست داشتم. تجربه‌ی کار با بچه‌ها را از تدریس خصوصی دارم که دو سال است انجام می‌دهم. اول مارس امتحان دارم، ولی ۹ مارس برای مشاوره وقت دارم. شماره‌ام {0171 3920057} و ایمیلم {yusuf@example.com} است.
+v Yusuf|Aydin|28|Fachabitur|Geschichte|Lehrer|Nachhilfe|9. März|0171 3920057|yusuf@example.com
